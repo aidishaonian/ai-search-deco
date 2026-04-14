@@ -1,0 +1,145 @@
+<?xml version="1.0"?>
+
+<campaign name="CORE_CAMPAIGN_NAME" id="1" content_pack="0" locked="false">
+
+	<!-- Innistrad -->
+	<node id="1" core="true" trial="true" type="mini duel" force_starting_player = "human" name_tag="ENCOUNTER_NAME_12" intro_description_tag = "ENCOUNTER_DESC_12" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_ENCOUNTER" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_ENCOUNTER" paused_image = "innistrad_zombies_dread_slaver_pause" x = "-535" y = "120" small_x = "-94" size = "2" plane = "1" always_available = "true">
+		<opponent name="ENCOUNTER_NAME_12" deck="D14_ENCOUNTER_ZOMBIES" />
+	</node>
+	
+	<node id="2" core="true" trial="true" type="mini duel" force_starting_player = "ai" name_tag="ENCOUNTER_NAME_10" intro_description_tag = "ENCOUNTER_DESC_10" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_ENCOUNTER" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_ENCOUNTER"  paused_image = "Innistrad_Cultists_Demon_of_Ultimate_Pain_pause" x = "-181" y = "21" small_x = "-40" size = "2" plane = "1" >
+		<prereq id="1" image="type_0" />
+		<opponent name="ENCOUNTER_NAME_10" deck="D14_ENCOUNTER_CULTISTS" />
+	</node>
+	
+	<node id="3" core="true" trial="true" type="mini duel" force_starting_player = "human" name_tag="ENCOUNTER_NAME_11" intro_description_tag = "ENCOUNTER_DESC_11" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_ENCOUNTER" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_ENCOUNTER" paused_image = "innistrad_angry_mob_kessig_malcontents_pause" x = "134" y = "-98" small_x = "44" size = "2" plane = "1"  >
+		<prereq id="2" image="type_9" />
+		<opponent name="ENCOUNTER_NAME_11" deck="D14_ENCOUNTER_ANGRY" />
+	</node>
+	
+	<node id="4" core="true" trial="true" type="two player duel" name_tag="D14_HUMANS" intro_description_tag = "MINIDUEL_DESC_07" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_GENERIC" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_GENERIC" x = "479" y = "-263" small_x = "-94" size = "3" plane = "1" boss_fight="true">
+		<prereq id="3" image="type_0" />
+		<duel_intro_message title="PLAYER_NAME_SIGISMUND" body="SIGISMUND_CAMPAIGN_INTRO" />
+		<opponent name="PLAYER_NAME_SIGISMUND" deck="D14_HUMANS" planeswalker_desc = "MINIDUEL_DESC_07" />
+		<unlock next_plane="true" deck="D14_HUMANS" title="6" planeswalker_unlock="3"/>
+		<unlock promo="fnm_standard_1_promo"/>
+		<achievement id="28" />
+	</node>
+	
+	<!-- Zendikar -->
+	<node id="5" trial="false" core="true" type="mini duel" force_starting_player = "human" name_tag="ENCOUNTER_NAME_07" intro_description_tag = "ENCOUNTER_DESC_07" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_ENCOUNTER" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_ENCOUNTER" paused_image = "zendikar_kor_armament_mast_pause"  x = "-535" y = "120" small_x = "-300" size = "2" plane = "2" >
+		<prereq id="0" unlock="true" />
+		<opponent name="ENCOUNTER_NAME_07" deck="D14_ENCOUNTER_KOR"/>
+	</node>
+	
+	<node id="6" core="true" type="mini duel" trial="false" force_starting_player = "human" name_tag="ENCOUNTER_NAME_08" intro_description_tag = "ENCOUNTER_DESC_08" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_ENCOUNTER" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_ENCOUNTER" paused_image = "zendikar_riaval_expedition_kazandu_blademaster_pause" x = "-181" y = "21" small_x = "-217" size = "2" plane = "2" >
+		<prereq id="5" image="type_0" />
+		<opponent name="ENCOUNTER_NAME_08" deck="D14_ENCOUNTER_RIVAL" />
+	</node>
+	
+	<node id="7" core="true" type="mini duel" trial="false" force_starting_player = "human" name_tag="ENCOUNTER_NAME_09" intro_description_tag = "ENCOUNTER_DESC_09" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_ENCOUNTER" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_ENCOUNTER" paused_image = "zendikar_the_roil_roil_elemental_pause" x = "134" y = "-98" small_x = "-172" size = "2" plane = "2" >
+		<prereq id="6" image="type_9" />
+		<opponent name="ENCOUNTER_NAME_09" deck="D14_ENCOUNTER_ROIL"  />
+	</node>
+	
+	<node id="8" core="true" type="two player duel" trial="false" name_tag="D14_RAMP" intro_description_tag = "MINIDUEL_DESC_06" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_GENERIC" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_GENERIC" x = "479" y = "-263" small_x = "-132" size = "3" plane = "2" boss_fight="true">
+		<prereq id="7" image="type_9" />
+		<duel_intro_message title="PLAYER_NAME_GIRUNDAR" body="GIRUNDAR_CAMPAIGN_INTRO" />
+		<opponent name="D14_GIRUNDAR_DECKNAME" deck="D14_RAMP" planeswalker_desc = "MINIDUEL_DESC_06" />
+		<unlock next_plane="true" deck="D14_RAMP" title="9" planeswalker_unlock="3"/> 
+		<unlock promo="campaign_piece_2"/>
+		<unlock avatar_award="3"/>
+		<achievement id="25" />
+	</node>
+
+	<!-- Shandalar -->
+	<node id="9" type = "mini duel" force_starting_player = "human" name_tag="ENCOUNTER_NAME_01" intro_description_tag = "ENCOUNTER_DESC_01" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_ENCOUNTER" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_ENCOUNTER" paused_image = "shandalar_break_out_of_jail_thought_prison_pause" x = "-535" y = "120" small_x = "-644" size = "2" plane = "3" mini_duel_id="10">
+		<prereq id="0" unlock="true" />
+		<opponent name="ENCOUNTER_NAME_01" deck="D14_ENCOUNTER_JAILBREAK" />
+	</node>
+	
+	<node id="10" type = "mini duel" force_starting_player = "human" name_tag="ENCOUNTER_NAME_02" intro_description_tag = "ENCOUNTER_DESC_02" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_ENCOUNTER" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_ENCOUNTER" paused_image = "shandalar_weather_the_storm_lightning_bolt_pause" x = "-181" y = "21" small_x = "-691" size = "2" plane = "3" mini_duel_id="20">
+		<prereq id="9" image="type_9" />
+		<opponent name="ENCOUNTER_NAME_02" deck="D14_ENCOUNTER_WEATHER" />
+	</node>
+	
+	<node id="11" type = "mini duel" force_starting_player = "human" name_tag="ENCOUNTER_NAME_03" intro_description_tag = "ENCOUNTER_DESC_03" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_ENCOUNTER" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_ENCOUNTER" paused_image = "shandalar_eloren_fields_ivy_elemental_pause" x = "134" y = "-98" small_x = "-644" size = "2" plane = "3" >
+		<prereq id="10" image="type_9" />
+		<opponent name="ENCOUNTER_NAME_03" deck="D14_ENCOUNTER_ELOREN" />
+	</node>
+	
+	<node id="12" type="two player duel" force_starting_player = "human"  name_tag="D14_SLIVERS"  locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_GENERIC" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_GENERIC" x = "479" y = "-263" small_x = "-604"  size = "3" plane = "3" boss_fight="true">
+		<prereq id="11" image="type_0" />
+		<duel_intro_message title="PLAYER_NAME_ESS_NELEK" body="ESSNELEK_CAMPAIGN_INTRO" />
+		<opponent name="PLAYER_NAME_ESS_NELEK" deck="D14_SLIVERS" planeswalker_desc = "MINIDUEL_DESC_04" />
+		<unlock next_plane="true" deck="D14_SLIVERS" title="5" planeswalker_unlock="3"/> 
+		<unlock promo="fnm_standard_2_promo"/>
+		<achievement id="29" />
+	</node>
+	
+	<!-- Alara -->
+	<node id="13" force_starting_player = "human" core="true" type="mini duel" name_tag="ENCOUNTER_NAME_05" intro_description_tag = "ENCOUNTER_DESC_05" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_ENCOUNTER" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_ENCOUNTER" paused_image = "alara_rumble_in_the_jungle_sprouting_thrinax_pause" x = "-535" y = "120" size = "2" plane = "4">
+		<prereq id="0" unlock="true" />
+		<opponent name="ENCOUNTER_NAME_05" deck="D14_ENCOUNTER_RUMBLE"  />
+	</node>
+	
+	<node id="14" type = "mini duel" force_starting_player = "human" name_tag="ENCOUNTER_NAME_04" intro_description_tag = "ENCOUNTER_DESC_04" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_ENCOUNTER" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_ENCOUNTER" paused_image = "alara_goblins_in_the_pass_dragons_herald_pause"  x = "-181" y = "21" small_x = "-644" size = "2" plane = "4">
+		<prereq id="13" image="type_0" />
+		<opponent name="ENCOUNTER_NAME_04" deck="D14_ENCOUNTER_GOBLINS" />
+	</node>
+	
+	<node id="15" core="true" type="mini duel" force_starting_player = "human" name_tag="ENCOUNTER_NAME_06" intro_description_tag = "ENCOUNTER_DESC_06" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_ENCOUNTER" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_ENCOUNTER" paused_image = "alara_volcano_obsidian_fireheart_pause"  x = "134" y = "-98" small_x = "-410" size = "2" plane = "4" >
+		<prereq id="14" image="type_9" />
+		<opponent name="ENCOUNTER_NAME_06" deck="D14_ENCOUNTER_VOLCANIC" />
+	</node>
+	
+	<node id="16" core="true" type="two player duel" name_tag="D14_JUND" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_GENERIC" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_GENERIC" x = "479" y = "-263" small_x = "-364" size = "3" plane = "4" boss_fight="true">
+		<prereq id="15" image="type_9" />
+		<duel_intro_message title="PLAYER_NAME_KRUFA" body="KRUFA_CAMPAIGN_INTRO" />
+		<opponent name="PLAYER_NAME_KRUFA" deck="D14_JUND" planeswalker_desc = "PLANESWALKER_DESC_GARRUK_WILDSPEAKER_1" />
+		<unlock next_plane="true" deck="D14_JUND" title="7" planeswalker_unlock="3"/> 
+		<unlock promo="campaign_piece_4"/>
+		<achievement id="27" />
+	</node>
+	
+	
+	<!-- Ravnica -->
+	<node id="17" core="true" type="mini duel" force_starting_player = "human" name_tag="ENCOUNTER_NAME_13" intro_description_tag = "ENCOUNTER_DESC_13" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_ENCOUNTER" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_ENCOUNTER" paused_image = "Ravnica_Gruul_Raiding_Party_Clan_Defiance_pause" x = "-535" y = "120" small_x = "-40" size = "2" plane = "5" >
+		<prereq id="0" unlock="true" />
+		<opponent name="ENCOUNTER_NAME_13" deck="D14_ENCOUNTER_GRUUL" />
+	</node>
+	
+	<node id="18" core="true" type="mini duel" force_starting_player = "ai" name_tag="ENCOUNTER_NAME_14" intro_description_tag = "ENCOUNTER_DESC_14" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_ENCOUNTER" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_ENCOUNTER" paused_image = "ravnica_simic_clones_biovisionary_pause" x = "-181" y = "21" small_x = "44" size = "2" plane = "5"  >
+		<prereq id="17" image="type_9" />
+		<opponent name="ENCOUNTER_NAME_14" deck="D14_ENCOUNTER_SIMIC"/>
+	</node>
+	
+	<node id="19" core="true" type="mini duel" force_starting_player = "human" name_tag="ENCOUNTER_NAME_15" intro_description_tag = "ENCOUNTER_DESC_15" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_ENCOUNTER" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_ENCOUNTER" paused_image = "ravnica_sewers_relentless_rats_pause" x = "134" y = "-98" small_x = "-40" size = "2" plane = "5" >
+		<prereq id="18" image="type_0" />
+		<opponent name="ENCOUNTER_NAME_15" deck="D14_ENCOUNTER_SEWERS"/>
+	</node>
+	
+	<node id="20" core="true" type="two player duel"  name_tag="D14_DIMIR" intro_description_tag = "MINIDUEL_DESC_08" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_GENERIC" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_GENERIC" x = "479" y = "-263" small_x = "44" size = "3" plane = "5" boss_fight="true" video_name="RAMAZ_INTRO" video_title="D14_VIDEO_3_TITLE" show_video_after_promos = "true" carousel_image="Art_Assets\\Textures\\animationTextures\\PLW_SEG03_24">
+		<prereq id="19" image="type_9" />
+		<duel_intro_message title="PLAYER_NAME_ZORISLAV" body="ZORISLAV_CAMPAIGN_INTRO" />
+		<opponent name="PLAYER_NAME_ZORISLAV" deck="D14_DIMIR" planeswalker_desc = "MINIDUEL_DESC_08" />
+		<unlock deck="D14_DIMIR" title="8" planeswalker_unlock="3"/>
+		<unlock promo="fnm_standard_3_promo"/>
+		<achievement id="26" />
+	</node>
+	
+	<!-- Kaldheim -->
+	<node id="21" core="true" type="mini duel"  name_tag="D14_URG_BOSS_DECK" intro_description_tag = "" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_GENERIC" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_GENERIC" paused_image = "ch_ramaz_pause" x = "0" y = "0" small_x = "44" size = "4" plane = "6" mini_duel_id="30" boss_fight="true" video_name="RAMAZ_OUTRO" video_title="D14_VIDEO_4_TITLE" carousel_image="Art_Assets\\Textures\\animationTextures\\PLW_SEG04_32">
+		<prereq id="20" image="type_9" />
+		<prereq id="16" image="type_9" />
+		<prereq id="12" image="type_9" />
+		<prereq id="8" image="type_9" />
+		<prereq id="4" image="type_9" />
+		<ally name="PLAYER_NAME_CHANDRA_NALAAR" deck="D14_CHANDRA" planeswalker_desc = "" />		
+		<opponent name="PLAYER_NAME_RAMAZ" deck="D14_URG_BOSS_DECK" planeswalker_desc = "" />
+		<unlock promo="credits"/>
+		<unlock campaign="2" title="20" gamer_pic="2"/>
+		<unlock avatar_award="1"/>
+	</node>
+			
+</campaign>

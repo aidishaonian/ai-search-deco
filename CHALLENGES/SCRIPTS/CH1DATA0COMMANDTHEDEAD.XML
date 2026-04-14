@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+
+<!-- save file name (.xyl) -->
+<challenge_build output_filename="challenge_1">
+  <!-- EASY CHALLENGE: Trample and Multiple Blockers -->
+  <!-- Player ID = 0 for Actual Player -->
+  <!-- Personality is from \AI_Opponents -->
+  <player id="0" team_id="0" personality="D14_DEFAULT_PERSONALITY" deck="CHALLENGE_EASY_DEATHTOUCH_TRAMPLE_PLAYER" primary_player="1" />
+  <player id="0" team_id="1" personality="D14_COMMAND_THE_DEAD_DECKNAME" deck="CHALLENGE_EASY_DEATHTOUCH_TRAMPLE_AI" />
+
+  <actions>
+    <!-- PLAYER 0 -->
+    <!-- LANDS -->
+    <!-- Draw the whole deck (count - 1)-->
+    <DRAW_CARDS team_id="0" player_id="0" count="-1"/>
+    <GO_TO_TURN_STEP team_id="0" player_id="0" step="STEP_MAIN_1"/>
+
+    <!-- CARDS -->
+    <MOVE_LAND team_id="0" player_id="0" type="FOREST" zone="ZONE_IN_PLAY"  />
+    <MOVE_LAND team_id="0" player_id="0" type="SWAMP" zone="ZONE_IN_PLAY" repeat="3" />
+	<MOVE_LAND team_id="0" player_id="0" type="MOUNTAIN" zone="ZONE_IN_PLAY"  />
+
+    <MOVE_CARD team_id="0" player_id="0" card="GRAVE_TITAN_CH1" zone="ZONE_IN_PLAY" />
+	 
+    <!-- PLAYER 1 -->
+    <!-- LANDS -->
+    <DRAW_CARDS team_id="1" player_id="0" count="-1"/>
+    <GO_TO_TURN_STEP team_id="1" player_id="0" step="STEP_MAIN_1"/>
+    <MOVE_LAND team_id="1" player_id="0" type="FOREST" zone="ZONE_IN_PLAY" repeat="6" />
+
+    <!-- CARDS -->
+    <MOVE_CARD team_id="1" player_id="0" card="RUNECLAW_BEAR_350603" zone="ZONE_IN_PLAY" repeat="2"/>
+
+	<GO_TO_TURN_STEP team_id="0" player_id="0" step="STEP_MAIN_1"/>
+	
+    <MOVE_LAND team_id="0" player_id="0" type="SWAMP" zone="ZONE_LIBRARY" repeat="47"/>
+    <MOVE_LAND team_id="1" player_id="0" type="FOREST" zone="ZONE_LIBRARY" repeat="48"/>
+	<MOVE_CARD team_id="1" player_id="0" card="HORNET_STING_350619" zone="ZONE_LIBRARY" />
+	
+    <!-- LIFE -->
+    <SET_LIFE team_id="0" player_id="0" life="1"/>
+    <SET_LIFE team_id="1" player_id="0" life="5"/>
+
+    <SAVE_AND_QUIT/>
+  </actions>
+</challenge_build>

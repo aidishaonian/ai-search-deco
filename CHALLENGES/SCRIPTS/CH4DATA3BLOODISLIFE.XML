@@ -1,0 +1,52 @@
+<?xml version="1.0"?>
+
+<!-- save file name (.xyl) -->
+<challenge_build output_filename="challenge_4">
+  <!-- EASY CHALLENGE: Trample and Multiple Blockers -->
+  <!-- Player ID = 0 for Actual Player -->
+  <!-- Personality is from \AI_Opponents -->
+  <player id="0" team_id="0" personality="D14_DEFAULT_PERSONALITY" deck="CHALLENGE_EASY_LIFELINK_PLAYER" primary_player="1" />
+  <player id="0" team_id="1" personality="D14_BLOOD_IS_LIFE_DECKNAME" deck="CHALLENGE_EASY_LIFELINK_AI" />
+
+  <actions>
+    <!-- PLAYER 0 -->
+    <!-- LANDS -->
+    <!-- Draw the whole deck (count - 1)-->
+    <DRAW_CARDS team_id="0" player_id="0" count="-1"/>
+    <GO_TO_TURN_STEP team_id="0" player_id="0" step="STEP_MAIN_1"/>
+
+    <!-- CARDS -->
+    <MOVE_LAND team_id="0" player_id="0" type="SWAMP" zone="ZONE_IN_PLAY" repeat="4" />
+
+    <MOVE_CARD team_id="0" player_id="0" card="CHILD_OF_NIGHT_350598" zone="ZONE_IN_PLAY"/>
+    <MOVE_CARD team_id="0" player_id="0" card="MARKOV_PATRICIAN_350616" zone="ZONE_IN_PLAY"/>
+    <MOVE_CARD team_id="0" player_id="0" card="GLOOMHUNTER_350601" zone="ZONE_IN_PLAY"/>
+ 
+    <!-- PLAYER 1 -->
+    <!-- LANDS -->
+    <DRAW_CARDS team_id="1" player_id="0" count="-1"/>
+    <GO_TO_TURN_STEP team_id="1" player_id="0" step="STEP_MAIN_1"/>
+    <MOVE_LAND team_id="1" player_id="0" type="FOREST" zone="ZONE_IN_PLAY" repeat="5" />
+
+    <!-- CARDS -->
+    <MOVE_CARD team_id="1" player_id="0" card="RUMBLING_BALOTH_349365" zone="ZONE_IN_PLAY"/>
+    <MOVE_CARD team_id="1" player_id="0" card="RUMBLING_BALOTH_349365" zone="ZONE_IN_PLAY"/>
+	<MOVE_CARD team_id="1" player_id="0" card="YAVIMAYA_WURM_345323" zone="ZONE_IN_PLAY"/>
+	
+	<GO_TO_TURN_STEP team_id="0" player_id="0" step="STEP_MAIN_1"/>
+
+    <MOVE_LAND team_id="0" player_id="0" type="SWAMP" zone="ZONE_LIBRARY" repeat="51"/>
+    <MOVE_LAND team_id="1" player_id="0" type="FOREST" zone="ZONE_LIBRARY" repeat="50"/>
+	
+	<TAP_LAND team_id="0" player_id="0" type="SWAMP" repeat="4"/> 
+	<TAP_CARD team_id="0" player_id="0" card="GLOOMHUNTER_350601" />
+	
+	<GO_TO_TURN_STEP team_id="1" player_id="0" step="STEP_MAIN_1"/>
+
+    <!-- LIFE -->
+    <SET_LIFE team_id="0" player_id="0" life="2"/>
+    <SET_LIFE team_id="1" player_id="0" life="2"/>
+
+    <SAVE_AND_QUIT/>
+  </actions>
+</challenge_build>

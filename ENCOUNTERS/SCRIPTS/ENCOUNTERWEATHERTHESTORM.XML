@@ -1,0 +1,31 @@
+<?xml version="1.0"?>
+
+<!-- save file name (.xyl) -->
+<challenge_build output_filename="encounter_2">
+  <!-- EASY CHALLENGE: Trample and Multiple Blockers -->
+  <!-- Player ID = 0 for Actual Player -->
+  <!-- Personality is from \AI_Opponents -->
+   <player id="0" team_id="0" personality="D14_DEFAULT_PERSONALITY" primary_player="1"> 
+  <deck manual_lands="1" auto_lands="0">
+  </deck>
+  </player>
+  
+  <player id="0" team_id="1" personality="D14_WEATHER_THE_STORM_DECKNAME" deck="D14_ENCOUNTER_WEATHER" />
+
+
+
+  <actions>
+    <!-- PLAYER 0 -->
+    <!-- LANDS -->
+    <!-- Draw the whole deck (count - 1)-->
+	<DRAW_CARDS team_id="1" player_id="0" count="7"/>
+    <GO_TO_TURN_STEP team_id="1" player_id="0" step="STEP_MAIN_1"/>
+
+    <!-- CARDS -->
+
+    <MOVE_CARD team_id="1" player_id="0" card="AETHER_STORM_359459" zone="ZONE_IN_PLAY" />
+	<GO_TO_TURN_STEP team_id="0" player_id="0" step="STEP_MAIN_1"/>
+
+    <SAVE_AND_QUIT/>
+  </actions>
+</challenge_build>

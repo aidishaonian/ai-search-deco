@@ -1,0 +1,192 @@
+<?xml version="1.0"?>
+<DATA>
+  <!-- Set the amount of smoothing for each parameter-->
+  <!-- 0(default) is linear interpolation-->
+  <!-- 10 means value is averaged over a range of 10 degrees-->
+  <SMOOTHING>
+    <FOG_START              float="10.f"/>
+    <FOG_END                float="10.f"/>
+    <FOG_R                  float="10"/>
+    <FOG_G                  float="10"/>
+    <FOG_B                  float="10"/>
+	
+	<AW_R                  float="1"/>
+    <AW_G                  float="1"/>
+    <AW_B                  float="1"/>
+	
+	<SPEED                  float="10"/>
+    <TILT                 float="10.f"/>
+    <PAN                  float="20.f"/>
+    <HEIGHT               float="10.f"/>
+  </SMOOTHING>
+  
+  <!-- Some intresting places to start from -->
+  <!-- specified as rotation around the Y-Axis -->
+  <START_POINT				float="356.f"/>
+  <START_POINT				float="68.f"/>
+  <START_POINT				float="140.f"/>
+  <START_POINT				float="214.f"/>
+  <START_POINT				float="282.f"/>
+  
+  <!-- Create a control point -->
+  <!-- The first value is the position in degrees-->
+  <POINT float="0">
+    <FOG_START              float="0.f"/>
+    <FOG_END                float="3000.f"/>
+    <FOG_R                  integer="250"/>
+    <FOG_G                  integer="251"/>
+    <FOG_B                  integer="248"/>
+	
+	<SPEED                  float="0.4"/>
+    <TILT                   float="4.764"/>
+    <RADIUS                 float="160"/>
+    <HEIGHT                 float="0"/>
+    <PAN                    float="0"/>
+  </POINT>
+  <POINT float="72">
+    <FOG_START              float="0.f"/>
+    <FOG_END                float="1500.f"/>
+    <FOG_R                  integer="117"/>
+    <FOG_G                  integer="134"/>
+    <FOG_B                  integer="146"/>
+	
+	<SPEED                  float="0.8"/>
+    <TILT                   float="17.354"/>
+  </POINT>
+  <POINT float="100">
+    <FOG_START              float="0.f"/>
+    <FOG_END                float="1500.f"/>
+    <FOG_R                  integer="181"/>
+    <FOG_G                  integer="203"/>
+    <FOG_B                  integer="207"/>
+  </POINT>
+  <POINT float="125">
+    <FOG_START              float="0.f"/>
+    <FOG_END                float="60.f"/>
+    <FOG_R                  integer="181"/>
+    <FOG_G                  integer="203"/>
+    <FOG_B                  integer="207"/>
+
+	<TILT                   float="-3.576"/>
+  </POINT>
+  <POINT float="144">
+    <FOG_START              float="0.f"/>
+    <FOG_END                float="50.f"/>
+    <FOG_R                  integer="171"/>
+    <FOG_G                  integer="184"/>
+    <FOG_B                  integer="121"/>
+
+	<SPEED                  float="0.2"/>
+    <TILT                   float="-3.576"/>
+  </POINT>
+   <POINT float="155">
+    <FOG_START              float="0.f"/>
+    <FOG_END                float="60.f"/>
+    <FOG_R                  integer="171"/>
+    <FOG_G                  integer="184"/>
+    <FOG_B                  integer="121"/>
+  </POINT>
+  <POINT float="160">
+    <FOG_START              float="0.f"/>
+    <FOG_END                float="1000.f"/>
+    <FOG_R                  integer="153"/>
+    <FOG_G                  integer="182"/>
+    <FOG_B                  integer="205"/>
+  </POINT>
+  <POINT float="216">
+    <FOG_START              float="0.f"/>
+    <FOG_END                float="2500.f"/>
+    <FOG_R                  integer="153"/>
+    <FOG_G                  integer="182"/>
+    <FOG_B                  integer="205"/>
+
+	<SPEED                  float="0.8"/>
+    <TILT                   float="-20.556"/>
+  </POINT>
+  <POINT float="260">
+    <FOG_START              float="0.f"/>
+    <FOG_END                float="2500.f"/>
+    <FOG_R                  integer="153"/>
+    <FOG_G                  integer="182"/>
+    <FOG_B                  integer="205"/>
+  </POINT>
+  <POINT float="288">
+    <FOG_START              float="0.f"/>
+    <FOG_END                float="170.f"/>
+    <FOG_R                  integer="186"/>
+    <FOG_G                  integer="180"/>
+    <FOG_B                  integer="90"/>
+	<SPEED                  float="0.4"/>
+    <TILT                   float="-11.768"/>
+  </POINT>
+  
+  <!-- White -->
+    
+  <POINT float="328">
+  	<AW_R                  integer="255"/>
+    <AW_G                  integer="255"/>
+    <AW_B                  integer="255"/>
+  </POINT>
+  
+  <!-- Put an extra one in white so we can work around the bug when a colour crosses 0 -->
+  <POINT float="0">
+  	<AW_R                  integer="255"/>
+    <AW_G                  integer="255"/>
+    <AW_B                  integer="255"/>
+  </POINT>
+  
+  <POINT float="30">
+  	<AW_R                  integer="255"/>
+    <AW_G                  integer="255"/>
+    <AW_B                  integer="255"/>
+  </POINT>
+  
+  <!-- Blue -->
+  <POINT float="38">
+  	<AW_R                  integer="22"/>
+    <AW_G                  integer="82"/>
+    <AW_B                  integer="142"/>
+  </POINT>
+  <POINT float="103">
+  	<AW_R                  integer="22"/>
+    <AW_G                  integer="82"/>
+    <AW_B                  integer="142"/>
+  </POINT>
+  
+  <!-- Black -->
+  <POINT float="109">
+  	<AW_R                  integer="25"/>
+    <AW_G                  integer="45"/>
+    <AW_B                  integer="52"/>
+  </POINT>
+  <POINT float="160">
+  	<AW_R                  integer="25"/>
+    <AW_G                  integer="45"/>
+    <AW_B                  integer="52"/>
+  </POINT>
+  
+  <!-- Red -->
+  <POINT float="168">
+  	<AW_R                  integer="226"/>
+    <AW_G                  integer="48"/>
+    <AW_B                  integer="34"/>
+  </POINT>
+  <POINT float="264">
+  	<AW_R                  integer="226"/>
+    <AW_G                  integer="48"/>
+    <AW_B                  integer="34"/>
+  </POINT>
+  
+  <!-- Green -->
+  <POINT float="273">
+  	<AW_R                  integer="75"/>
+    <AW_G                  integer="150"/>
+    <AW_B                  integer="7"/>
+  </POINT>
+  <POINT float="324">
+  	<AW_R                  integer="75"/>
+    <AW_G                  integer="150"/>
+    <AW_B                  integer="7"/>
+  </POINT>
+  
+</DATA>

@@ -1,0 +1,74 @@
+<?xml version="1.0"?>
+
+<campaign name="CORE_CAMPAIGN_REPLAY_NAME" id="2" content_pack="0" locked="true" campaign_locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_CAMPAIGN_LOCKED_REVENGE">
+
+	<node id="1" core="true" type="two player duel" name_tag="D14_HUMANS" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_GENERIC" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_GENERIC" x="500" y="150" small_x = "500"  size = "3" plane = "1" >
+		<opponent name="PLAYER_NAME_SIGISMUND" deck="D14_REVENGE_HUMANS" planeswalker_desc = "PLANESWALKER_DESC_GARRUK_WILDSPEAKER_1" />
+	</node>
+	
+	<node id="2" core="true" type = "two player duel" name_tag="D14_RAMP" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_GENERIC" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_GENERIC"  x="500" y="150" small_x = "500"  size = "3" plane = "2" >
+		<prereq id="1" image="type_9" />
+		<opponent name="D14_GIRUNDAR_DECKNAME" deck="D14_REVENGE_RAMP" planeswalker_desc = "PLANESWALKER_DESC_GARRUK_WILDSPEAKER_1" />
+	</node>
+	
+	<node id="3" core="true" type="two player duel" name_tag="D14_SLIVERS" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_GENERIC" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_GENERIC" x="500" y="150" small_x = "500"   size = "3" plane = "3" >
+		<prereq id="2" image="type_0" />
+		<opponent name="PLAYER_NAME_ESS_NELEK" deck="D14_REVENGE_SLIVERS" planeswalker_desc = "PLANESWALKER_DESC_GARRUK_WILDSPEAKER_1" />
+	</node>
+	
+	<node id="4" core="true" type = "two player duel" name_tag="D14_JUND" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_GENERIC" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_GENERIC" x="500" y="150" small_x = "500" size = "3" plane = "4">
+		<opponent name="PLAYER_NAME_KRUFA" deck="D14_REVENGE_JUND" planeswalker_desc = "PLANESWALKER_DESC_GARRUK_WILDSPEAKER_1" />
+		<prereq id="3" image="type_0" />
+	</node>
+	
+	<node id="5" core="true" type="two player duel" name_tag="D14_DIMIR" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_GENERIC" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_GENERIC" x="500" y="150" small_x = "500"  size = "3" plane = "5" >
+		<prereq id="4" image="type_3" />
+		<opponent name="PLAYER_NAME_ZORISLAV" deck="D14_REVENGE_DIMIR" planeswalker_desc = "PLANESWALKER_DESC_GARRUK_WILDSPEAKER_1" />
+	</node>
+	
+	<node id="6" core="true" type="two player duel" name_tag="D14_GARRUK" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_GENERIC" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_PLANESWALKER" x="500" y="150" small_x = "500"  size = "3" plane = "6" >
+		<prereq id="5" image="type_9" />
+		<opponent name="PLAYER_NAME_GARRUK_WILDSPEAKER" deck="D14_REVENGE_GARRUK" planeswalker_desc = "PLANESWALKER_DESC_GARRUK_WILDSPEAKER_1" />
+	</node>
+	
+	<node id="7" core="true" type="two player duel" name_tag="D14_JACE" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_GENERIC" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_PLANESWALKER" x="500" y="150" small_x = "500"  size = "3" plane = "7" >
+		<prereq id="6" image="type_9" />
+		<opponent name="PLAYER_NAME_JACE_BELEREN" deck="D14_REVENGE_JACE" planeswalker_desc = "PLANESWALKER_DESC_GARRUK_WILDSPEAKER_1" />
+	</node>
+	
+	<node id="8" core="true" type="two player duel" name_tag="D14_CHANDRA" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_GENERIC" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_PLANESWALKER" x="500" y="150" small_x = "500"  size = "3" plane = "8" >
+		<prereq id="7" image="type_0" />
+		<opponent name="PLAYER_NAME_CHANDRA_NALAAR" deck="D14_REVENGE_CHANDRA" planeswalker_desc = "PLANESWALKER_DESC_GARRUK_WILDSPEAKER_1" />
+		<unlock promo="intro_pack_promo"/>
+	</node>
+	
+	<node id="9" core="true" type="two player duel" name_tag="D14_AJANI" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_GENERIC" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_PLANESWALKER" x="500" y="150" small_x = "500"  size = "3" plane = "9" >
+		<prereq id="8" image="type_0" />
+		<opponent name="PLAYER_NAME_AJANI_GOLDMANE" deck="D14_REVENGE_AJANI" planeswalker_desc = "PLANESWALKER_DESC_GARRUK_WILDSPEAKER_1" />
+	</node>
+	
+	<node id="10" core="true" type="two player duel" name_tag="D14_LILIANA" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_GENERIC" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_PLANESWALKER" x="500" y="150" small_x = "500"  size = "3" plane = "10" >
+		<prereq id="9" image="type_9" />
+		<opponent name="PLAYER_NAME_LILIANA_VESS" deck="D14_REVENGE_LILIANA" planeswalker_desc = "PLANESWALKER_DESC_GARRUK_WILDSPEAKER_1" />
+	</node>
+	
+	<node id="11" core="true" type="mini duel"  name_tag="D14_URG_BOSS_DECK" intro_description_tag = "" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_GENERIC" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_GENERIC" paused_image = "ch_ramaz_pause" x = "500" y = "150" small_x = "500" size = "3" plane = "11" mini_duel_id="30" boss_fight="true">
+		<prereq id="1" image="type_9" />
+		<prereq id="2" image="type_9" />
+		<prereq id="3" image="type_9" />
+		<prereq id="4" image="type_9" />
+		<prereq id="5" image="type_9" />
+		<prereq id="6" image="type_9" />
+		<prereq id="7" image="type_9" />
+		<prereq id="8" image="type_9" />
+		<prereq id="9" image="type_9" />
+		<prereq id="10" image="type_9" />
+		<ally name="PLAYER_NAME_CHANDRA_NALAAR" deck="D14_REVENGE_CHANDRA" planeswalker_desc = "" />		
+		<opponent name="PLAYER_NAME_RAMAZ" deck="D14_REVENGE_BOSS" planeswalker_desc = "" />
+		<unlock promo="expansion_e_promo"/>
+		<unlock campaign="2" title="20" gamer_pic="2"/>
+		<unlock avatar_award="2"/>
+	</node>
+
+</campaign>
+

@@ -1,0 +1,393 @@
+﻿<?xml version="1.0" ?>
+<CONFIG>
+  <MIN_THINKING_TIME float="0" />
+  <MAX_THINKING_TIME float="0" />
+  <MIN_SKIPPING_TIME float="0" />
+  <MAX_SKIPPING_TIME float="0" />
+  - <!-- 
+	
+	**************************************************************************
+			
+		LOOK-AHEAD PARAMETERS
+		
+		These change the way this brain actually looks ahead
+	
+	**************************************************************************
+	
+
+  -->
+  - <!-- 	Percentage chance of a potential action being completely missed			
+  -->
+  <CHANCE_OF_FAILING_TO_NOTICE percentage="0" />
+  - <!-- 	Max random percentage modifier, up or down, applied to scores			
+  -->
+  <RANDOM_MODIFIER percentage="0" />
+  - <!-- 
+	The difficulty level (zero-based) that the campaign mode starts at, 
+			when the options menu difficulty is set mid-way							
+
+  -->
+  <DIFFICULTY_OFFSET float="2" />
+  - <!-- 
+	Percentage of total timeout that a query waits for the AI before giving up
+			and opting for the default results. Note that from the user's perspective,
+			this will INCLUDE any stack timeouts etc that might occur				
+
+  -->
+  <QUERY_TIMEOUT_FACTOR float="0.5" />
+  - <!-- 
+	Percentage of total timeout that the AI is allowed to think about attacking
+			or blocking decisions before being forced to use the best it's come up
+			with so far.															
+
+  -->
+  <COMBAT_TIMEOUT_FACTOR float="0.9" />
+  - <!-- 
+	The weighting of the influence that the best action for a member of our
+			team at a given stage of lookahead has on the score of its predecessor.
+					 
+			This must be considered along with the opponent weight below, as the
+			final score of a level is a blend of the future team's actions scores,
+			the future opponents' actions scores, and the raw score. Thus the weighting
+			of the raw score is implied as 100 minus this number minus the opponent
+			weighting.
+					 
+			Note that the future action scores default to the current score so that if
+			there is no possible future action for the team or opponent (or both), the
+			weighting is evened out by implication									
+
+  -->
+  <FUTURE_TEAM_WEIGHT percentage="30" />
+  - <!-- 
+	The weighting of the influence that the best action for an opponent at a 
+			given stage of lookahead has on the score of its predecessor.
+					 
+			See note re: FUTURE_TEAM_WEIGHT above									
+
+  -->
+  <FUTURE_OPPONENT_WEIGHT percentage="70" />
+  - <!-- 
+	The amount that a score must drop by, relative to the score at
+			the previous level of the tree, in order for this branch to be
+			dismissed without further investigation									
+
+  -->
+  <BRANCH_DROP_MAX float="1000" />
+  - <!-- 
+	The amount that a score must drop by, relative to the best score so
+			far at this level of the tree, in order for this branch to be
+			dismissed without further investigation									
+
+  -->
+  <PEER_DROP_MAX float="1000" />
+  - <!-- 
+	Whether or not this AI should look ahead all the way to the MAIN2 phase
+			of the NEXT turn, or whether it just looks ahead to the MAIN2 phase of
+			THIS turn																
+
+  -->
+  <NEXT_TURN_LOOKAGEAD bool="true" />
+  - <!-- 
+	The depth of look-ahead up to when the AI is actually actively experimenting
+			with things (as opposed to just letting things pan out in order to compare
+			like with like
+
+  -->
+  <MAX_ACTIVE_DEPTH integer="6" />
+  - <!-- 
+	
+	**************************************************************************
+		
+		SCORES
+			
+		These set the scores for the various elements in the game
+			
+	**************************************************************************
+	
+
+  -->
+  - <!-- 
+	BASE-SCORES FOR PERMANENTS														
+			
+			Don't forget - these are bonuses. Creatures getting bigger or better
+			will also have a knock-on effect to the score thanks to the look-ahead	
+
+  -->
+  - <!-- 
+	Score per permanent in play. Note that type-specific scores (below)
+			will be in addition to this.											
+
+  -->
+  <SCORE_PERMANENT float="100" />
+  
+  - <!-- 	(Full) Score for a hidden card in play - no modifiers as card cannot be seen
+  -->
+  <SCORE_PERMANENT_HIDDEN float="1000" />
+  
+  - <!-- 	Score for land (plus bonuses below).				 					
+  -->
+  <SCORE_LAND float="350" />
+  - <!-- 	Score having one land in play of a given colour. 						
+  -->
+  <SCORE_LAND_1 float="8" />
+  - <!-- 	Score having two lands in play of a given colour. 						
+  -->
+  <SCORE_LAND_2 float="12" />
+  - <!-- 	Score having three lands in play of a given colour. 					
+  -->
+  <SCORE_LAND_3 float="14" />
+  - <!-- 	Score having four or more lands in play of a given colour. 				
+  -->
+  <SCORE_LAND_4 float="15" />
+  - <!-- 	Bonus score for lands of the colour that best help with being able to play spells.		
+  -->
+  <SCORE_LAND_CHROMA_BONUS float="0" />
+  
+  - <!-- 
+	CREATURE BONUSES														
+			
+			Don't forget - these are bonuses. Creatures getting bigger or better
+			will also have a knock-on effect to the score thanks to the look-ahead	
+
+  -->
+  - <!-- 	Score per point of POWER of creature									
+  -->
+  <SCORE_POWER float="200" />
+  - <!-- 	Score per point of TOUGHNESS of creature								
+  -->
+  <SCORE_TOUGHNESS float="100" />
+  - <!-- 	Score per charge counter on creature									
+  -->
+  <SCORE_CHARGE_COUNTER float="10" />
+  - <!-- 	Score per charge counter on permanent									
+  -->
+  <SCORE_QUEST_COUNTER float="10" />
+  
+  - <!-- 	Bonus multipliers for various abilities	(in play only, atm)										
+  -->
+  <!-- Nerfs -->
+  <SCORE_CREATURE_DOESNT_UNTAP_xPOWER float="0.1" />				<!-- only applied if the creature is tapped -->
+  <SCORE_CREATURE_DOESNT_UNTAP_xTOUGHNESS float="0.1" />			<!-- only applied if the creature is tapped -->
+  
+  <SCORE_CREATURE_DOESNT_UNTAP_NEXT_TIME_xPOWER float="0.95" />
+  <SCORE_CREATURE_DOESNT_UNTAP_NEXT_TIME_xTOUGHNESS float="0.95" />
+  
+  <SCORE_CREATURE_WORTHLESS_xPOWER float="0.001" />
+  <SCORE_CREATURE_WORTHLESS_xTOUGHNESS float="0.001" />
+  <SCORE_CREATURE_WORTHLESS_xABILITY float="0.001" />
+  
+  <!-- Combat -->
+  
+  <SCORE_CREATURE_VIGILANCE_xPOWER float="1.25" />	
+  <SCORE_CREATURE_VIGILANCE_xTOUGHNESS float="1.25" />
+
+  <SCORE_CREATURE_DEATHTOUCH_CONST float="400" />
+  
+  <SCORE_CREATURE_LIFELINK_xPOWER float="1.5" />
+  <SCORE_CREATURE_FIRST_STRIKE_xPOWER float="1.7" />
+  <SCORE_CREATURE_DOUBLE_STRIKE_xPOWER float="2.7" />
+  <SCORE_CREATURE_INFECT_xPOWER float="2.7" />
+  <SCORE_CREATURE_WITHER_xPOWER float="1.7" />
+  
+  <!--  Defensive -->
+  <SCORE_CREATURE_REACH_xPOWER float="1.1" />
+  <SCORE_CREATURE_REACH_xTOUGHNESS float="1.1" />
+  
+  <SCORE_CREATURE_FLYING_xPOWER float="1.5" />
+  <SCORE_CREATURE_FLYING_xTOUGHNESS float="1.5" />
+  
+  <!--  Pure Evasion -->
+  <SCORE_CREATURE_TRAMPLE_xPOWER float="1.5" />
+  
+  <SCORE_CREATURE_FEAR_xPOWER float="1.75" />				<!--TODO-->
+  <SCORE_CREATURE_INTIMIDATE_xPOWER float="1.75" />			<!--TODO-->
+  <SCORE_CREATURE_SHADOW_xPOWER float="1.75" />				<!--TODO-->
+  
+  <SCORE_CREATURE_UNBLOCKABLE_xPOWER float="2.0" />
+  
+  <SCORE_CREATURE_PLAINSWALK_xPOWER float="2.0" />  <!-- these are only applicable if your opponent has land of the appropriate quality -->
+  <SCORE_CREATURE_ISLANDWALK_xPOWER float="2.0" />
+  <SCORE_CREATURE_SWAMPWALK_xPOWER float="2.0" />
+  <SCORE_CREATURE_MOUNTAINWALK_xPOWER float="2.0" />
+  <SCORE_CREATURE_FORESTWALK_xPOWER float="2.0" />
+  
+  <!-- Resilience -->
+  <SCORE_CREATURE_SHROUD_xPOWER float="1.25" />
+  <SCORE_CREATURE_SHROUD_xTOUGHNESS float="1.25" />
+  <SCORE_CREATURE_SHROUD_xABILITY float="1.25" />
+  
+  <SCORE_CREATURE_HEXPROOF_xPOWER float="1.35" />
+  <SCORE_CREATURE_HEXPROOF_xTOUGHNESS float="1.35" />
+  <SCORE_CREATURE_HEXPROOF_xABILITY float="1.35" />
+  
+  <SCORE_CREATURE_INDESTRUCTIBLE_xPOWER float="2.0" />
+  <SCORE_CREATURE_INDESTRUCTIBLE_xTOUGHNESS float="2.0" />
+  <SCORE_CREATURE_INDESTRUCTIBLE_xABILITY float="2.0" />
+  
+  <!-- Protection is odd in that it's too expensive to calculate it's true value on the fly.  Instead, apply a small multiplier to distinguish it from not-prot, because it's usually positive (midway between shroud/hexproof) -->
+  <SCORE_CREATURE_PROTECTION_MULTIPLIER float="1.1" />
+  
+  - <!-- 
+	Penalty for creatures that are attacking/blocking - this is in addition to everything else
+			and is designed to prevent pointless multiple attacks/blocks					
+
+  -->
+  <SCORE_CREATURE_COMBAT_INVOLVED float="-0.01" />
+  - <!-- 
+	PERMANENT BONUSES														
+			
+			Don't forget - these are bonuses. Good permanents will also have a 
+			knock-on effect to the score thanks to the look-ahead					
+
+  -->
+  
+  - <!-- Bonus for untapped land - this is in addition to everything else
+  -->
+  - <!-- 	Bonus for untapped permanents - this is in addition to everything else	
+  -->
+
+- <!-- 
+	Playscore for when things tap. This is to fix the problem when the AI looks so
+  far ahead, it sees things untap too, so it doesn't mind tapping them. This means
+  "It's slightly worse for something to be temporarily tapped, than to remain
+  untapped". Note that it applies to non-land too, but will need to be excluded
+  should we ever support Untap costs.
+  -->
+  <SCORE_PERMANENT_TAPPING float="-1.0" />
+
+  - <!-- 
+	CARDS IN HAND														
+			
+			Note that these are NOT modified by the default player modifiers
+			as the scores for your cards and theirs might be quite different		
+
+  -->
+  - <!-- 	(Base) Score for a nonpermanent visible card left in hand										
+  -->
+  <SCORE_CARD_HAND_VISIBLE float="100" />
+  
+  - <!-- 	(Full) Score for a hidden card left in hand - no modifiers as card cannot be seen
+  -->
+  <SCORE_CARD_HAND_HIDDEN float="500" />
+  
+  - <!-- 	Scalar for perceived value of permanent card in play while in your hand
+  -->
+  <PERMANENT_CARD_IN_HAND_SCALAR float="0.5" />
+  
+  <!-- Linearly interpolated scalar for the value of a card in your hand relative to the mana you have available -->
+  <SCORE_CARD_HAND_LOWER_LIMIT_SCALAR float="0.2" />
+  <SCORE_CARD_HAND_UPPER_LIMIT_SCALAR float="1.0" />
+  <HAND_MANA_WIDTH integer="3" />
+  
+  
+  - <!-- 	Score for having a nonzero number of cards in hand ("bluffing" bonus)
+  -->
+  <SCORE_HAS_CARDS_IN_HAND float="400" />
+  
+  
+  - <!-- 	Score for rolling the planar dice
+  -->
+  <SCORE_ROLLING_PLANAR_DICE float="200" />
+  
+  - <!-- 
+	GRAVEYARD														
+			
+			Multiplier for permanents in the graveyard								
+
+  -->
+  <SCORE_GRAVEYARD_MODIFIER float="1" />
+  - <!-- 
+	LIBRARIES														
+			
+			Library is now treated like a secondary life total
+			(though with a much steeper curve and lower overall score)
+			The formula is score = SCORE_LIBRARY_FULL * (1 - (decay / (libsize + decay)))
+
+  -->
+  - <!-- 							
+  -->
+  <SCORE_LIBRARY_FULL float="9000" />
+  <LIBRARY_DECAY_WIDTH float="5" />
+  
+  - <!-- 
+	LIFE TOTALS														
+			
+			Note that these are NOT modified by the default player modifiers
+			so you can have individual control over how this player views his
+			life total relative to his opponents'									
+
+  -->
+  - <!-- 	Score for each point of player's life total								
+  -->
+  <SCORE_ALLIED_LIFE_TOTAL_OVER_20 float="50" />
+  <SCORE_ALLIED_LIFE_TOTAL_15_TO_20 float="80" />
+  <SCORE_ALLIED_LIFE_TOTAL_10_TO_15 float="100" />
+  <SCORE_ALLIED_LIFE_TOTAL_5_TO_10 float="300" />
+  <SCORE_ALLIED_LIFE_TOTAL_0_TO_5 float="800" />
+  <SCORE_ALLIED_LIFE_TOTAL_NEGATIVE float="100" />  <!-- encourages defense at all costs -->
+  
+  <SCORE_ENEMY_LIFE_TOTAL_OVER_20 float="50" />
+  <SCORE_ENEMY_LIFE_TOTAL_15_TO_20 float="80" />
+  <SCORE_ENEMY_LIFE_TOTAL_10_TO_15 float="100" />
+  <SCORE_ENEMY_LIFE_TOTAL_5_TO_10 float="300" />
+  <SCORE_ENEMY_LIFE_TOTAL_0_TO_5 float="800" />
+  <SCORE_ENEMY_LIFE_TOTAL_NEGATIVE float="100" />	<!-- discourages overkill -->
+  
+  - <!-- 	An overall life total modifier to allow easy manipulation of the overall curve		
+  -->
+  <SCORE_LIFE_TOTAL_MODIFIER percentage="100" />
+  - <!-- 	Score for losing the game												
+  -->
+  <SCORE_LOSE_GAME float="-10000000" />
+  - <!-- 	Score for each point of opponent's life total							
+  -->
+  <SCORE_WIN_GAME float="10000000" />
+  - <!-- 
+	
+	**************************************************************************
+		
+		WEIGHTINGS
+			
+		These set how this brain weights different areas of scoring
+			
+	**************************************************************************
+	
+
+  -->
+  - <!-- 
+	OTHER PLAYERS
+	
+			How much this player cares about the other players						
+
+  -->
+  - <!-- 
+	Opponent scores are subtracted from the player's score. This weighting
+			is applied first though. A small value makes an aggressive player
+			who doesn't care what happens to the opponent as long as he's doing well,
+			whereas a large value (>100 if necessary) makes a player who will
+			sacrifice their own progress in order to keep their opponent down.
+				
+			100 makes a player who takes a balanced view of the game				
+
+  -->
+  <OPPONENT_WEIGHTING percentage="100" />
+  - <!-- 
+	Teammate scores (in 2HG) are added from the player's score. This weighting
+			is applied first. A small value makes a selfish player who will happily
+			screw their teammate if it might help them!								
+
+  -->
+  <TEAMMATE_WEIGHTING percentage="100" />
+  - <!-- 
+	Life is treated separately so you can configure opponents that value their life higher
+			than yours, but their permanents lower									
+
+  -->
+  <OPPONENT_LIFE_WEIGHTING percentage="-100" />
+  - <!-- 
+ We want to have the AI avatars as options for the custom duels by default.
+      Will specify if they are not to be included
+
+  -->
+  <INCLUDED_IN_CUSTOM_DUEL integer="1" />
+</CONFIG>

@@ -1,0 +1,164 @@
+<?xml version="1.0"?>
+<Material>
+	<Version>1.0</Version>
+	<Pass>
+		<PassDescription>A Simple Pass</PassDescription>
+		
+		<Texture Alias="frame" FileName="R"/>
+		<Texture Alias="face" FileName="missing"/>
+		<Texture Alias="shiny_mask" FileName="R_mask"/>
+		<Texture Alias="cube" FileName="CUBE_foil_03"/>
+		<Texture Alias="noise" FileName="foil_noise"/>
+		<Texture Alias="noise2" FileName="foil_noise2"/>
+		<Texture Alias="foilgrad" FileName="foil_grad"/>
+		
+		<Translucent Value="FALSE"/>
+		
+		<BlendState>
+			<BlendMode RenderTarget="0" ColSrcOption="SRC_ALPHA" ColDestOption="INV_SRC_ALPHA" ColOperation="ADD" AlphaSrcOption="SRC_ALPHA" AlphaDestOption="INV_SRC_ALPHA" AlphaOperation="ADD" SeperateAlpha="FALSE"/>
+			<AlphaTestInfo Enabled="0" ComparisonMode="LESS"/>
+			<AlphaToCoverage Enabled="FALSE"/>
+			<BlendEnable RenderTarget="0" Enabled="FALSE"/>
+			<WriteMask RenderTarget="0" Mask="RGBA"/>
+		</BlendState>
+		
+		
+		<DepthStencilState>
+			<Depth WriteMask="ALL" TestEnable="TRUE"/>
+		</DepthStencilState>
+		
+		<LightingRequirements>
+			<NeedsAdvancedLighting Value="FALSE" />
+			<NeedsPerPixelDiffuseColour Value="TRUE"/>
+			<NeedsPerPixelDiffuseLighting Value="TRUE"/>
+			<NeedsPerPixelSpecularLighting Value="TRUE"/>
+			<NeedsSpecularMask Value="TRUE"/>
+			<NeedsPerPixelAmbientLighting Value="TRUE"/>
+			<ReceivesShadows Value="TRUE" />
+			<CastsShadows Value="FALSE" />
+			<NeedsAmbientLight Value="TRUE" />
+		</LightingRequirements>
+		
+		<NeedsLightingSpaceVertexNormal Value="TRUE"/>
+		<NeedsWorldVertexPos Value="TRUE"/>
+		<NeedsWorldEyePos Value="TRUE"/>
+		<NeedsWorldLightDir Value="TRUE"/>
+		<NeedsSeperateObjectColour Value="TRUE"/>
+		<NeedsTimeInfo Value="TRUE" />
+		
+		<!-- remember to set the UsageHintTextureIndex so that we can use NPOT textures on non NPOT hardware -->
+		<TextureCoordSource
+			Alias="Tex0"
+			UVStream="0"
+			Scrolling="FALSE"
+			ScrollX="0.0"
+			ScrollY="0.0"
+			ScrollZ="0.0"
+			FlipBook="FALSE"
+			FramesX="1"
+			FramesY="1"
+			FlipBookSelect="FALSE"
+			FlipBookSelectFrame="0"
+			UsageHintTextureIndex="0"
+		/>
+		
+		<!-- remember to set the UsageHintTextureIndex so that we can use NPOT textures on non NPOT hardware -->
+		<TextureCoordSource
+			Alias="Tex1"
+			UVStream="1"
+			Scrolling="FALSE"
+			ScrollX="0.0"
+			ScrollY="0.0"
+			ScrollZ="0.0"
+			FlipBook="FALSE"
+			FramesX="1"
+			FramesY="1"
+			FlipBookSelect="FALSE"
+			FlipBookSelectFrame="0"
+			UsageHintTextureIndex="1"
+		/>
+		
+		<Sampler Alias="SAMPLER_Frame" Type="2D" MinFilter="LINEAR" MipFilter="LINEAR" MagFilter="LINEAR" AddressU="CLAMP" AddressV="CLAMP" AddressW="CLAMP"/>
+		<Sampler Alias="SAMPLER_Face" Type="2D" MinFilter="LINEAR" MipFilter="LINEAR" MagFilter="LINEAR" AddressU="CLAMP" AddressV="CLAMP" AddressW="CLAMP"/>
+		<Sampler Alias="SAMPLER_ShinyMask" Type="2D" MinFilter="LINEAR" MipFilter="LINEAR" MagFilter="LINEAR" AddressU="CLAMP" AddressV="CLAMP" AddressW="CLAMP"/>
+		<Sampler Alias="SAMPLER_Cubemap" Type="CUBE" MinFilter="LINEAR" MipFilter="LINEAR" MagFilter="LINEAR" AddressU="CLAMP" AddressV="CLAMP" AddressW="CLAMP"/>
+		<Sampler Alias="SAMPLER_Noise" Type="2D" MinFilter="LINEAR" MipFilter="LINEAR" MagFilter="LINEAR" AddressU="WRAP" AddressV="WRAP" AddressW="WRAP"/>
+		<Sampler Alias="SAMPLER_Noise2" Type="2D" MinFilter="LINEAR" MipFilter="LINEAR" MagFilter="LINEAR" AddressU="WRAP" AddressV="WRAP" AddressW="WRAP"/>
+		<Sampler Alias="SAMPLER_FoilGrad" Type="2D" MinFilter="LINEAR" MipFilter="LINEAR" MagFilter="LINEAR" AddressU="CLAMP" AddressV="CLAMP" AddressW="CLAMP"/>
+
+		<Constant Alias="EyeOffset" Type="float4" Value="0.0 0.0 0.0 0.0"/>
+		
+		<!-- There will probably be vertex\geometry shader sections in the future, so i have stuck the pixel shader stuff in its own section -->
+		<PixelShader>
+			<ManualShader>
+				<MainFunction Name="ps_main"/>
+				<ManualCode>
+					float4 ps_main(PS_IN In) : COLOR
+					{
+						float4 Out = 0;
+												
+						float2 frame_uvs = Get2DTexCoord( 0, In );
+						
+						float2 UV2 = 0;
+
+						if ( EyeOffset.w > 0 )
+							UV2 = GetLightingSpaceVertexPos(In).xy;
+						else
+							UV2 = GetLightingSpaceVertexPos(In).xz;
+
+						float3 noise = tex2D( SAMPLER_Noise, (UV2*.4)+float2(0, GetTime()*.002 ) ).rgb;
+						noise *= tex2D( SAMPLER_Noise2, (UV2*.4)-float2(GetTime()*.02, GetTime()*.04 ) ).rgb;
+						noise = noise * 4;
+												
+						float4 frame_colour = tex2D( SAMPLER_Frame, frame_uvs ).rgba;
+						float3 diffuse_colour = lerp( tex2D( SAMPLER_Face, Get2DTexCoord( 1, In ) ).rgb, frame_colour.rgb, frame_colour.a );
+												
+						float3 shiny_lighting = texCUBE(SAMPLER_Cubemap, reflect( normalize(EyeOffset.xyz-GetLightingSpaceVertexPos(In).xyz), GetLightingSpaceVertexNormal(In).xyz ) ).rgb;
+						
+						float shiny_amount = 1.0;
+						if( frame_colour.a > 0 )
+							shiny_amount = dot( tex2D( SAMPLER_ShinyMask, frame_uvs ).rgb, float3(0.3, 0.59, 0.11) );
+						else
+							shiny_amount = tex2D( SAMPLER_FoilGrad, float2( dot( diffuse_colour, float3(0.3, 0.59, 0.11) ), 0.5f) ).r;
+							
+						float3 ordinary_lighting = 0;
+						float3 specular = 0;
+						
+						for( int i=0; i&lt;4; i++ )
+						{
+							float3 light_colour = 0;
+							
+							float NdotL = saturate( dot( GetLightingSpaceVertexNormal(In).xyz , GetLightingSpaceLightDir( i, In ).xyz ) );
+						
+							float light_mul = (1-shiny_amount) * NdotL;
+							
+							float power = 0.0f;
+						
+							light_colour = GetLightColour( i, NdotL, In ).rgb;
+							if( NdotL )
+							{
+								float NdotH = saturate( dot( GetLightingSpaceVertexNormal(In).xyz , normalize( (GetLightingSpaceLightDir( i, In ).xyz) + GetLightingSpaceEyeDir( In ).xyz ) ) );
+								ordinary_lighting += 0.0 * diffuse_colour.rgb * light_colour * light_mul;
+								power = pow( NdotH, 40 );
+							}
+							else
+							{
+								light_colour = 0;
+							}
+							
+							specular += light_colour * power;
+						}
+						float3 spec_colour = 0.0;
+						float3 emissive = 0.8;
+						Out.rgb = lerp( ordinary_lighting, shiny_lighting, shiny_amount );
+						Out.rgb += noise*shiny_amount;
+						Out.rgb += (spec_colour * specular) + (diffuse_colour*emissive);
+						Out.a = 1;
+
+						return Out;
+					}
+				</ManualCode>
+			</ManualShader>
+		</PixelShader>
+	</Pass>
+</Material>

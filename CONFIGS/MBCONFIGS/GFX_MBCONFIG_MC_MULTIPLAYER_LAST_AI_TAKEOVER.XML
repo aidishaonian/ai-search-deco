@@ -1,0 +1,260 @@
+<?xml version="1.0"?>
+
+<CONFIG>
+
+  <!-- Type of box - Check GFX_Types.h for known message box types -->
+  <MB_TYPE integer="27"/>
+  <!-- Dimensions - with a fixed dimensions bool to either maintain the set width and height, or to adjust box size for content -->
+  <MB_FIXED_WIDTH       integer="0"/>
+  <MB_FIXED_HEIGHT      integer="0"/>
+  <MB_WIDTH             integer="1044"/>
+  <MB_HEIGHT            integer="515"/>
+
+
+  <!-- Background image -->
+  <MB_BG_IMAGE string="Art_Assets\Hud\resize_box00"/>
+  <!-- Background image padding - How much space is there between the image and the edge of the texture -->
+  <MB_BG_IMAGE_HOR_PADDING 	float="0.0"/>
+  <MB_BG_IMAGE_VERT_PADDING	float="0.0"/>
+  <!-- Background padding - How much space needs to be left between the edges of the image -->
+  <MB_BG_HOR_PADDING 	float="120.0"/>
+  <MB_BG_VERT_PADDING	float="43.0"/>
+  <!-- Background image border sizes - Used in AddQuadWithBorder to modify the edges of the image (Can be ommited if this call is not used to render the box) -->
+  <MB_BG_BORDER_LEFT    float="120.0"/>
+  <MB_BG_BORDER_TOP     float="0.0"/>
+  <MB_BG_BORDER_RIGHT	float="120.0"/>
+  <MB_BG_BORDER_BOTTOM  float="0.0"/>
+  <!-- Background colour -->
+  <MB_BG_COLOUR_R   integer="255"/>
+  <MB_BG_COLOUR_G   integer="255"/>
+  <MB_BG_COLOUR_B   integer="255"/>
+  <MB_BG_COLOUR_A   integer="255"/>
+
+  <!-- Position offsets -->
+  <MB_TITLE_VERT_OFFSET         float="-20"/>
+  <MB_BODY_VERT_OFFSET          float="0"/>
+  <MB_BUTTON_1_VERT_OFFSET      float="-50"/>
+  <MB_BUTTON_2_VERT_OFFSET      float="-50"/>
+
+  <MB_TITLE_HOR_OFFSET          float="0"/> <!-- -208.0 -->
+  <MB_BODY_HOR_OFFSET           float="0"/> <!-- -229.0 -->
+  <MB_BUTTON_1_HOR_OFFSET       float="0"/>
+  <MB_BUTTON_2_HOR_OFFSET       float="0"/>
+
+  <MB_CHOICE_1_HOR_OFFSET       float="0.0"/>
+  <MB_CHOICE_2_HOR_OFFSET       float="0.0"/>
+
+  <!--<MB_BODY_MAX_WIDTH        float="692.0"/>--> <!-- will get reduced via horizontal padding -->
+  <MB_BODY_MIN_HEIGHT           float="0.0"/>
+
+  <MB_TITLE_BODY_PADDING  integer="10"/>
+  <MB_BODY_BUTTON_PADDING integer="40"/>
+  <MB_BODY_CHOICE_PADDING integer="20"/>
+  
+  <!-- Title font -->
+  <MB_TITLE_FONT_SCALING    	float="1.0"/>
+  <MB_TITLE_FONT_COLOUR_R   	integer="215"/>
+  <MB_TITLE_FONT_COLOUR_G   	integer="194"/>
+  <MB_TITLE_FONT_COLOUR_B   	integer="118"/>
+  <MB_TITLE_FONT_COLOUR_A   	integer="255"/>
+
+  <!-- Title symbol font-->
+  <MB_TITLE_SYMBOL_FONT_SCALING float="0.5"/>
+
+  <!-- Body font -->
+  <MB_BODY_FONT_SCALING    		float="1.0"/>
+  <MB_BODY_FONT_BLENDMODE  		string="BZ_BLEND_MODE_ADDITIVE"/>
+  
+  <!-- Choice Positioning -->
+  <MB_CHOICES_HORIZONTAL    integer="0"/> <!-- 0 for Vertical // 1 for Horizontal -->
+  
+  <!-- Choice Spacing -->
+  <MB_CHOICE_HOR_SPACING    float="0"/>
+  <MB_CHOICE_VERT_SPACING   float="10"/>
+  
+  <!-- Choices -->
+  <MB_CHOICE_1                            string="CHOICE_CREATURES"/>
+  
+  <!--
+  <MB_CHOICE_1_IMAGE                      string="dataArt_Assets\Textures\choose_W"/>
+  <MB_CHOICE_1_IMAGE_WIDTH                float="0"/>
+  <MB_CHOICE_1_IMAGE_HEIGHT               float="0"/>
+  <MB_CHOICE_1_IMAGE_HOR_PADDING          float="60"/>
+  <MB_CHOICE_1_IMAGE_VERT_PADDING         float="60"/>
+  <MB_CHOICE_1_IMAGE_COLOUR_R             integer="255"/>
+  <MB_CHOICE_1_IMAGE_COLOUR_G             integer="255"/>
+  <MB_CHOICE_1_IMAGE_COLOUR_B             integer="255"/>
+  <MB_CHOICE_1_IMAGE_COLOUR_A             integer="255"/>
+  <MB_CHOICE_1_IMAGE_MIN_FOCUS_SCALE      float="0.75"/>
+  <MB_CHOICE_1_IMAGE_MAX_FOCUS_SCALE      float="1.0"/>
+  
+  <MB_CHOICE_1_IMAGE_HIGHLIGHT            string="dataArt_Assets\Textures\mc_circ_highlight"/>
+  <MB_CHOICE_1_IMAGE_HIGHLIGHT_WIDTH      float="0"/>
+  <MB_CHOICE_1_IMAGE_HIGHLIGHT_HEIGHT     float="0"/>
+  <MB_CHOICE_1_IMAGE_HIGHLIGHT_COLOUR_R   integer="255"/>
+  <MB_CHOICE_1_IMAGE_HIGHLIGHT_COLOUR_G   integer="255"/>
+  <MB_CHOICE_1_IMAGE_HIGHLIGHT_COLOUR_B   integer="255"/>
+  <MB_CHOICE_1_IMAGE_HIGHLIGHT_COLOUR_A   integer="255"/>
+    -->
+  
+  <MB_CHOICE_1_LABEL_TAG                    string="MCQ_CREATURES"/>
+
+  <MB_CHOICE_1_TEXT_BG_IMAGE                string="Art_Assets\Textures\highlight_textbutton" />
+  <MB_CHOICE_1_TEXT_BG_WIDTH                float="512"/>
+  <MB_CHOICE_1_TEXT_BG_HEIGHT               float="0"/>
+  <MB_CHOICE_1_TEXT_BG_HOR_PADDING          float="30"/>
+  <MB_CHOICE_1_TEXT_BG_VERT_PADDING         float="15"/>
+  <MB_CHOICE_1_TEXT_BG_COLOUR_R             integer="255"/>
+  <MB_CHOICE_1_TEXT_BG_COLOUR_G             integer="255"/>
+  <MB_CHOICE_1_TEXT_BG_COLOUR_B             integer="255"/>
+  <MB_CHOICE_1_TEXT_BG_COLOUR_A             integer="0"/>
+  <MB_CHOICE_1_TEXT_BG_HIGHLIGHT_COLOUR_R   integer="255"/>
+  <MB_CHOICE_1_TEXT_BG_HIGHLIGHT_COLOUR_G   integer="255"/>
+  <MB_CHOICE_1_TEXT_BG_HIGHLIGHT_COLOUR_B   integer="255"/>
+  <MB_CHOICE_1_TEXT_BG_HIGHLIGHT_COLOUR_A   integer="255"/>
+  <MB_CHOICE_1_TEXT_BG_INACTIVE_COLOUR_R    integer="255"/>
+  <MB_CHOICE_1_TEXT_BG_INACTIVE_COLOUR_G    integer="255"/>
+  <MB_CHOICE_1_TEXT_BG_INACTIVE_COLOUR_B    integer="255"/>
+  <MB_CHOICE_1_TEXT_BG_INACTIVE_COLOUR_A    integer="0"/>
+
+  <MB_CHOICE_1_TEXT_FONT                    	string="MB_CHOICE"/>
+  <MB_CHOICE_1_TEXT_FONT_SCALING            	float="1.0"/>
+  <MB_CHOICE_1_TEXT_FONT_COLOUR_R           	integer="204"/>
+  <MB_CHOICE_1_TEXT_FONT_COLOUR_G           	integer="204"/>
+  <MB_CHOICE_1_TEXT_FONT_COLOUR_B           	integer="204"/>
+  <MB_CHOICE_1_TEXT_FONT_COLOUR_A           	integer="255"/>
+  <MB_CHOICE_1_TEXT_FONT_HIGHLIGHT_COLOUR_R 	integer="255"/>
+  <MB_CHOICE_1_TEXT_FONT_HIGHLIGHT_COLOUR_G 	integer="255"/>
+  <MB_CHOICE_1_TEXT_FONT_HIGHLIGHT_COLOUR_B 	integer="255"/>
+  <MB_CHOICE_1_TEXT_FONT_HIGHLIGHT_COLOUR_A 	integer="255"/>
+  <MB_CHOICE_1_TEXT_FONT_INACTIVE_COLOUR_R  	integer="102"/>
+  <MB_CHOICE_1_TEXT_FONT_INACTIVE_COLOUR_G  	integer="102"/>
+  <MB_CHOICE_1_TEXT_FONT_INACTIVE_COLOUR_B  	integer="102"/>
+  <MB_CHOICE_1_TEXT_FONT_INACTIVE_COLOUR_A  	integer="255"/>
+  <MB_CHOICE_1_TEXT_FONT_BLENDMODE          	string="BZ_BLEND_MODE_ADDITIVE"/>
+  
+  <MB_CHOICE_1_TEXT_SYMBOLFONT            		string="SYMBOLS"/>
+  <MB_CHOICE_1_TEXT_SYMBOLFONT_SCALING	  		float="0.5"/>
+  <MB_CHOICE_1_TEXT_SYMBOLFONT_COLOUR_R   		integer="255"/>
+  <MB_CHOICE_1_TEXT_SYMBOLFONT_COLOUR_G   		integer="255"/>
+  <MB_CHOICE_1_TEXT_SYMBOLFONT_COLOUR_B   		integer="255"/>
+  <MB_CHOICE_1_TEXT_SYMBOLFONT_COLOUR_A   		integer="255"/>
+  <MB_CHOICE_1_TEXT_SYMBOLFONT_BLENDMODE		string="BZ_BLEND_MODE_NORMAL"/>
+
+  
+  
+  <MB_CHOICE_2                            string="CHOICE_PLAYERS"/>
+  
+  <!--
+  <MB_CHOICE_2_IMAGE                      string="Art_Assets\Textures\choose_U"/>
+  <MB_CHOICE_2_IMAGE_WIDTH                float="0"/>
+  <MB_CHOICE_2_IMAGE_HEIGHT               float="0"/>
+  <MB_CHOICE_2_IMAGE_HOR_PADDING          float="60"/>
+  <MB_CHOICE_2_IMAGE_VERT_PADDING         float="60"/>
+  <MB_CHOICE_2_IMAGE_COLOUR_R             integer="255"/>
+  <MB_CHOICE_2_IMAGE_COLOUR_G             integer="255"/>
+  <MB_CHOICE_2_IMAGE_COLOUR_B             integer="255"/>
+  <MB_CHOICE_2_IMAGE_COLOUR_A             integer="255"/>
+  <MB_CHOICE_2_IMAGE_MIN_FOCUS_SCALE      float="0.75"/>
+  <MB_CHOICE_2_IMAGE_MAX_FOCUS_SCALE      float="1.0"/>
+  
+  <MB_CHOICE_2_IMAGE_HIGHLIGHT            string="dataArt_Assets\Textures\mc_circ_highlight"/>
+  <MB_CHOICE_2_IMAGE_HIGHLIGHT_WIDTH      float="0"/>
+  <MB_CHOICE_2_IMAGE_HIGHLIGHT_HEIGHT     float="0"/>
+  <MB_CHOICE_2_IMAGE_HIGHLIGHT_COLOUR_R   integer="255"/>
+  <MB_CHOICE_2_IMAGE_HIGHLIGHT_COLOUR_G   integer="255"/>
+  <MB_CHOICE_2_IMAGE_HIGHLIGHT_COLOUR_B   integer="255"/>
+  <MB_CHOICE_2_IMAGE_HIGHLIGHT_COLOUR_A   integer="255"/>
+  -->
+  
+  <MB_CHOICE_2_LABEL_TAG                    string="MCQ_PLAYERS"/>
+
+  <MB_CHOICE_2_TEXT_BG_IMAGE                string="Art_Assets\Textures\highlight_textbutton" />
+  <MB_CHOICE_2_TEXT_BG_WIDTH                float="512"/>
+  <MB_CHOICE_2_TEXT_BG_HEIGHT               float="0"/>
+  <MB_CHOICE_2_TEXT_BG_HOR_PADDING          float="30"/>
+  <MB_CHOICE_2_TEXT_BG_VERT_PADDING         float="15"/>
+  <MB_CHOICE_2_TEXT_BG_COLOUR_R             integer="255"/>
+  <MB_CHOICE_2_TEXT_BG_COLOUR_G             integer="255"/>
+  <MB_CHOICE_2_TEXT_BG_COLOUR_B             integer="255"/>
+  <MB_CHOICE_2_TEXT_BG_COLOUR_A             integer="0"/>
+  <MB_CHOICE_2_TEXT_BG_HIGHLIGHT_COLOUR_R   integer="255"/>
+  <MB_CHOICE_2_TEXT_BG_HIGHLIGHT_COLOUR_G   integer="255"/>
+  <MB_CHOICE_2_TEXT_BG_HIGHLIGHT_COLOUR_B   integer="255"/>
+  <MB_CHOICE_2_TEXT_BG_HIGHLIGHT_COLOUR_A   integer="255"/>
+  <MB_CHOICE_2_TEXT_BG_INACTIVE_COLOUR_R    integer="255"/>
+  <MB_CHOICE_2_TEXT_BG_INACTIVE_COLOUR_G    integer="255"/>
+  <MB_CHOICE_2_TEXT_BG_INACTIVE_COLOUR_B    integer="255"/>
+  <MB_CHOICE_2_TEXT_BG_INACTIVE_COLOUR_A    integer="0"/>
+
+  <MB_CHOICE_2_TEXT_FONT                    	string="MB_CHOICE"/>
+  <MB_CHOICE_2_TEXT_FONT_SCALING            	float="1.0"/>
+  <MB_CHOICE_2_TEXT_FONT_COLOUR_R           	integer="204"/>
+  <MB_CHOICE_2_TEXT_FONT_COLOUR_G           	integer="204"/>
+  <MB_CHOICE_2_TEXT_FONT_COLOUR_B           	integer="204"/>
+  <MB_CHOICE_2_TEXT_FONT_COLOUR_A           	integer="255"/>
+  <MB_CHOICE_2_TEXT_FONT_HIGHLIGHT_COLOUR_R 	integer="255"/>
+  <MB_CHOICE_2_TEXT_FONT_HIGHLIGHT_COLOUR_G 	integer="255"/>
+  <MB_CHOICE_2_TEXT_FONT_HIGHLIGHT_COLOUR_B 	integer="255"/>
+  <MB_CHOICE_2_TEXT_FONT_HIGHLIGHT_COLOUR_A 	integer="255"/>
+  <MB_CHOICE_2_TEXT_FONT_INACTIVE_COLOUR_R  	integer="102"/>
+  <MB_CHOICE_2_TEXT_FONT_INACTIVE_COLOUR_G  	integer="102"/>
+  <MB_CHOICE_2_TEXT_FONT_INACTIVE_COLOUR_B  	integer="102"/>
+  <MB_CHOICE_2_TEXT_FONT_INACTIVE_COLOUR_A  	integer="255"/>
+  <MB_CHOICE_2_TEXT_FONT_BLENDMODE          	string="BZ_BLEND_MODE_ADDITIVE"/>
+
+  <MB_CHOICE_2_TEXT_SYMBOLFONT            		string="SYMBOLS"/>
+  <MB_CHOICE_2_TEXT_SYMBOLFONT_SCALING	  		float="0.5"/>
+  <MB_CHOICE_2_TEXT_SYMBOLFONT_COLOUR_R   		integer="255"/>
+  <MB_CHOICE_2_TEXT_SYMBOLFONT_COLOUR_G   		integer="255"/>
+  <MB_CHOICE_2_TEXT_SYMBOLFONT_COLOUR_B   		integer="255"/>
+  <MB_CHOICE_2_TEXT_SYMBOLFONT_COLOUR_A   		integer="255"/>
+  <MB_CHOICE_2_TEXT_SYMBOLFONT_BLENDMODE		string="BZ_BLEND_MODE_NORMAL"/>
+  
+  <!-- Buttons -->
+
+  <!-- Highlight Reference colours
+    <A_PRESS_COLOUR_R  integer="126"/>
+    <A_PRESS_COLOUR_G  integer="158"/>
+    <A_PRESS_COLOUR_B  integer="22"/>
+    <A_PRESS_COLOUR_A  integer="255"/>
+    
+    <B_PRESS_COLOUR_R  integer="240"/>
+    <B_PRESS_COLOUR_G  integer="0"/>
+    <B_PRESS_COLOUR_B  integer="0"/>
+    <B_PRESS_COLOUR_A  integer="255"/>
+
+    <X_PRESS_COLOUR_R  integer="40"/> 
+    <X_PRESS_COLOUR_G  integer="70"/>
+    <X_PRESS_COLOUR_B  integer="216"/>
+    <X_PRESS_COLOUR_A  integer="255"/>
+
+    <Y_PRESS_COLOUR_R  integer="250"/>
+    <Y_PRESS_COLOUR_G  integer="150"/>
+    <Y_PRESS_COLOUR_B  integer="0"/>
+    <Y_PRESS_COLOUR_A  integer="255"/>
+    -->
+
+  <!-- Text tag reference
+    <OK_TAG               string="OK"/>
+    <CANCEL_TAG           string="CANCEL"/>
+    <BACK_TAG             string="BACK"/>
+    <MULLIGAN_TAG         string="MULLIGAN"/>
+    <KEEP_HAND_TAG        string="KEEP_HAND"/>
+    <CONTINUE_TAG         string="CONTINUE"/>
+    <DONT_SHOW_AGAIN_TAG  string="DONT_SHOW_AGAIN"/>
+    -->
+
+  <!-- button 1 -->
+  <MB_BUTTON_1                  	string="BUTTON_OK"/>
+  <MB_BUTTON_1_TEXT_TAG         	string="OK"/>
+
+  <!-- colours -->
+
+  <!-- button 2 -->
+  <MB_BUTTON_2                  	string="BUTTON_CANCEL"/>
+  <MB_BUTTON_2_TEXT_TAG         	string="CANCEL"/>
+  
+  <!-- colours -->
+
+</CONFIG>

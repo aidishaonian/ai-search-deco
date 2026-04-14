@@ -1,0 +1,124 @@
+<?xml version="1.0"?>
+
+<tutorial id="2" name="TUTORIAL_2_NAME" description="TUTORIAL_2_DESCRIPTION">
+	
+	<players>
+		<ai 	deck="D14_LESSON_TWO_AI" personality="TUT_SORCERIES_DECKNAME" />
+		<human 	deck="D14_LESSON_TWO_PLAYER" />
+		<human_plays_first />
+	</players>
+	
+	<actions>	
+	
+		<draw_opening_hands />
+		<!-- Turn 1: Opponent 1 -->
+		<waitfor step="STEP_MAIN_1" />
+		<allow_free_action free_action="TRUE" />	
+		
+	</actions>
+	
+	<optional_actions>
+	
+		<!-- As the opponent casts Taste of Blood  -->
+		<optional_action>
+			<condition>
+				<filter type="FE_TYPE" operator="OP_EQUALS" int_value="CARD_TYPE_SORCERY"/>
+				<filter type="FE_CONTROLLER" operator="OP_EQUALS" player_value="TTO_OPPONENT"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_STACK"/>
+				<filter type="FE_CARD_NAME" operator="OP_EQUALS" string_value="TASTE_OF_BLOOD"/>
+				<test result_count="1" />
+			</condition>
+			<then>
+				<voiceover source="TUTORIAL063" />
+				<message title="TUT2_OPTIONAL_1_TITLE" tag="TUT2_OPTIONAL_1_BODY" />
+			</then>
+		</optional_action>
+		
+		<!-- As the opponent casts Daggerdrome Imp -->
+		<optional_action>
+			<condition>
+				<filter type="FE_TYPE" operator="OP_EQUALS" int_value="CARD_TYPE_CREATURE"/>
+				<filter type="FE_CONTROLLER" operator="OP_EQUALS" player_value="TTO_OPPONENT"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_STACK"/>
+				<filter type="FE_CARD_NAME" operator="OP_EQUALS" string_value="DAGGERDROME_IMP"/>
+				<test result_count="1" />
+			</condition>
+			<then>
+				<force_card_hint hint="HINT_FLYING"/>
+			</then>
+		</optional_action>
+		
+		<!-- As the player first draws Monstrous Growth -->
+		<optional_action>
+			<condition>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_HAND"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" player_value="TTO_PLAYER"/>
+				<filter type="FE_CARD_NAME" operator="OP_EQUALS" string_value="MONSTROUS_GROWTH"/>
+				<test result_count="1" />
+			</condition>
+			<then>
+				<voiceover source="TUTORIAL064" />
+				<message title="TUT2_OPTIONAL_2_TITLE" tag="TUT2_OPTIONAL_2_BODY" />
+			</then>
+		</optional_action>
+		
+		<!-- As Daggerdrome Imp attacks -->
+		<optional_action>
+			<condition step="STEP_DECLARE_ATTACKERS">
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_BATTLEFIELD"/>
+				<filter type="FE_CONTROLLER" operator="OP_EQUALS" player_value="TTO_OPPONENT"/>
+				<filter type="FE_CARD_NAME" operator="OP_EQUALS" string_value="DAGGERDROME_IMP"/>
+				<filter type="FE_IS_ATTACKING" operator="OP_EQUALS" bool_value="TRUE"/>
+				<test result_count="1" />
+			</condition>
+			<then>
+				<voiceover source="TUTORIAL065" source_touch="TUTORIAL068" source_x360="TUTORIAL066" source_controller="TUTORIAL066" source_ps3="TUTORIAL067"/>
+				<message title="TUT2_OPTIONAL_3_TITLE" tag="TUT2_OPTIONAL_3_BODY" />
+			</then>
+		</optional_action>
+		
+		<!-- As the player first casts Monstrous Growth 
+		<optional_action>
+			<condition>
+				<filter type="FE_TYPE" operator="OP_EQUALS" int_value="CARD_TYPE_SORCERY"/>
+				<filter type="FE_CONTROLLER" operator="OP_EQUALS" player_value="TTO_PLAYER"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_STACK"/>
+				<filter type="FE_CARD_NAME" operator="OP_EQUALS" string_value="MONSTROUS_GROWTH"/>
+				<test result_count="1" />
+			</condition>
+			<then>
+				<voiceover source="TUTORIAL069" source_touch="TUTORIAL071" source_controller="TUTORIAL070"/>
+				<message title="TUT2_OPTIONAL_4_TITLE" tag="TUT2_OPTIONAL_4_BODY" />
+			</then>
+		</optional_action>-->
+		
+		<!-- As the player first draws Spiked Baloth -->
+		<optional_action>
+			<condition>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_HAND"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" player_value="TTO_PLAYER"/>
+				<filter type="FE_CARD_NAME" operator="OP_EQUALS" string_value="SPIKED_BALOTH"/>
+				<test result_count="1" />
+			</condition>
+			<then>
+				<force_card_hint hint="HINT_TRAMPLE"/>
+			</then>
+		</optional_action>
+		
+		<!-- As the player first draws Prey Upon -->
+		<optional_action>
+			<condition>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_HAND"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" player_value="TTO_PLAYER"/>
+				<filter type="FE_CARD_NAME" operator="OP_EQUALS" string_value="PREY_UPON"/>
+				<test result_count="1" />
+			</condition>
+			<then>
+				<voiceover source="TUTORIAL072" />
+				<message title="TUT2_OPTIONAL_5_TITLE" tag="TUT2_OPTIONAL_5_BODY" />
+			</then>
+		</optional_action>
+		
+	</optional_actions>
+	
+</tutorial>

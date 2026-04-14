@@ -1,0 +1,143 @@
+<?xml version="1.0"?>
+
+<tutorial id="5" name="TUTORIAL_1_NAME" description="TUTORIAL_1_DESCRIPTION">
+	
+	<players>
+		<ai 	deck="D14_LESSON_FIVE_AI" personality="TUT_ACTIVATED_ABILITIES_DECKNAME" />
+		<human 	deck="D14_LESSON_FIVE_PLAYER" />
+		<human_plays_first />
+	</players>
+	
+	<actions>	
+		
+		<draw_opening_hands />
+		<!-- Turn 1: Player 1 -->
+		<waitfor step="STEP_MAIN_1" />
+		<allow_free_action free_action="TRUE" />
+		
+	</actions>
+	
+	<optional_actions>
+
+		<!-- As the player first draws Staff of the Magus -->
+		<optional_action>
+			<condition>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_HAND"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" player_value="TTO_PLAYER"/>
+				<filter type="FE_CARD_NAME" operator="OP_EQUALS" string_value="STAFF_OF_THE_WILD_MAGUS"/>
+				<test result_count="1" />
+			</condition>
+			<then>
+				<voiceover source="TUTORIAL092" />
+				<message title="TUT5_OPTIONAL_1_TITLE" tag="TUT5_OPTIONAL_1_BODY" />
+			</then>
+		</optional_action>
+		
+		<!-- As the opponent casts Watercourser -->
+		<optional_action>
+			<condition>
+				<filter type="FE_TYPE" operator="OP_EQUALS" int_value="CARD_TYPE_CREATURE"/>
+				<filter type="FE_CONTROLLER" operator="OP_EQUALS" player_value="TTO_OPPONENT"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_STACK"/>
+				<filter type="FE_CARD_NAME" operator="OP_EQUALS" string_value="WATERCOURSER"/>
+				<test result_count="1" />
+			</condition>
+			<then>
+				<voiceover source="TUTORIAL093" />
+				<message title="TUT5_OPTIONAL_2_TITLE" tag="TUT5_OPTIONAL_2_BODY" />
+			</then>
+		</optional_action>
+		
+		<!-- As the Player casts Bonesplitter -->
+		<optional_action>
+			<condition>
+				<filter type="FE_CONTROLLER" operator="OP_EQUALS" player_value="TTO_PLAYER"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_STACK"/>
+				<filter type="FE_CARD_NAME" operator="OP_EQUALS" string_value="BONESPLITTER"/>
+				<test result_count="1" />
+			</condition>
+			<then>
+				<voiceover source="TUTORIAL094" />
+				<message title="TUT5_OPTIONAL_3_TITLE" tag="TUT5_OPTIONAL_3_BODY" />
+				<voiceover source="TUTORIAL095" source_touch="TUTORIAL018" source_x360="TUTORIAL096" source_controller="TUTORIAL096" source_ps3="TUTORIAL097"/>
+				<message title="TUT5_OPTIONAL_4_TITLE" tag="TUT5_OPTIONAL_4_BODY" />
+			</then>
+		</optional_action>
+		
+		<!-- When the creature with Bonesplitter equipped leaves the battlefield -->
+		<optional_action>
+			<event event_type="ABOUT_TO_LEAVE_BATTLEFIELD" card_name="BONESPLITTER"/>
+			<then>
+				<voiceover source="TUTORIAL098" />
+				<message title="TUT5_OPTIONAL_5_TITLE" tag="TUT5_OPTIONAL_5_BODY" />
+			</then>
+		</optional_action>
+		
+		<!-- As the opponent casts Archivist -->
+		<optional_action>
+			<condition>
+				<filter type="FE_CONTROLLER" operator="OP_EQUALS" player_value="TTO_OPPONENT"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_STACK"/>
+				<filter type="FE_CARD_NAME" operator="OP_EQUALS" string_value="ARCHIVIST"/>
+				<test result_count="1" />
+			</condition>
+			<then>
+				<voiceover source="TUTORIAL099" />
+				<message title="TUT5_OPTIONAL_6_TITLE" tag="TUT5_OPTIONAL_6_BODY" />
+			</then>
+		</optional_action>
+		
+		<!-- As the Player casts Jade Mage -->
+		<optional_action>
+			<condition>
+				<filter type="FE_CONTROLLER" operator="OP_EQUALS" player_value="TTO_PLAYER"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_STACK"/>
+				<filter type="FE_CARD_NAME" operator="OP_EQUALS" string_value="JADE_MAGE"/>
+				<test result_count="1" />
+			</condition>
+			<then>
+				<voiceover source="TUTORIAL100" />
+				<message title="TUT5_OPTIONAL_7_TITLE" tag="TUT5_OPTIONAL_7_BODY" />
+			</then>
+		</optional_action>
+		
+		<!-- Once Jade Mage is on the battle field -->
+		<optional_action>
+			<condition>
+				<filter type="FE_CONTROLLER" operator="OP_EQUALS" player_value="TTO_PLAYER"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_BATTLEFIELD"/>
+				<filter type="FE_CARD_NAME" operator="OP_EQUALS" string_value="JADE_MAGE"/>
+				<test result_count="1" />
+			</condition>
+			<then>
+				<voiceover source="TUTORIAL101" source_touch="TUTORIAL104" source_x360="TUTORIAL102" source_controller="TUTORIAL102" source_ps3="TUTORIAL103"/>
+				<message title="TUT5_OPTIONAL_8_TITLE" tag="TUT5_OPTIONAL_8_BODY" />
+			</then>
+		</optional_action>
+		
+		<!-- Jade Mage ability on the stack and the player has 3 untapped lands -->
+		<optional_action>
+			<condition>
+				<filter type="FE_CONTROLLER" operator="OP_EQUALS" player_value="TTO_PLAYER"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_BATTLEFIELD"/>
+				<filter type="FE_CARD_NAME" operator="OP_EQUALS" string_value="JADE_MAGE"/>
+				<test result_count="1" count_condition="ABILITY_ON_STACK"/>
+			</condition>
+			
+			<condition>
+				<filter type="FE_CONTROLLER" operator="OP_EQUALS" player_value="TTO_PLAYER"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_BATTLEFIELD"/>
+				<filter type="FE_TYPE" operator="OP_EQUALS" int_value="CARD_TYPE_LAND"/>
+				<filter type="FE_IS_TAPPED" operator="OP_EQUALS" bool_value="FALSE"/>
+				<test result_count="3" operator="OP_GREATER_THAN_OR_EQUAL_TO"/>
+			</condition>
+			
+			<then>
+				<voiceover source="TUTORIAL105" />
+				<message title="TUT5_OPTIONAL_9_TITLE" tag="TUT5_OPTIONAL_9_BODY" />
+			</then>
+		</optional_action>
+		
+	</optional_actions>
+		
+</tutorial>

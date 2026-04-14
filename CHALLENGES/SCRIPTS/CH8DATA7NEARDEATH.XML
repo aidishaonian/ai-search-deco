@@ -1,0 +1,60 @@
+<?xml version="1.0"?>
+
+<!-- save file name (.xyl) -->
+<challenge_build output_filename="challenge_8">
+  <!-- EASY CHALLENGE: Trample and Multiple Blockers -->
+  <!-- Player ID = 0 for Actual Player -->
+  <!-- Personality is from \AI_Opponents -->
+  <player id="0" team_id="0" personality="D14_DEFAULT_PERSONALITY" deck="CHALLENGE_HARD_NEAR_DEATH_PLAYER" primary_player="1" />
+  <player id="0" team_id="1" personality="D14_NEAR_DEATH_DECKNAME" deck="CHALLENGE_HARD_NEAR_DEATH_AI" />
+
+  <actions>
+    <!-- PLAYER 0 -->
+    <!-- LANDS -->
+    <!-- Draw the whole deck (count - 1)-->
+    <DRAW_CARDS team_id="0" player_id="0" count="-1"/>
+    <GO_TO_TURN_STEP team_id="0" player_id="0" step="STEP_MAIN_1"/>
+
+    <!-- CARDS -->
+    <MOVE_LAND team_id="0" player_id="0" type="PLAINS" zone="ZONE_IN_PLAY" repeat="2" />
+	<MOVE_LAND team_id="0" player_id="0" type="MOUNTAIN" zone="ZONE_IN_PLAY" repeat="1" />
+
+    <MOVE_CARD team_id="0" player_id="0" card="NEARDEATH_EXPERIENCE_348544" zone="ZONE_IN_PLAY"/>
+    <MOVE_CARD team_id="0" player_id="0" card="GLORY_SEEKER_348439" zone="ZONE_IN_PLAY" repeat="1" />
+	<PLAY_QUERY_CARD team_id="0" player_id="0" card="SCOURGE_OF_THE_NOBILIS_348502" target_team_id="0" target_player_id="0" target_card="GLORY_SEEKER_348439"  />
+    <UNTAP_LAND team_id="0" player_id="0" />
+	<MOVE_CARD team_id="0" player_id="0" card="BASANDRA_BATTLE_SERAPH_348498" zone="ZONE_IN_PLAY"/>
+	<PLAY_QUERY_CARD team_id="0" player_id="0" card="SCOURGE_OF_THE_NOBILIS_348502" target_team_id="0" target_player_id="0" target_card="BASANDRA_BATTLE_SERAPH_348498"  />
+ 
+    <!-- PLAYER 1 -->
+    <!-- LANDS -->
+    <DRAW_CARDS team_id="1" player_id="0" count="-1"/>
+    <GO_TO_TURN_STEP team_id="1" player_id="0" step="STEP_MAIN_1"/>
+    <MOVE_LAND team_id="1" player_id="0" type="FOREST" zone="ZONE_IN_PLAY" repeat="6" />
+
+    <!-- CARDS -->
+	<STATE_BASED_ACTIONS_SET_ENABLED enabled="0"/>
+    <MOVE_CARD team_id="1" player_id="0" card="PRIMORDIAL_HYDRA_CH8" zone="ZONE_IN_PLAY"/>
+    <ADD_COUNTER team_id="1" player_id="0" card="PRIMORDIAL_HYDRA_CH8" count="4" type="+1/+1"/>
+    <STATE_BASED_ACTIONS_SET_ENABLED enabled="1"/>
+    <MOVE_CARD team_id="1" player_id="0" card="FANGREN_FIRSTBORN_CH8" zone="ZONE_IN_PLAY" />
+	<MOVE_CARD team_id="1" player_id="0" card="PRIMAL_RAGE_348421" zone="ZONE_IN_PLAY" />
+	<MOVE_CARD team_id="1" player_id="0" card="BESTIAL_MENACE_CH8" zone="ZONE_GRAVEYARD" />
+	<OBTAIN_TOKEN team_id="1" player_id="0" card="TOKEN_WOLF_2_2_G_CH8" />
+	<OBTAIN_TOKEN team_id="1" player_id="0" card="TOKEN_ELEPHANT_3_3_G_CH8" />
+	
+	<GO_TO_TURN_STEP team_id="0" player_id="0" step="STEP_MAIN_1"/>
+	<GO_TO_TURN_STEP team_id="1" player_id="0" step="STEP_MAIN_1"/>
+	<ADD_COUNTER team_id="1" player_id="0" card="PRIMORDIAL_HYDRA_CH8" count="1" type="+1/+1"/>
+	<MOVE_LAND team_id="0" player_id="0" type="MOUNTAIN" zone="ZONE_LIBRARY" repeat="48"/>
+
+    <MOVE_LAND team_id="1" player_id="0" type="FOREST" zone="ZONE_LIBRARY" repeat="48"/>
+	<TAP_LAND team_id="1" player_id="0" type="FOREST" repeat="6" />
+
+    <!-- LIFE -->
+    <SET_LIFE team_id="0" player_id="0" life="2"/>
+    <SET_LIFE team_id="1" player_id="0" life="15"/>
+
+    <SAVE_AND_QUIT/>
+  </actions>
+</challenge_build>

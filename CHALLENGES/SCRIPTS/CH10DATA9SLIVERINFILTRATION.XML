@@ -1,0 +1,85 @@
+<?xml version="1.0"?>
+
+<!-- save file name (.xyl) -->
+<challenge_build output_filename="challenge_10">
+  <!-- EASY CHALLENGE: Trample and Multiple Blockers -->
+  <!-- Player ID = 0 for Actual Player -->
+  <!-- Personality is from \AI_Opponents -->
+  <player id="0" team_id="0" personality="D14_DEFAULT_PERSONALITY" deck="CHALLENGE_HARD_SLIVER_INFILTRATION_PLAYER" primary_player="1" />
+  <player id="0" team_id="1" personality="D14_SLIVER_INFILTRATION_DECKNAME" deck="CHALLENGE_HARD_SLIVER_INFILTRATION_AI" />
+
+  <actions>
+    <!-- PLAYER 0 -->
+    <!-- LANDS -->
+    <!-- Draw the whole deck (count - 1)-->
+    <DRAW_CARDS team_id="0" player_id="0" count="-1"/>
+    <GO_TO_TURN_STEP team_id="0" player_id="0" step="STEP_MAIN_1"/>
+
+    <!-- CARDS -->
+    <MOVE_LAND team_id="0" player_id="0" type="PLAINS" zone="ZONE_IN_PLAY"  />
+    <MOVE_LAND team_id="0" player_id="0" type="ISLAND" zone="ZONE_IN_PLAY" repeat="2" />
+	<MOVE_LAND team_id="0" player_id="0" type="MOUNTAIN" zone="ZONE_IN_PLAY" repeat="1" />
+	<MOVE_LAND team_id="0" player_id="0" type="FOREST" zone="ZONE_IN_PLAY" repeat="3" />
+
+    <MOVE_CARD team_id="0" player_id="0" card="TIDAL_KRAKEN_348452" zone="ZONE_IN_PLAY"/>
+    <MOVE_CARD team_id="0" player_id="0" card="QUICKSILVER_AMULET_348446" zone="ZONE_IN_PLAY"/>
+    <MOVE_CARD team_id="0" player_id="0" card="CULLING_DAIS_348548" zone="ZONE_IN_PLAY"/>
+	<ADD_COUNTER team_id="0" player_id="0" card="CULLING_DAIS_348548" count="2" type="CHARGE"/>  
+ 
+    <!-- PLAYER 1 -->
+    <!-- LANDS -->
+    <DRAW_CARDS team_id="1" player_id="0" count="-1"/>
+    <GO_TO_TURN_STEP team_id="1" player_id="0" step="STEP_MAIN_1"/>
+    <MOVE_LAND team_id="1" player_id="0" type="SWAMP" zone="ZONE_IN_PLAY" repeat="3" />
+    <MOVE_LAND team_id="1" player_id="0" type="FOREST" zone="ZONE_IN_PLAY" repeat="4" />
+
+    <!-- CARDS -->
+    <MOVE_CARD team_id="1" player_id="0" card="PRIZED_UNICORN_345320" zone="ZONE_IN_PLAY" />
+	<MOVE_CARD team_id="1" player_id="0" card="WALL_OF_BONE_348560" zone="ZONE_IN_PLAY" />
+	<MOVE_CARD team_id="1" player_id="0" card="CAUSTIC_HOUND_348525" zone="ZONE_IN_PLAY" />
+	<MOVE_CARD team_id="1" player_id="0" card="BODY_OF_JUKAI_348430" zone="ZONE_IN_PLAY" />
+	<MOVE_CARD team_id="1" player_id="0" card="DARKSTEEL_GARGOYLE_348493" zone="ZONE_IN_PLAY" />
+	<MOVE_CARD team_id="1" player_id="0" card="PLATED_SLAGWURM_359686" zone="ZONE_IN_PLAY" />
+	
+	<GO_TO_TURN_STEP team_id="0" player_id="0" step="STEP_MAIN_1"/>
+	
+	<MOVE_CARD team_id="0" player_id="0" card="PREDATOR_DRAGON_348475" zone="ZONE_LIBRARY"/>
+	<MOVE_LAND team_id="0" player_id="0" type="ISLAND" zone="ZONE_LIBRARY" repeat="1" />
+	<MOVE_CARD team_id="0" player_id="0" card="MARKOV_WARLORD_348494" zone="ZONE_LIBRARY"/>
+	<MOVE_LAND team_id="0" player_id="0" type="SWAMP" zone="ZONE_LIBRARY" repeat="1" />
+	<MOVE_CARD team_id="0" player_id="0" card="MEMNITE_348470" zone="ZONE_LIBRARY" repeat="1" />
+	<MOVE_CARD team_id="0" player_id="0" card="CONQUERING_MANTICORE_348906" zone="ZONE_LIBRARY"/>
+	<MOVE_LAND team_id="0" player_id="0" type="PLAINS" zone="ZONE_LIBRARY" repeat="1" />
+	<MOVE_CARD team_id="0" player_id="0" card="NETHERBORN_PHALANX_348542" zone="ZONE_LIBRARY"/>
+	<MOVE_CARD team_id="0" player_id="0" card="EMBLEM_OF_THE_WARMIND_348503" zone="ZONE_LIBRARY"/>
+	<MOVE_LAND team_id="0" player_id="0" type="MOUNTAIN" zone="ZONE_LIBRARY" repeat="2" />
+	<MOVE_CARD team_id="0" player_id="0" card="ORNITHOPTER_348509" zone="ZONE_LIBRARY" repeat="3" />
+	<MOVE_CARD team_id="0" player_id="0" card="AURATOUCHED_MAGE_348455" zone="ZONE_LIBRARY"/>
+	<MOVE_LAND team_id="0" player_id="0" type="FOREST" zone="ZONE_LIBRARY" repeat="2" />
+	<MOVE_CARD team_id="0" player_id="0" card="HEART_SLIVER_349276" zone="ZONE_LIBRARY"/>
+	<MOVE_CARD team_id="0" player_id="0" card="MUSCLE_SLIVER_348536" zone="ZONE_LIBRARY"/>
+	<MOVE_CARD team_id="0" player_id="0" card="VIRULENT_SLIVER_348535" zone="ZONE_LIBRARY" repeat="1" />
+	<MOVE_CARD team_id="0" player_id="0" card="FIREWAKE_SLIVER_348553" zone="ZONE_LIBRARY"/>
+	<MOVE_CARD team_id="0" player_id="0" card="MUSCLE_SLIVER_348536" zone="ZONE_LIBRARY" repeat="2" />
+	<MOVE_CARD team_id="0" player_id="0" card="BONESPLITTER_SLIVER_349275" zone="ZONE_LIBRARY"/>
+	<MOVE_CARD team_id="0" player_id="0" card="BLADES_OF_VELIS_VEL_348506" zone="ZONE_LIBRARY"/>
+	<MOVE_LAND team_id="0" player_id="0" type="SWAMP" zone="ZONE_LIBRARY"/>
+	<MOVE_CARD team_id="0" player_id="0" card="CHANGELING_TITAN_348507" zone="ZONE_LIBRARY"/>
+	<MOVE_LAND team_id="0" player_id="0" type="SWAMP" zone="ZONE_LIBRARY"/>
+	<MOVE_CARD team_id="0" player_id="0" card="SLIVER_LEGION_349278" zone="ZONE_LIBRARY"/>
+	<MOVE_CARD team_id="0" player_id="0" card="RORIX_BLADEWING_348448" zone="ZONE_LIBRARY"/>
+	<MOVE_CARD team_id="0" player_id="0" card="TIDAL_SURGE_348538" zone="ZONE_LIBRARY"/>
+	<MOVE_CARD team_id="0" player_id="0" card="PROTEAN_HULK_349009" zone="ZONE_LIBRARY"/>
+	<MOVE_CARD team_id="0" player_id="0" card="BLIGHTSTEEL_COLOSSUS_348457" zone="ZONE_LIBRARY"/>
+
+    <MOVE_LAND team_id="1" player_id="0" type="FOREST" zone="ZONE_LIBRARY" repeat="43"/>
+	<TAP_LAND team_id="1" player_id="0" type="SWAMP" />
+	<TAP_LAND team_id="1" player_id="0" type="FOREST" repeat="1" />
+
+    <!-- LIFE -->
+    <SET_LIFE team_id="0" player_id="0" life="1"/>
+    <SET_LIFE team_id="1" player_id="0" life="14"/>
+
+    <SAVE_AND_QUIT/>
+  </actions>
+</challenge_build>

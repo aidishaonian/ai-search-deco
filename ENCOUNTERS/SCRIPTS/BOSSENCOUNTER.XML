@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+
+<!-- save file name (.xyl) -->
+<challenge_build output_filename="encounter_3">
+  <!-- EASY CHALLENGE: Trample and Multiple Blockers -->
+  <!-- Player ID = 0 for Actual Player -->
+  <!-- Personality is from \AI_Opponents -->
+  <player id="0" team_id="0" personality="D14_CHANDRA_DECKNAME" > 
+   <deck manual_lands="1" auto_lands="0">
+  </deck>
+  </player>
+   <player id="1" team_id="0" personality="D14_CHANDRA_DECKNAME" primary_player="1"> 
+  <deck manual_lands="1" auto_lands="0">
+  </deck>
+  </player>
+  
+  <player id="0" team_id="1" personality="D14_RAMAZ_DECKNAME" deck="D14_URG_BOSS_DECK" />
+
+
+
+  <actions>
+    <!-- PLAYER 0 -->
+    <!-- LANDS -->
+    <!-- Draw the whole deck (count - 1)-->
+	<DRAW_CARDS team_id="1" player_id="0" count="7"/>
+	
+	<SET_LIFE team_id="1" player_id="0" life="40"/>
+	<SET_LIFE team_id="0" player_id="0" life="30"/>
+
+    <SAVE_AND_QUIT/>
+  </actions>
+</challenge_build>
