@@ -1,0 +1,86 @@
+; file=PAUSE_MENU_BOOT.LOL
+; lua_signature=\x1bLua
+; version=0x51
+; format=0x5F
+; endianness=little
+; int_size=4
+; size_t_size=4
+; instruction_size=4
+; number_size=8
+; integral_flag=0
+
+; ============================================================
+; PROTO PAUSE_MENU_BOOT.LOL
+; source=None
+; linedefined=0 lastlinedefined=0
+; numparams=0 is_vararg=2 nups=0 maxstack=4
+; code=47 consts=20 protos=0 lineinfo=0 locvars=0 upvalues=0
+; constants:
+;   K[0] = 'ZoneBrowser'
+;   K[1] = 'CloseZoneBrowser'
+;   K[2] = 'ui'
+;   K[3] = 'set_focus_stack'
+;   K[4] = 'main_stack'
+;   K[5] = 'require'
+;   K[6] = 'menus.in_game.paused_bg'
+;   K[7] = 'menus.in_game.paused'
+;   K[8] = 'menus'
+;   K[9] = 'in_game'
+;   K[10] = 'paused'
+;   K[11] = 'send_message'
+;   K[12] = 'message'
+;   K[13] = 'set_values'
+;   K[14] = 'setup_menu'
+;   K[15] = True
+;   K[16] = 'push'
+;   K[17] = 'paused_bg'
+;   K[18] = 'send_menu_to_bottom'
+;   K[19] = 'bring_menu_to_top'
+; instructions:
+0001 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'ZoneBrowser'
+0002 [line None] SELF       A=0   B=0   C=257 Bx=257    sBx=-130814 raw=0x0040400B ; R0, K[1]='CloseZoneBrowser'
+0003 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0004 [line None] GETGLOBAL  A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008005 ; 'ui'
+0005 [line None] SELF       A=0   B=0   C=259 Bx=259    sBx=-130812 raw=0x0040C00B ; R0, K[3]='set_focus_stack'
+0006 [line None] GETGLOBAL  A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010085 ; 'main_stack'
+0007 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0008 [line None] GETGLOBAL  A=0   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014005 ; 'require'
+0009 [line None] LOADK      A=1   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018041 ; 'menus.in_game.paused_bg'
+0010 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0011 [line None] GETGLOBAL  A=0   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014005 ; 'require'
+0012 [line None] LOADK      A=1   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C041 ; 'menus.in_game.paused'
+0013 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0014 [line None] GETGLOBAL  A=0   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020005 ; 'menus'
+0015 [line None] GETTABLE   A=0   B=0   C=265 Bx=265    sBx=-130806 raw=0x00424006 ; R0, K[9]='in_game'
+0016 [line None] GETTABLE   A=0   B=0   C=266 Bx=266    sBx=-130805 raw=0x00428006 ; R0, K[10]='paused'
+0017 [line None] SELF       A=0   B=0   C=267 Bx=267    sBx=-130804 raw=0x0042C00B ; R0, K[11]='send_message'
+0018 [line None] GETGLOBAL  A=2   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030085 ; 'message'
+0019 [line None] GETTABLE   A=2   B=2   C=269 Bx=1293   sBx=-129778 raw=0x01434086 ; R2, K[13]='set_values'
+0020 [line None] NEWTABLE   A=3   B=0   C=1   Bx=1      sBx=-131070 raw=0x000040CA
+0021 [line None] SETTABLE   A=3   B=270 C=271 Bx=138511 sBx=7440    raw=0x8743C0C9 ; K[14]='setup_menu', K[15]=True
+0022 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0023 [line None] GETGLOBAL  A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008005 ; 'ui'
+0024 [line None] SELF       A=0   B=0   C=272 Bx=272    sBx=-130799 raw=0x0044000B ; R0, K[16]='push'
+0025 [line None] GETGLOBAL  A=2   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020085 ; 'menus'
+0026 [line None] GETTABLE   A=2   B=2   C=265 Bx=1289   sBx=-129782 raw=0x01424086 ; R2, K[9]='in_game'
+0027 [line None] GETTABLE   A=2   B=2   C=273 Bx=1297   sBx=-129774 raw=0x01444086 ; R2, K[17]='paused_bg'
+0028 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0029 [line None] GETGLOBAL  A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008005 ; 'ui'
+0030 [line None] SELF       A=0   B=0   C=272 Bx=272    sBx=-130799 raw=0x0044000B ; R0, K[16]='push'
+0031 [line None] GETGLOBAL  A=2   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020085 ; 'menus'
+0032 [line None] GETTABLE   A=2   B=2   C=265 Bx=1289   sBx=-129782 raw=0x01424086 ; R2, K[9]='in_game'
+0033 [line None] GETTABLE   A=2   B=2   C=266 Bx=1290   sBx=-129781 raw=0x01428086 ; R2, K[10]='paused'
+0034 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0035 [line None] GETGLOBAL  A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008005 ; 'ui'
+0036 [line None] SELF       A=0   B=0   C=274 Bx=274    sBx=-130797 raw=0x0044800B ; R0, K[18]='send_menu_to_bottom'
+0037 [line None] GETGLOBAL  A=2   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020085 ; 'menus'
+0038 [line None] GETTABLE   A=2   B=2   C=265 Bx=1289   sBx=-129782 raw=0x01424086 ; R2, K[9]='in_game'
+0039 [line None] GETTABLE   A=2   B=2   C=273 Bx=1297   sBx=-129774 raw=0x01444086 ; R2, K[17]='paused_bg'
+0040 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0041 [line None] GETGLOBAL  A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008005 ; 'ui'
+0042 [line None] SELF       A=0   B=0   C=275 Bx=275    sBx=-130796 raw=0x0044C00B ; R0, K[19]='bring_menu_to_top'
+0043 [line None] GETGLOBAL  A=2   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020085 ; 'menus'
+0044 [line None] GETTABLE   A=2   B=2   C=265 Bx=1289   sBx=-129782 raw=0x01424086 ; R2, K[9]='in_game'
+0045 [line None] GETTABLE   A=2   B=2   C=266 Bx=1290   sBx=-129781 raw=0x01428086 ; R2, K[10]='paused'
+0046 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0047 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0

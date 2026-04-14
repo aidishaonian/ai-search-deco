@@ -1,0 +1,116 @@
+; file=LOGIC/MENUS/SECRET_MENU/CAROUSEL_TEST.LOL
+; lua_signature=\x1bLua
+; version=0x51
+; format=0x5F
+; endianness=little
+; int_size=4
+; size_t_size=4
+; instruction_size=4
+; number_size=8
+; integral_flag=0
+
+; ============================================================
+; PROTO LOGIC/MENUS/SECRET_MENU/CAROUSEL_TEST.LOL
+; source=None
+; linedefined=0 lastlinedefined=0
+; numparams=0 is_vararg=2 nups=0 maxstack=3
+; code=17 consts=8 protos=4 lineinfo=0 locvars=0 upvalues=0
+; constants:
+;   K[0] = 'module'
+;   K[1] = 'lube'
+;   K[2] = 'menu_logic'
+;   K[3] = 'on_push'
+;   K[4] = 'on_event'
+;   K[5] = 201.0
+;   K[6] = 202.0
+;   K[7] = 203.0
+; instructions:
+0001 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'module'
+0002 [line None] VARARG     A=1   B=2   C=0   Bx=1024   sBx=-130047 raw=0x01000065 ; A=1 B=2 C=0
+0003 [line None] GETGLOBAL  A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004085 ; 'lube'
+0004 [line None] GETTABLE   A=2   B=2   C=258 Bx=1282   sBx=-129789 raw=0x01408086 ; R2, K[2]='menu_logic'
+0005 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0006 [line None] CLOSURE    A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000024 ; proto[0]
+0007 [line None] SETGLOBAL  A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C007 ; 'on_push'
+0008 [line None] GETGLOBAL  A=0   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010005 ; 'on_event'
+0009 [line None] CLOSURE    A=1   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004064 ; proto[1]
+0010 [line None] SETTABLE   A=0   B=261 C=1   Bx=133633 sBx=2562    raw=0x82804009 ; K[5]=201.0, R1
+0011 [line None] GETGLOBAL  A=0   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010005 ; 'on_event'
+0012 [line None] CLOSURE    A=1   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008064 ; proto[2]
+0013 [line None] SETTABLE   A=0   B=262 C=1   Bx=134145 sBx=3074    raw=0x83004009 ; K[6]=202.0, R1
+0014 [line None] GETGLOBAL  A=0   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010005 ; 'on_event'
+0015 [line None] CLOSURE    A=1   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C064 ; proto[3]
+0016 [line None] SETTABLE   A=0   B=263 C=1   Bx=134657 sBx=3586    raw=0x83804009 ; K[7]=203.0, R1
+0017 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/SECRET_MENU/CAROUSEL_TEST.LOL.0
+  ; source=None
+  ; linedefined=3 lastlinedefined=5
+  ; numparams=1 is_vararg=0 nups=0 maxstack=2
+  ; code=1 consts=0 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; instructions:
+  0001 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/SECRET_MENU/CAROUSEL_TEST.LOL.1
+  ; source=None
+  ; linedefined=7 lastlinedefined=11
+  ; numparams=3 is_vararg=0 nups=0 maxstack=5
+  ; code=8 consts=4 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'event'
+  ;   K[1] = 'click'
+  ;   K[2] = 'print'
+  ;   K[3] = 'clicked button'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'event'
+  0002 [line None] GETTABLE   A=3   B=3   C=257 Bx=1793   sBx=-129278 raw=0x01C040C6 ; R3, K[1]='click'
+  0003 [line None] EQ         A=0   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C017 ; R2, R3
+  0004 [line None] JMP        A=0   B=256 C=2   Bx=131074 sBx=3       raw=0x80008016 ; target=8
+  0005 [line None] GETGLOBAL  A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C5 ; 'print'
+  0006 [line None] LOADK      A=4   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C101 ; 'clicked button'
+  0007 [line None] CALL       A=3   B=2   C=1   Bx=1025   sBx=-130046 raw=0x010040DC ; func=R3 args=2 rets=1
+  0008 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/SECRET_MENU/CAROUSEL_TEST.LOL.2
+  ; source=None
+  ; linedefined=13 lastlinedefined=17
+  ; numparams=3 is_vararg=0 nups=0 maxstack=5
+  ; code=8 consts=4 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'event'
+  ;   K[1] = 'click'
+  ;   K[2] = 'print'
+  ;   K[3] = 'clicked button'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'event'
+  0002 [line None] GETTABLE   A=3   B=3   C=257 Bx=1793   sBx=-129278 raw=0x01C040C6 ; R3, K[1]='click'
+  0003 [line None] EQ         A=0   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C017 ; R2, R3
+  0004 [line None] JMP        A=0   B=256 C=2   Bx=131074 sBx=3       raw=0x80008016 ; target=8
+  0005 [line None] GETGLOBAL  A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C5 ; 'print'
+  0006 [line None] LOADK      A=4   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C101 ; 'clicked button'
+  0007 [line None] CALL       A=3   B=2   C=1   Bx=1025   sBx=-130046 raw=0x010040DC ; func=R3 args=2 rets=1
+  0008 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/SECRET_MENU/CAROUSEL_TEST.LOL.3
+  ; source=None
+  ; linedefined=19 lastlinedefined=23
+  ; numparams=3 is_vararg=0 nups=0 maxstack=5
+  ; code=8 consts=4 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'event'
+  ;   K[1] = 'click'
+  ;   K[2] = 'print'
+  ;   K[3] = 'clicked button'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'event'
+  0002 [line None] GETTABLE   A=3   B=3   C=257 Bx=1793   sBx=-129278 raw=0x01C040C6 ; R3, K[1]='click'
+  0003 [line None] EQ         A=0   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C017 ; R2, R3
+  0004 [line None] JMP        A=0   B=256 C=2   Bx=131074 sBx=3       raw=0x80008016 ; target=8
+  0005 [line None] GETGLOBAL  A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C5 ; 'print'
+  0006 [line None] LOADK      A=4   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C101 ; 'clicked button'
+  0007 [line None] CALL       A=3   B=2   C=1   Bx=1025   sBx=-130046 raw=0x010040DC ; func=R3 args=2 rets=1
+  0008 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0

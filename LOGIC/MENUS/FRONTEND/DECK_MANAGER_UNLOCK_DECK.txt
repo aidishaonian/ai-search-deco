@@ -1,0 +1,304 @@
+; file=LOGIC/MENUS/FRONTEND/DECK_MANAGER_UNLOCK_DECK.LOL
+; lua_signature=\x1bLua
+; version=0x51
+; format=0x5F
+; endianness=little
+; int_size=4
+; size_t_size=4
+; instruction_size=4
+; number_size=8
+; integral_flag=0
+
+; ============================================================
+; PROTO LOGIC/MENUS/FRONTEND/DECK_MANAGER_UNLOCK_DECK.LOL
+; source=None
+; linedefined=0 lastlinedefined=0
+; numparams=0 is_vararg=2 nups=0 maxstack=3
+; code=26 consts=11 protos=5 lineinfo=0 locvars=0 upvalues=0
+; constants:
+;   K[0] = 'module'
+;   K[1] = 'lube'
+;   K[2] = 'menu_logic'
+;   K[3] = 'on_event'
+;   K[4] = 'system'
+;   K[5] = 'id'
+;   K[6] = 'a_button'
+;   K[7] = 'b_button'
+;   K[8] = 'on_focus'
+;   K[9] = 'on_message'
+;   K[10] = 'on_pop'
+; instructions:
+0001 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'module'
+0002 [line None] VARARG     A=1   B=2   C=0   Bx=1024   sBx=-130047 raw=0x01000065 ; A=1 B=2 C=0
+0003 [line None] GETGLOBAL  A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004085 ; 'lube'
+0004 [line None] GETTABLE   A=2   B=2   C=258 Bx=1282   sBx=-129789 raw=0x01408086 ; R2, K[2]='menu_logic'
+0005 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0006 [line None] GETGLOBAL  A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C005 ; 'on_event'
+0007 [line None] GETGLOBAL  A=1   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004045 ; 'lube'
+0008 [line None] GETTABLE   A=1   B=1   C=260 Bx=772    sBx=-130299 raw=0x00C10046 ; R1, K[4]='system'
+0009 [line None] GETTABLE   A=1   B=1   C=261 Bx=773    sBx=-130298 raw=0x00C14046 ; R1, K[5]='id'
+0010 [line None] GETTABLE   A=1   B=1   C=262 Bx=774    sBx=-130297 raw=0x00C18046 ; R1, K[6]='a_button'
+0011 [line None] CLOSURE    A=2   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000A4 ; proto[0]
+0012 [line None] SETTABLE   A=0   B=1   C=2   Bx=514    sBx=-130557 raw=0x00808009 ; R1, R2
+0013 [line None] GETGLOBAL  A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C005 ; 'on_event'
+0014 [line None] GETGLOBAL  A=1   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004045 ; 'lube'
+0015 [line None] GETTABLE   A=1   B=1   C=260 Bx=772    sBx=-130299 raw=0x00C10046 ; R1, K[4]='system'
+0016 [line None] GETTABLE   A=1   B=1   C=261 Bx=773    sBx=-130298 raw=0x00C14046 ; R1, K[5]='id'
+0017 [line None] GETTABLE   A=1   B=1   C=263 Bx=775    sBx=-130296 raw=0x00C1C046 ; R1, K[7]='b_button'
+0018 [line None] CLOSURE    A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x000040A4 ; proto[1]
+0019 [line None] SETTABLE   A=0   B=1   C=2   Bx=514    sBx=-130557 raw=0x00808009 ; R1, R2
+0020 [line None] CLOSURE    A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008024 ; proto[2]
+0021 [line None] SETGLOBAL  A=0   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020007 ; 'on_focus'
+0022 [line None] CLOSURE    A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C024 ; proto[3]
+0023 [line None] SETGLOBAL  A=0   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024007 ; 'on_message'
+0024 [line None] CLOSURE    A=0   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010024 ; proto[4]
+0025 [line None] SETGLOBAL  A=0   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028007 ; 'on_pop'
+0026 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/FRONTEND/DECK_MANAGER_UNLOCK_DECK.LOL.0
+  ; source=None
+  ; linedefined=3 lastlinedefined=39
+  ; numparams=3 is_vararg=0 nups=0 maxstack=10
+  ; code=99 consts=37 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'event'
+  ;   K[1] = 'click'
+  ;   K[2] = 'user'
+  ;   K[3] = 'check_for_online'
+  ;   K[4] = 'deck_id'
+  ;   K[5] = 'DeckManager'
+  ;   K[6] = 'ConsumeSpecificDeckToken'
+  ;   K[7] = 'onPressConsumeDeckToken'
+  ;   K[8] = 'menus'
+  ;   K[9] = 'play'
+  ;   K[10] = None
+  ;   K[11] = 'dprint'
+  ;   K[12] = 'menus.play.campaign_screen exists'
+  ;   K[13] = 'main_stack'
+  ;   K[14] = 'contains_menu'
+  ;   K[15] = 'campaign_screen'
+  ;   K[16] = 'Cunlock_deck campaign = true'
+  ;   K[17] = 'Cunlock_deck deck_manager = true'
+  ;   K[18] = 'wheel_deck_selector'
+  ;   K[19] = 'deck_selector_pane'
+  ;   K[20] = 'refresh locked decks'
+  ;   K[21] = 'deck_selector_menu'
+  ;   K[22] = 'send_message'
+  ;   K[23] = 'message'
+  ;   K[24] = 'set_values'
+  ;   K[25] = 'refresh_locked_decks'
+  ;   K[26] = True
+  ;   K[27] = 'select_deck_uid'
+  ;   K[28] = 'campaign'
+  ;   K[29] = 'is_deck_manager'
+  ;   K[30] = 'frontend'
+  ;   K[31] = 'deck_manager'
+  ;   K[32] = 'reset_info'
+  ;   K[33] = 'hide_unlock'
+  ;   K[34] = 'refresh_carousels'
+  ;   K[35] = 'dlg'
+  ;   K[36] = 'pop'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'event'
+  0002 [line None] GETTABLE   A=3   B=3   C=257 Bx=1793   sBx=-129278 raw=0x01C040C6 ; R3, K[1]='click'
+  0003 [line None] EQ         A=0   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C017 ; R2, R3
+  0004 [line None] JMP        A=0   B=256 C=93  Bx=131165 sBx=94      raw=0x80174016 ; target=99
+  0005 [line None] GETGLOBAL  A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C5 ; 'user'
+  0006 [line None] GETTABLE   A=3   B=3   C=259 Bx=1795   sBx=-129276 raw=0x01C0C0C6 ; R3, K[3]='check_for_online'
+  0007 [line None] LOADBOOL   A=4   B=1   C=0   Bx=512    sBx=-130559 raw=0x00800102 ; set R4=True skip_next=0
+  0008 [line None] CALL       A=3   B=2   C=2   Bx=1026   sBx=-130045 raw=0x010080DC ; func=R3 args=2 rets=2
+  0009 [line None] TEST       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000DA ; A=3 B=0 C=0
+  0010 [line None] JMP        A=0   B=256 C=87  Bx=131159 sBx=88      raw=0x8015C016 ; target=99
+  0011 [line None] GETTABLE   A=3   B=0   C=260 Bx=260    sBx=-130811 raw=0x004100C6 ; R0, K[4]='deck_id'
+  0012 [line None] TEST       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000DA ; A=3 B=0 C=0
+  0013 [line None] JMP        A=0   B=256 C=4   Bx=131076 sBx=5       raw=0x80010016 ; target=19
+  0014 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'DeckManager'
+  0015 [line None] SELF       A=3   B=3   C=262 Bx=1798   sBx=-129273 raw=0x01C180CB ; R3, K[6]='ConsumeSpecificDeckToken'
+  0016 [line None] GETTABLE   A=5   B=0   C=260 Bx=260    sBx=-130811 raw=0x00410146 ; R0, K[4]='deck_id'
+  0017 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0018 [line None] JMP        A=0   B=256 C=2   Bx=131074 sBx=3       raw=0x80008016 ; target=22
+  0019 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'DeckManager'
+  0020 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='onPressConsumeDeckToken'
+  0021 [line None] CALL       A=3   B=2   C=1   Bx=1025   sBx=-130046 raw=0x010040DC ; func=R3 args=2 rets=1
+  0022 [line None] LOADBOOL   A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C2 ; set R3=False skip_next=0
+  0023 [line None] LOADBOOL   A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000102 ; set R4=False skip_next=0
+  0024 [line None] GETGLOBAL  A=5   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020145 ; 'menus'
+  0025 [line None] GETTABLE   A=5   B=5   C=265 Bx=2825   sBx=-128246 raw=0x02C24146 ; R5, K[9]='play'
+  0026 [line None] EQ         A=1   B=5   C=266 Bx=2826   sBx=-128245 raw=0x02C28057 ; R5, K[10]=None
+  0027 [line None] JMP        A=0   B=256 C=15  Bx=131087 sBx=16      raw=0x8003C016 ; target=44
+  0028 [line None] GETGLOBAL  A=5   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C145 ; 'dprint'
+  0029 [line None] LOADK      A=6   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030181 ; 'menus.play.campaign_screen exists'
+  0030 [line None] CALL       A=5   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100415C ; func=R5 args=2 rets=1
+  0031 [line None] GETGLOBAL  A=5   B=0   C=13  Bx=13     sBx=-131058 raw=0x00034145 ; 'main_stack'
+  0032 [line None] SELF       A=5   B=5   C=270 Bx=2830   sBx=-128241 raw=0x02C3814B ; R5, K[14]='contains_menu'
+  0033 [line None] GETGLOBAL  A=7   B=0   C=8   Bx=8      sBx=-131063 raw=0x000201C5 ; 'menus'
+  0034 [line None] GETTABLE   A=7   B=7   C=265 Bx=3849   sBx=-127222 raw=0x03C241C6 ; R7, K[9]='play'
+  0035 [line None] GETTABLE   A=7   B=7   C=271 Bx=3855   sBx=-127216 raw=0x03C3C1C6 ; R7, K[15]='campaign_screen'
+  0036 [line None] CALL       A=5   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180815C ; func=R5 args=3 rets=2
+  0037 [line None] TEST       A=5   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000015A ; A=5 B=0 C=0
+  0038 [line None] JMP        A=0   B=256 C=8   Bx=131080 sBx=9       raw=0x80020016 ; target=48
+  0039 [line None] GETGLOBAL  A=5   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C145 ; 'dprint'
+  0040 [line None] LOADK      A=6   B=0   C=16  Bx=16     sBx=-131055 raw=0x00040181 ; 'Cunlock_deck campaign = true'
+  0041 [line None] CALL       A=5   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100415C ; func=R5 args=2 rets=1
+  0042 [line None] LOADBOOL   A=3   B=1   C=0   Bx=512    sBx=-130559 raw=0x008000C2 ; set R3=True skip_next=0
+  0043 [line None] JMP        A=0   B=256 C=3   Bx=131075 sBx=4       raw=0x8000C016 ; target=48
+  0044 [line None] GETGLOBAL  A=5   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C145 ; 'dprint'
+  0045 [line None] LOADK      A=6   B=0   C=17  Bx=17     sBx=-131054 raw=0x00044181 ; 'Cunlock_deck deck_manager = true'
+  0046 [line None] CALL       A=5   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100415C ; func=R5 args=2 rets=1
+  0047 [line None] LOADBOOL   A=4   B=1   C=0   Bx=512    sBx=-130559 raw=0x00800102 ; set R4=True skip_next=0
+  0048 [line None] GETGLOBAL  A=5   B=0   C=13  Bx=13     sBx=-131058 raw=0x00034145 ; 'main_stack'
+  0049 [line None] SELF       A=5   B=5   C=270 Bx=2830   sBx=-128241 raw=0x02C3814B ; R5, K[14]='contains_menu'
+  0050 [line None] GETGLOBAL  A=7   B=0   C=8   Bx=8      sBx=-131063 raw=0x000201C5 ; 'menus'
+  0051 [line None] GETTABLE   A=7   B=7   C=274 Bx=3858   sBx=-127213 raw=0x03C481C6 ; R7, K[18]='wheel_deck_selector'
+  0052 [line None] GETTABLE   A=7   B=7   C=275 Bx=3859   sBx=-127212 raw=0x03C4C1C6 ; R7, K[19]='deck_selector_pane'
+  0053 [line None] CALL       A=5   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180815C ; func=R5 args=3 rets=2
+  0054 [line None] TEST       A=5   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000015A ; A=5 B=0 C=0
+  0055 [line None] JMP        A=0   B=256 C=15  Bx=131087 sBx=16      raw=0x8003C016 ; target=72
+  0056 [line None] GETGLOBAL  A=5   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C145 ; 'dprint'
+  0057 [line None] LOADK      A=6   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050181 ; 'refresh locked decks'
+  0058 [line None] CALL       A=5   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100415C ; func=R5 args=2 rets=1
+  0059 [line None] GETGLOBAL  A=5   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020145 ; 'menus'
+  0060 [line None] GETTABLE   A=5   B=5   C=274 Bx=2834   sBx=-128237 raw=0x02C48146 ; R5, K[18]='wheel_deck_selector'
+  0061 [line None] GETTABLE   A=5   B=5   C=277 Bx=2837   sBx=-128234 raw=0x02C54146 ; R5, K[21]='deck_selector_menu'
+  0062 [line None] SELF       A=5   B=5   C=278 Bx=2838   sBx=-128233 raw=0x02C5814B ; R5, K[22]='send_message'
+  0063 [line None] GETGLOBAL  A=7   B=0   C=23  Bx=23     sBx=-131048 raw=0x0005C1C5 ; 'message'
+  0064 [line None] GETTABLE   A=7   B=7   C=280 Bx=3864   sBx=-127207 raw=0x03C601C6 ; R7, K[24]='set_values'
+  0065 [line None] NEWTABLE   A=8   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001020A
+  0066 [line None] SETTABLE   A=8   B=281 C=282 Bx=144154 sBx=13083   raw=0x8CC68209 ; K[25]='refresh_locked_decks', K[26]=True
+  0067 [line None] GETTABLE   A=9   B=0   C=260 Bx=260    sBx=-130811 raw=0x00410246 ; R0, K[4]='deck_id'
+  0068 [line None] SETTABLE   A=8   B=283 C=9   Bx=144905 sBx=13834   raw=0x8D824209 ; K[27]='select_deck_uid', R9
+  0069 [line None] SETTABLE   A=8   B=284 C=3   Bx=145411 sBx=14340   raw=0x8E00C209 ; K[28]='campaign', R3
+  0070 [line None] SETTABLE   A=8   B=285 C=4   Bx=145924 sBx=14853   raw=0x8E810209 ; K[29]='is_deck_manager', R4
+  0071 [line None] CALL       A=5   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200415C ; func=R5 args=4 rets=1
+  0072 [line None] GETGLOBAL  A=5   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020145 ; 'menus'
+  0073 [line None] GETTABLE   A=5   B=5   C=286 Bx=2846   sBx=-128225 raw=0x02C78146 ; R5, K[30]='frontend'
+  0074 [line None] GETTABLE   A=5   B=5   C=287 Bx=2847   sBx=-128224 raw=0x02C7C146 ; R5, K[31]='deck_manager'
+  0075 [line None] EQ         A=1   B=5   C=266 Bx=2826   sBx=-128245 raw=0x02C28057 ; R5, K[10]=None
+  0076 [line None] JMP        A=0   B=256 C=18  Bx=131090 sBx=19      raw=0x80048016 ; target=96
+  0077 [line None] GETGLOBAL  A=5   B=0   C=13  Bx=13     sBx=-131058 raw=0x00034145 ; 'main_stack'
+  0078 [line None] SELF       A=5   B=5   C=270 Bx=2830   sBx=-128241 raw=0x02C3814B ; R5, K[14]='contains_menu'
+  0079 [line None] GETGLOBAL  A=7   B=0   C=8   Bx=8      sBx=-131063 raw=0x000201C5 ; 'menus'
+  0080 [line None] GETTABLE   A=7   B=7   C=286 Bx=3870   sBx=-127201 raw=0x03C781C6 ; R7, K[30]='frontend'
+  0081 [line None] GETTABLE   A=7   B=7   C=287 Bx=3871   sBx=-127200 raw=0x03C7C1C6 ; R7, K[31]='deck_manager'
+  0082 [line None] CALL       A=5   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180815C ; func=R5 args=3 rets=2
+  0083 [line None] TEST       A=5   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000015A ; A=5 B=0 C=0
+  0084 [line None] JMP        A=0   B=256 C=10  Bx=131082 sBx=11      raw=0x80028016 ; target=96
+  0085 [line None] GETGLOBAL  A=5   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020145 ; 'menus'
+  0086 [line None] GETTABLE   A=5   B=5   C=286 Bx=2846   sBx=-128225 raw=0x02C78146 ; R5, K[30]='frontend'
+  0087 [line None] GETTABLE   A=5   B=5   C=287 Bx=2847   sBx=-128224 raw=0x02C7C146 ; R5, K[31]='deck_manager'
+  0088 [line None] SELF       A=5   B=5   C=278 Bx=2838   sBx=-128233 raw=0x02C5814B ; R5, K[22]='send_message'
+  0089 [line None] GETGLOBAL  A=7   B=0   C=23  Bx=23     sBx=-131048 raw=0x0005C1C5 ; 'message'
+  0090 [line None] GETTABLE   A=7   B=7   C=280 Bx=3864   sBx=-127207 raw=0x03C601C6 ; R7, K[24]='set_values'
+  0091 [line None] NEWTABLE   A=8   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C20A
+  0092 [line None] SETTABLE   A=8   B=288 C=282 Bx=147738 sBx=16667   raw=0x90468209 ; K[32]='reset_info', K[26]=True
+  0093 [line None] SETTABLE   A=8   B=289 C=282 Bx=148250 sBx=17179   raw=0x90C68209 ; K[33]='hide_unlock', K[26]=True
+  0094 [line None] SETTABLE   A=8   B=290 C=282 Bx=148762 sBx=17691   raw=0x91468209 ; K[34]='refresh_carousels', K[26]=True
+  0095 [line None] CALL       A=5   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200415C ; func=R5 args=4 rets=1
+  0096 [line None] GETGLOBAL  A=5   B=0   C=35  Bx=35     sBx=-131036 raw=0x0008C145 ; 'dlg'
+  0097 [line None] SELF       A=5   B=5   C=292 Bx=2852   sBx=-128219 raw=0x02C9014B ; R5, K[36]='pop'
+  0098 [line None] CALL       A=5   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100415C ; func=R5 args=2 rets=1
+  0099 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/FRONTEND/DECK_MANAGER_UNLOCK_DECK.LOL.1
+  ; source=None
+  ; linedefined=41 lastlinedefined=45
+  ; numparams=3 is_vararg=0 nups=0 maxstack=5
+  ; code=8 consts=4 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'event'
+  ;   K[1] = 'click'
+  ;   K[2] = 'dlg'
+  ;   K[3] = 'pop'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'event'
+  0002 [line None] GETTABLE   A=3   B=3   C=257 Bx=1793   sBx=-129278 raw=0x01C040C6 ; R3, K[1]='click'
+  0003 [line None] EQ         A=0   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C017 ; R2, R3
+  0004 [line None] JMP        A=0   B=256 C=2   Bx=131074 sBx=3       raw=0x80008016 ; target=8
+  0005 [line None] GETGLOBAL  A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C5 ; 'dlg'
+  0006 [line None] SELF       A=3   B=3   C=259 Bx=1795   sBx=-129276 raw=0x01C0C0CB ; R3, K[3]='pop'
+  0007 [line None] CALL       A=3   B=2   C=1   Bx=1025   sBx=-130046 raw=0x010040DC ; func=R3 args=2 rets=1
+  0008 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/FRONTEND/DECK_MANAGER_UNLOCK_DECK.LOL.2
+  ; source=None
+  ; linedefined=47 lastlinedefined=51
+  ; numparams=2 is_vararg=0 nups=0 maxstack=6
+  ; code=9 consts=5 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'send_message'
+  ;   K[1] = 'message'
+  ;   K[2] = 'set_content'
+  ;   K[3] = 'set_none'
+  ;   K[4] = True
+  ; instructions:
+  0001 [line None] TEST       A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000005A ; A=1 B=0 C=0
+  0002 [line None] JMP        A=0   B=256 C=5   Bx=131077 sBx=6       raw=0x80014016 ; target=9
+  0003 [line None] SELF       A=2   B=0   C=256 Bx=256    sBx=-130815 raw=0x0040008B ; R0, K[0]='send_message'
+  0004 [line None] GETGLOBAL  A=4   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004105 ; 'message'
+  0005 [line None] GETTABLE   A=4   B=4   C=258 Bx=2306   sBx=-128765 raw=0x02408106 ; R4, K[2]='set_content'
+  0006 [line None] NEWTABLE   A=5   B=0   C=1   Bx=1      sBx=-131070 raw=0x0000414A
+  0007 [line None] SETTABLE   A=5   B=259 C=260 Bx=132868 sBx=1797    raw=0x81C10149 ; K[3]='set_none', K[4]=True
+  0008 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0009 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/FRONTEND/DECK_MANAGER_UNLOCK_DECK.LOL.3
+  ; source=None
+  ; linedefined=53 lastlinedefined=58
+  ; numparams=3 is_vararg=0 nups=0 maxstack=5
+  ; code=10 consts=5 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'message'
+  ;   K[1] = 'setDeckID'
+  ;   K[2] = 'dprint'
+  ;   K[3] = 'set menu deck id'
+  ;   K[4] = 'deck_id'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'message'
+  0002 [line None] GETTABLE   A=3   B=3   C=257 Bx=1793   sBx=-129278 raw=0x01C040C6 ; R3, K[1]='setDeckID'
+  0003 [line None] EQ         A=0   B=1   C=3   Bx=515    sBx=-130556 raw=0x0080C017 ; R1, R3
+  0004 [line None] JMP        A=0   B=256 C=4   Bx=131076 sBx=5       raw=0x80010016 ; target=10
+  0005 [line None] GETGLOBAL  A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C5 ; 'dprint'
+  0006 [line None] LOADK      A=4   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C101 ; 'set menu deck id'
+  0007 [line None] CALL       A=3   B=2   C=1   Bx=1025   sBx=-130046 raw=0x010040DC ; func=R3 args=2 rets=1
+  0008 [line None] GETTABLE   A=3   B=2   C=260 Bx=1284   sBx=-129787 raw=0x014100C6 ; R2, K[4]='deck_id'
+  0009 [line None] SETTABLE   A=0   B=260 C=3   Bx=133123 sBx=2052    raw=0x8200C009 ; K[4]='deck_id', R3
+  0010 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/FRONTEND/DECK_MANAGER_UNLOCK_DECK.LOL.4
+  ; source=None
+  ; linedefined=60 lastlinedefined=65
+  ; numparams=1 is_vararg=0 nups=0 maxstack=5
+  ; code=16 consts=10 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'deck_id'
+  ;   K[1] = None
+  ;   K[2] = 'menus'
+  ;   K[3] = 'frontend'
+  ;   K[4] = 'deck_manager'
+  ;   K[5] = 'send_message'
+  ;   K[6] = 'message'
+  ;   K[7] = 'set_values'
+  ;   K[8] = 'show_buttons'
+  ;   K[9] = True
+  ; instructions:
+  0001 [line None] SETTABLE   A=0   B=256 C=257 Bx=131329 sBx=258     raw=0x80404009 ; K[0]='deck_id', K[1]=None
+  0002 [line None] GETGLOBAL  A=1   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008045 ; 'menus'
+  0003 [line None] GETTABLE   A=1   B=1   C=259 Bx=771    sBx=-130300 raw=0x00C0C046 ; R1, K[3]='frontend'
+  0004 [line None] GETTABLE   A=1   B=1   C=260 Bx=772    sBx=-130299 raw=0x00C10046 ; R1, K[4]='deck_manager'
+  0005 [line None] TEST       A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000005A ; A=1 B=0 C=0
+  0006 [line None] JMP        A=0   B=256 C=8   Bx=131080 sBx=9       raw=0x80020016 ; target=16
+  0007 [line None] GETGLOBAL  A=1   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008045 ; 'menus'
+  0008 [line None] GETTABLE   A=1   B=1   C=259 Bx=771    sBx=-130300 raw=0x00C0C046 ; R1, K[3]='frontend'
+  0009 [line None] GETTABLE   A=1   B=1   C=260 Bx=772    sBx=-130299 raw=0x00C10046 ; R1, K[4]='deck_manager'
+  0010 [line None] SELF       A=1   B=1   C=261 Bx=773    sBx=-130298 raw=0x00C1404B ; R1, K[5]='send_message'
+  0011 [line None] GETGLOBAL  A=3   B=0   C=6   Bx=6      sBx=-131065 raw=0x000180C5 ; 'message'
+  0012 [line None] GETTABLE   A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0C6 ; R3, K[7]='set_values'
+  0013 [line None] NEWTABLE   A=4   B=0   C=1   Bx=1      sBx=-131070 raw=0x0000410A
+  0014 [line None] SETTABLE   A=4   B=264 C=265 Bx=135433 sBx=4362    raw=0x84424109 ; K[8]='show_buttons', K[9]=True
+  0015 [line None] CALL       A=1   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200405C ; func=R1 args=4 rets=1
+  0016 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0

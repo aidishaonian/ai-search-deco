@@ -1,0 +1,910 @@
+; file=LOGIC/MENUS/PERSONA_POSITIONS.LOL
+; lua_signature=\x1bLua
+; version=0x51
+; format=0x5F
+; endianness=little
+; int_size=4
+; size_t_size=4
+; instruction_size=4
+; number_size=8
+; integral_flag=0
+
+; ============================================================
+; PROTO LOGIC/MENUS/PERSONA_POSITIONS.LOL
+; source=None
+; linedefined=0 lastlinedefined=0
+; numparams=0 is_vararg=2 nups=0 maxstack=51
+; code=714 consts=177 protos=0 lineinfo=0 locvars=0 upvalues=0
+; constants:
+;   K[0] = 'module'
+;   K[1] = 'package'
+;   K[2] = 'seeall'
+;   K[3] = 'player_persona'
+;   K[4] = 'x'
+;   K[5] = -600.0
+;   K[6] = 'y'
+;   K[7] = -93.0
+;   K[8] = 'scale'
+;   K[9] = 2.95
+;   K[10] = 'ring_scale'
+;   K[11] = 3.5
+;   K[12] = -494.0
+;   K[13] = -151.0
+;   K[14] = 2.74
+;   K[15] = 3.21
+;   K[16] = -507.0
+;   K[17] = -126.0
+;   K[18] = 2.83
+;   K[19] = 3.35
+;   K[20] = -484.0
+;   K[21] = 2.0
+;   K[22] = 4.36
+;   K[23] = 5.22
+;   K[24] = -533.0
+;   K[25] = -121.0
+;   K[26] = 2.6
+;   K[27] = 3.13
+;   K[28] = -525.0
+;   K[29] = -163.0
+;   K[30] = 2.88
+;   K[31] = 3.43
+;   K[32] = -441.0
+;   K[33] = -197.0
+;   K[34] = 3.42
+;   K[35] = 4.09
+;   K[36] = -489.0
+;   K[37] = -219.0
+;   K[38] = 2.53
+;   K[39] = 2.99
+;   K[40] = -511.0
+;   K[41] = -301.0
+;   K[42] = 2.55
+;   K[43] = 3.07
+;   K[44] = -502.0
+;   K[45] = 25.0
+;   K[46] = 2.54
+;   K[47] = 2.98
+;   K[48] = -424.0
+;   K[49] = -173.0
+;   K[50] = 2.56
+;   K[51] = 3.11
+;   K[52] = -516.0
+;   K[53] = -208.0
+;   K[54] = 3.34
+;   K[55] = 3.96
+;   K[56] = -552.0
+;   K[57] = -195.0
+;   K[58] = 2.15
+;   K[59] = 2.59
+;   K[60] = -594.0
+;   K[61] = -242.0
+;   K[62] = 1.81
+;   K[63] = -601.0
+;   K[64] = 3.4
+;   K[65] = -472.0
+;   K[66] = -135.0
+;   K[67] = 4.22
+;   K[68] = 4.97
+;   K[69] = -80.0
+;   K[70] = 2.46
+;   K[71] = 2.96
+;   K[72] = -584.0
+;   K[73] = -267.0
+;   K[74] = 2.68
+;   K[75] = 3.22
+;   K[76] = -620.0
+;   K[77] = -226.0
+;   K[78] = 1.59
+;   K[79] = 1.9
+;   K[80] = -312.0
+;   K[81] = -241.0
+;   K[82] = 2.05
+;   K[83] = 2.44
+;   K[84] = -421.0
+;   K[85] = -75.0
+;   K[86] = 2.21
+;   K[87] = 2.67
+;   K[88] = -637.0
+;   K[89] = -175.0
+;   K[90] = 1.93
+;   K[91] = 2.26
+;   K[92] = -597.0
+;   K[93] = -56.0
+;   K[94] = 2.07
+;   K[95] = 2.49
+;   K[96] = -524.0
+;   K[97] = -68.0
+;   K[98] = -468.0
+;   K[99] = -228.0
+;   K[100] = 3.04
+;   K[101] = -440.0
+;   K[102] = -159.0
+;   K[103] = 2.1
+;   K[104] = 2.47
+;   K[105] = -436.0
+;   K[106] = -97.0
+;   K[107] = 3.33
+;   K[108] = 4.0
+;   K[109] = -545.0
+;   K[110] = -106.0
+;   K[111] = 2.45
+;   K[112] = 2.86
+;   K[113] = -462.0
+;   K[114] = -104.0
+;   K[115] = 3.3
+;   K[116] = -483.0
+;   K[117] = 1.67
+;   K[118] = 2.01
+;   K[119] = 'AI_persona'
+;   K[120] = 469.0
+;   K[121] = -351.0
+;   K[122] = 1.075
+;   K[123] = 1.3
+;   K[124] = 402.0
+;   K[125] = -330.0
+;   K[126] = 1.65
+;   K[127] = 1.99
+;   K[128] = 444.0
+;   K[129] = -313.0
+;   K[130] = 2.11
+;   K[131] = 341.0
+;   K[132] = -288.0
+;   K[133] = 1.26
+;   K[134] = 1.5
+;   K[135] = 271.0
+;   K[136] = 1.44
+;   K[137] = 1.72
+;   K[138] = 472.0
+;   K[139] = -394.0
+;   K[140] = 1.055
+;   K[141] = 1.24
+;   K[142] = 454.0
+;   K[143] = -395.0
+;   K[144] = 1.27
+;   K[145] = 404.0
+;   K[146] = -217.0
+;   K[147] = 1.85
+;   K[148] = 2.24
+;   K[149] = 501.0
+;   K[150] = -278.0
+;   K[151] = 1.86
+;   K[152] = 360.0
+;   K[153] = -333.0
+;   K[154] = 1.21
+;   K[155] = 1.45
+;   K[156] = 520.0
+;   K[157] = -309.0
+;   K[158] = 1.085
+;   K[159] = 429.0
+;   K[160] = -120.0
+;   K[161] = 2.92
+;   K[162] = 417.0
+;   K[163] = -363.0
+;   K[164] = 1.157
+;   K[165] = 1.39
+;   K[166] = 518.0
+;   K[167] = 2.12
+;   K[168] = 2.52
+;   K[169] = 422.0
+;   K[170] = -244.0
+;   K[171] = 1.42
+;   K[172] = 1.7
+;   K[173] = 0.0
+;   K[174] = 450.0
+;   K[175] = -373.0
+;   K[176] = 1.74
+; instructions:
+0001 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'module'
+0002 [line None] VARARG     A=1   B=2   C=0   Bx=1024   sBx=-130047 raw=0x01000065 ; A=1 B=2 C=0
+0003 [line None] GETGLOBAL  A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004085 ; 'package'
+0004 [line None] GETTABLE   A=2   B=2   C=258 Bx=1282   sBx=-129789 raw=0x01408086 ; R2, K[2]='seeall'
+0005 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0006 [line None] NEWTABLE   A=0   B=23  C=0   Bx=11776  sBx=-119295 raw=0x0B80000A
+0007 [line None] NEWTABLE   A=1   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001004A
+0008 [line None] SETTABLE   A=1   B=260 C=261 Bx=133381 sBx=2310    raw=0x82414049 ; K[4]='x', K[5]=-600.0
+0009 [line None] SETTABLE   A=1   B=262 C=263 Bx=134407 sBx=3336    raw=0x8341C049 ; K[6]='y', K[7]=-93.0
+0010 [line None] SETTABLE   A=1   B=264 C=265 Bx=135433 sBx=4362    raw=0x84424049 ; K[8]='scale', K[9]=2.95
+0011 [line None] SETTABLE   A=1   B=266 C=267 Bx=136459 sBx=5388    raw=0x8542C049 ; K[10]='ring_scale', K[11]=3.5
+0012 [line None] NEWTABLE   A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001008A
+0013 [line None] SETTABLE   A=2   B=260 C=268 Bx=133388 sBx=2317    raw=0x82430089 ; K[4]='x', K[12]=-494.0
+0014 [line None] SETTABLE   A=2   B=262 C=269 Bx=134413 sBx=3342    raw=0x83434089 ; K[6]='y', K[13]=-151.0
+0015 [line None] SETTABLE   A=2   B=264 C=270 Bx=135438 sBx=4367    raw=0x84438089 ; K[8]='scale', K[14]=2.74
+0016 [line None] SETTABLE   A=2   B=266 C=271 Bx=136463 sBx=5392    raw=0x8543C089 ; K[10]='ring_scale', K[15]=3.21
+0017 [line None] NEWTABLE   A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100CA
+0018 [line None] SETTABLE   A=3   B=260 C=272 Bx=133392 sBx=2321    raw=0x824400C9 ; K[4]='x', K[16]=-507.0
+0019 [line None] SETTABLE   A=3   B=262 C=273 Bx=134417 sBx=3346    raw=0x834440C9 ; K[6]='y', K[17]=-126.0
+0020 [line None] SETTABLE   A=3   B=264 C=274 Bx=135442 sBx=4371    raw=0x844480C9 ; K[8]='scale', K[18]=2.83
+0021 [line None] SETTABLE   A=3   B=266 C=275 Bx=136467 sBx=5396    raw=0x8544C0C9 ; K[10]='ring_scale', K[19]=3.35
+0022 [line None] NEWTABLE   A=4   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001010A
+0023 [line None] SETTABLE   A=4   B=260 C=276 Bx=133396 sBx=2325    raw=0x82450109 ; K[4]='x', K[20]=-484.0
+0024 [line None] SETTABLE   A=4   B=262 C=277 Bx=134421 sBx=3350    raw=0x83454109 ; K[6]='y', K[21]=2.0
+0025 [line None] SETTABLE   A=4   B=264 C=278 Bx=135446 sBx=4375    raw=0x84458109 ; K[8]='scale', K[22]=4.36
+0026 [line None] SETTABLE   A=4   B=266 C=279 Bx=136471 sBx=5400    raw=0x8545C109 ; K[10]='ring_scale', K[23]=5.22
+0027 [line None] NEWTABLE   A=5   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001014A
+0028 [line None] SETTABLE   A=5   B=260 C=280 Bx=133400 sBx=2329    raw=0x82460149 ; K[4]='x', K[24]=-533.0
+0029 [line None] SETTABLE   A=5   B=262 C=281 Bx=134425 sBx=3354    raw=0x83464149 ; K[6]='y', K[25]=-121.0
+0030 [line None] SETTABLE   A=5   B=264 C=282 Bx=135450 sBx=4379    raw=0x84468149 ; K[8]='scale', K[26]=2.6
+0031 [line None] SETTABLE   A=5   B=266 C=283 Bx=136475 sBx=5404    raw=0x8546C149 ; K[10]='ring_scale', K[27]=3.13
+0032 [line None] NEWTABLE   A=6   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001018A
+0033 [line None] SETTABLE   A=6   B=260 C=284 Bx=133404 sBx=2333    raw=0x82470189 ; K[4]='x', K[28]=-525.0
+0034 [line None] SETTABLE   A=6   B=262 C=285 Bx=134429 sBx=3358    raw=0x83474189 ; K[6]='y', K[29]=-163.0
+0035 [line None] SETTABLE   A=6   B=264 C=286 Bx=135454 sBx=4383    raw=0x84478189 ; K[8]='scale', K[30]=2.88
+0036 [line None] SETTABLE   A=6   B=266 C=287 Bx=136479 sBx=5408    raw=0x8547C189 ; K[10]='ring_scale', K[31]=3.43
+0037 [line None] NEWTABLE   A=7   B=0   C=4   Bx=4      sBx=-131067 raw=0x000101CA
+0038 [line None] SETTABLE   A=7   B=260 C=288 Bx=133408 sBx=2337    raw=0x824801C9 ; K[4]='x', K[32]=-441.0
+0039 [line None] SETTABLE   A=7   B=262 C=289 Bx=134433 sBx=3362    raw=0x834841C9 ; K[6]='y', K[33]=-197.0
+0040 [line None] SETTABLE   A=7   B=264 C=290 Bx=135458 sBx=4387    raw=0x844881C9 ; K[8]='scale', K[34]=3.42
+0041 [line None] SETTABLE   A=7   B=266 C=291 Bx=136483 sBx=5412    raw=0x8548C1C9 ; K[10]='ring_scale', K[35]=4.09
+0042 [line None] NEWTABLE   A=8   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001020A
+0043 [line None] SETTABLE   A=8   B=260 C=292 Bx=133412 sBx=2341    raw=0x82490209 ; K[4]='x', K[36]=-489.0
+0044 [line None] SETTABLE   A=8   B=262 C=293 Bx=134437 sBx=3366    raw=0x83494209 ; K[6]='y', K[37]=-219.0
+0045 [line None] SETTABLE   A=8   B=264 C=294 Bx=135462 sBx=4391    raw=0x84498209 ; K[8]='scale', K[38]=2.53
+0046 [line None] SETTABLE   A=8   B=266 C=295 Bx=136487 sBx=5416    raw=0x8549C209 ; K[10]='ring_scale', K[39]=2.99
+0047 [line None] NEWTABLE   A=9   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001024A
+0048 [line None] SETTABLE   A=9   B=260 C=296 Bx=133416 sBx=2345    raw=0x824A0249 ; K[4]='x', K[40]=-511.0
+0049 [line None] SETTABLE   A=9   B=262 C=297 Bx=134441 sBx=3370    raw=0x834A4249 ; K[6]='y', K[41]=-301.0
+0050 [line None] SETTABLE   A=9   B=264 C=298 Bx=135466 sBx=4395    raw=0x844A8249 ; K[8]='scale', K[42]=2.55
+0051 [line None] SETTABLE   A=9   B=266 C=299 Bx=136491 sBx=5420    raw=0x854AC249 ; K[10]='ring_scale', K[43]=3.07
+0052 [line None] NEWTABLE   A=10  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001028A
+0053 [line None] SETTABLE   A=10  B=260 C=300 Bx=133420 sBx=2349    raw=0x824B0289 ; K[4]='x', K[44]=-502.0
+0054 [line None] SETTABLE   A=10  B=262 C=301 Bx=134445 sBx=3374    raw=0x834B4289 ; K[6]='y', K[45]=25.0
+0055 [line None] SETTABLE   A=10  B=264 C=302 Bx=135470 sBx=4399    raw=0x844B8289 ; K[8]='scale', K[46]=2.54
+0056 [line None] SETTABLE   A=10  B=266 C=303 Bx=136495 sBx=5424    raw=0x854BC289 ; K[10]='ring_scale', K[47]=2.98
+0057 [line None] NEWTABLE   A=11  B=0   C=4   Bx=4      sBx=-131067 raw=0x000102CA
+0058 [line None] SETTABLE   A=11  B=260 C=304 Bx=133424 sBx=2353    raw=0x824C02C9 ; K[4]='x', K[48]=-424.0
+0059 [line None] SETTABLE   A=11  B=262 C=305 Bx=134449 sBx=3378    raw=0x834C42C9 ; K[6]='y', K[49]=-173.0
+0060 [line None] SETTABLE   A=11  B=264 C=306 Bx=135474 sBx=4403    raw=0x844C82C9 ; K[8]='scale', K[50]=2.56
+0061 [line None] SETTABLE   A=11  B=266 C=307 Bx=136499 sBx=5428    raw=0x854CC2C9 ; K[10]='ring_scale', K[51]=3.11
+0062 [line None] NEWTABLE   A=12  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001030A
+0063 [line None] SETTABLE   A=12  B=260 C=308 Bx=133428 sBx=2357    raw=0x824D0309 ; K[4]='x', K[52]=-516.0
+0064 [line None] SETTABLE   A=12  B=262 C=309 Bx=134453 sBx=3382    raw=0x834D4309 ; K[6]='y', K[53]=-208.0
+0065 [line None] SETTABLE   A=12  B=264 C=310 Bx=135478 sBx=4407    raw=0x844D8309 ; K[8]='scale', K[54]=3.34
+0066 [line None] SETTABLE   A=12  B=266 C=311 Bx=136503 sBx=5432    raw=0x854DC309 ; K[10]='ring_scale', K[55]=3.96
+0067 [line None] NEWTABLE   A=13  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001034A
+0068 [line None] SETTABLE   A=13  B=260 C=312 Bx=133432 sBx=2361    raw=0x824E0349 ; K[4]='x', K[56]=-552.0
+0069 [line None] SETTABLE   A=13  B=262 C=313 Bx=134457 sBx=3386    raw=0x834E4349 ; K[6]='y', K[57]=-195.0
+0070 [line None] SETTABLE   A=13  B=264 C=314 Bx=135482 sBx=4411    raw=0x844E8349 ; K[8]='scale', K[58]=2.15
+0071 [line None] SETTABLE   A=13  B=266 C=315 Bx=136507 sBx=5436    raw=0x854EC349 ; K[10]='ring_scale', K[59]=2.59
+0072 [line None] NEWTABLE   A=14  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001038A
+0073 [line None] SETTABLE   A=14  B=260 C=316 Bx=133436 sBx=2365    raw=0x824F0389 ; K[4]='x', K[60]=-594.0
+0074 [line None] SETTABLE   A=14  B=262 C=317 Bx=134461 sBx=3390    raw=0x834F4389 ; K[6]='y', K[61]=-242.0
+0075 [line None] SETTABLE   A=14  B=264 C=318 Bx=135486 sBx=4415    raw=0x844F8389 ; K[8]='scale', K[62]=1.81
+0076 [line None] SETTABLE   A=14  B=266 C=314 Bx=136506 sBx=5435    raw=0x854E8389 ; K[10]='ring_scale', K[58]=2.15
+0077 [line None] NEWTABLE   A=15  B=0   C=4   Bx=4      sBx=-131067 raw=0x000103CA
+0078 [line None] SETTABLE   A=15  B=260 C=319 Bx=133439 sBx=2368    raw=0x824FC3C9 ; K[4]='x', K[63]=-601.0
+0079 [line None] SETTABLE   A=15  B=262 C=277 Bx=134421 sBx=3350    raw=0x834543C9 ; K[6]='y', K[21]=2.0
+0080 [line None] SETTABLE   A=15  B=264 C=320 Bx=135488 sBx=4417    raw=0x845003C9 ; K[8]='scale', K[64]=3.4
+0081 [line None] SETTABLE   A=15  B=266 C=291 Bx=136483 sBx=5412    raw=0x8548C3C9 ; K[10]='ring_scale', K[35]=4.09
+0082 [line None] NEWTABLE   A=16  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001040A
+0083 [line None] SETTABLE   A=16  B=260 C=321 Bx=133441 sBx=2370    raw=0x82504409 ; K[4]='x', K[65]=-472.0
+0084 [line None] SETTABLE   A=16  B=262 C=322 Bx=134466 sBx=3395    raw=0x83508409 ; K[6]='y', K[66]=-135.0
+0085 [line None] SETTABLE   A=16  B=264 C=323 Bx=135491 sBx=4420    raw=0x8450C409 ; K[8]='scale', K[67]=4.22
+0086 [line None] SETTABLE   A=16  B=266 C=324 Bx=136516 sBx=5445    raw=0x85510409 ; K[10]='ring_scale', K[68]=4.97
+0087 [line None] NEWTABLE   A=17  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001044A
+0088 [line None] SETTABLE   A=17  B=260 C=300 Bx=133420 sBx=2349    raw=0x824B0449 ; K[4]='x', K[44]=-502.0
+0089 [line None] SETTABLE   A=17  B=262 C=325 Bx=134469 sBx=3398    raw=0x83514449 ; K[6]='y', K[69]=-80.0
+0090 [line None] SETTABLE   A=17  B=264 C=326 Bx=135494 sBx=4423    raw=0x84518449 ; K[8]='scale', K[70]=2.46
+0091 [line None] SETTABLE   A=17  B=266 C=327 Bx=136519 sBx=5448    raw=0x8551C449 ; K[10]='ring_scale', K[71]=2.96
+0092 [line None] NEWTABLE   A=18  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001048A
+0093 [line None] SETTABLE   A=18  B=260 C=328 Bx=133448 sBx=2377    raw=0x82520489 ; K[4]='x', K[72]=-584.0
+0094 [line None] SETTABLE   A=18  B=262 C=329 Bx=134473 sBx=3402    raw=0x83524489 ; K[6]='y', K[73]=-267.0
+0095 [line None] SETTABLE   A=18  B=264 C=330 Bx=135498 sBx=4427    raw=0x84528489 ; K[8]='scale', K[74]=2.68
+0096 [line None] SETTABLE   A=18  B=266 C=331 Bx=136523 sBx=5452    raw=0x8552C489 ; K[10]='ring_scale', K[75]=3.22
+0097 [line None] NEWTABLE   A=19  B=0   C=4   Bx=4      sBx=-131067 raw=0x000104CA
+0098 [line None] SETTABLE   A=19  B=260 C=332 Bx=133452 sBx=2381    raw=0x825304C9 ; K[4]='x', K[76]=-620.0
+0099 [line None] SETTABLE   A=19  B=262 C=333 Bx=134477 sBx=3406    raw=0x835344C9 ; K[6]='y', K[77]=-226.0
+0100 [line None] SETTABLE   A=19  B=264 C=334 Bx=135502 sBx=4431    raw=0x845384C9 ; K[8]='scale', K[78]=1.59
+0101 [line None] SETTABLE   A=19  B=266 C=335 Bx=136527 sBx=5456    raw=0x8553C4C9 ; K[10]='ring_scale', K[79]=1.9
+0102 [line None] NEWTABLE   A=20  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001050A
+0103 [line None] SETTABLE   A=20  B=260 C=336 Bx=133456 sBx=2385    raw=0x82540509 ; K[4]='x', K[80]=-312.0
+0104 [line None] SETTABLE   A=20  B=262 C=337 Bx=134481 sBx=3410    raw=0x83544509 ; K[6]='y', K[81]=-241.0
+0105 [line None] SETTABLE   A=20  B=264 C=338 Bx=135506 sBx=4435    raw=0x84548509 ; K[8]='scale', K[82]=2.05
+0106 [line None] SETTABLE   A=20  B=266 C=339 Bx=136531 sBx=5460    raw=0x8554C509 ; K[10]='ring_scale', K[83]=2.44
+0107 [line None] NEWTABLE   A=21  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001054A
+0108 [line None] SETTABLE   A=21  B=260 C=340 Bx=133460 sBx=2389    raw=0x82550549 ; K[4]='x', K[84]=-421.0
+0109 [line None] SETTABLE   A=21  B=262 C=341 Bx=134485 sBx=3414    raw=0x83554549 ; K[6]='y', K[85]=-75.0
+0110 [line None] SETTABLE   A=21  B=264 C=342 Bx=135510 sBx=4439    raw=0x84558549 ; K[8]='scale', K[86]=2.21
+0111 [line None] SETTABLE   A=21  B=266 C=343 Bx=136535 sBx=5464    raw=0x8555C549 ; K[10]='ring_scale', K[87]=2.67
+0112 [line None] NEWTABLE   A=22  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001058A
+0113 [line None] SETTABLE   A=22  B=260 C=344 Bx=133464 sBx=2393    raw=0x82560589 ; K[4]='x', K[88]=-637.0
+0114 [line None] SETTABLE   A=22  B=262 C=345 Bx=134489 sBx=3418    raw=0x83564589 ; K[6]='y', K[89]=-175.0
+0115 [line None] SETTABLE   A=22  B=264 C=346 Bx=135514 sBx=4443    raw=0x84568589 ; K[8]='scale', K[90]=1.93
+0116 [line None] SETTABLE   A=22  B=266 C=347 Bx=136539 sBx=5468    raw=0x8556C589 ; K[10]='ring_scale', K[91]=2.26
+0117 [line None] NEWTABLE   A=23  B=0   C=4   Bx=4      sBx=-131067 raw=0x000105CA
+0118 [line None] SETTABLE   A=23  B=260 C=348 Bx=133468 sBx=2397    raw=0x825705C9 ; K[4]='x', K[92]=-597.0
+0119 [line None] SETTABLE   A=23  B=262 C=349 Bx=134493 sBx=3422    raw=0x835745C9 ; K[6]='y', K[93]=-56.0
+0120 [line None] SETTABLE   A=23  B=264 C=350 Bx=135518 sBx=4447    raw=0x845785C9 ; K[8]='scale', K[94]=2.07
+0121 [line None] SETTABLE   A=23  B=266 C=351 Bx=136543 sBx=5472    raw=0x8557C5C9 ; K[10]='ring_scale', K[95]=2.49
+0122 [line None] NEWTABLE   A=24  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001060A
+0123 [line None] SETTABLE   A=24  B=260 C=352 Bx=133472 sBx=2401    raw=0x82580609 ; K[4]='x', K[96]=-524.0
+0124 [line None] SETTABLE   A=24  B=262 C=353 Bx=134497 sBx=3426    raw=0x83584609 ; K[6]='y', K[97]=-68.0
+0125 [line None] SETTABLE   A=24  B=264 C=347 Bx=135515 sBx=4444    raw=0x8456C609 ; K[8]='scale', K[91]=2.26
+0126 [line None] SETTABLE   A=24  B=266 C=343 Bx=136535 sBx=5464    raw=0x8555C609 ; K[10]='ring_scale', K[87]=2.67
+0127 [line None] NEWTABLE   A=25  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001064A
+0128 [line None] SETTABLE   A=25  B=260 C=354 Bx=133474 sBx=2403    raw=0x82588649 ; K[4]='x', K[98]=-468.0
+0129 [line None] SETTABLE   A=25  B=262 C=355 Bx=134499 sBx=3428    raw=0x8358C649 ; K[6]='y', K[99]=-228.0
+0130 [line None] SETTABLE   A=25  B=264 C=302 Bx=135470 sBx=4399    raw=0x844B8649 ; K[8]='scale', K[46]=2.54
+0131 [line None] SETTABLE   A=25  B=266 C=356 Bx=136548 sBx=5477    raw=0x85590649 ; K[10]='ring_scale', K[100]=3.04
+0132 [line None] NEWTABLE   A=26  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001068A
+0133 [line None] SETTABLE   A=26  B=260 C=357 Bx=133477 sBx=2406    raw=0x82594689 ; K[4]='x', K[101]=-440.0
+0134 [line None] SETTABLE   A=26  B=262 C=358 Bx=134502 sBx=3431    raw=0x83598689 ; K[6]='y', K[102]=-159.0
+0135 [line None] SETTABLE   A=26  B=264 C=359 Bx=135527 sBx=4456    raw=0x8459C689 ; K[8]='scale', K[103]=2.1
+0136 [line None] SETTABLE   A=26  B=266 C=360 Bx=136552 sBx=5481    raw=0x855A0689 ; K[10]='ring_scale', K[104]=2.47
+0137 [line None] NEWTABLE   A=27  B=0   C=4   Bx=4      sBx=-131067 raw=0x000106CA
+0138 [line None] SETTABLE   A=27  B=260 C=361 Bx=133481 sBx=2410    raw=0x825A46C9 ; K[4]='x', K[105]=-436.0
+0139 [line None] SETTABLE   A=27  B=262 C=362 Bx=134506 sBx=3435    raw=0x835A86C9 ; K[6]='y', K[106]=-97.0
+0140 [line None] SETTABLE   A=27  B=264 C=363 Bx=135531 sBx=4460    raw=0x845AC6C9 ; K[8]='scale', K[107]=3.33
+0141 [line None] SETTABLE   A=27  B=266 C=364 Bx=136556 sBx=5485    raw=0x855B06C9 ; K[10]='ring_scale', K[108]=4.0
+0142 [line None] NEWTABLE   A=28  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001070A
+0143 [line None] SETTABLE   A=28  B=260 C=365 Bx=133485 sBx=2414    raw=0x825B4709 ; K[4]='x', K[109]=-545.0
+0144 [line None] SETTABLE   A=28  B=262 C=366 Bx=134510 sBx=3439    raw=0x835B8709 ; K[6]='y', K[110]=-106.0
+0145 [line None] SETTABLE   A=28  B=264 C=367 Bx=135535 sBx=4464    raw=0x845BC709 ; K[8]='scale', K[111]=2.45
+0146 [line None] SETTABLE   A=28  B=266 C=368 Bx=136560 sBx=5489    raw=0x855C0709 ; K[10]='ring_scale', K[112]=2.86
+0147 [line None] NEWTABLE   A=29  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001074A
+0148 [line None] SETTABLE   A=29  B=260 C=369 Bx=133489 sBx=2418    raw=0x825C4749 ; K[4]='x', K[113]=-462.0
+0149 [line None] SETTABLE   A=29  B=262 C=370 Bx=134514 sBx=3443    raw=0x835C8749 ; K[6]='y', K[114]=-104.0
+0150 [line None] SETTABLE   A=29  B=264 C=371 Bx=135539 sBx=4468    raw=0x845CC749 ; K[8]='scale', K[115]=3.3
+0151 [line None] SETTABLE   A=29  B=266 C=311 Bx=136503 sBx=5432    raw=0x854DC749 ; K[10]='ring_scale', K[55]=3.96
+0152 [line None] NEWTABLE   A=30  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001078A
+0153 [line None] SETTABLE   A=30  B=260 C=372 Bx=133492 sBx=2421    raw=0x825D0789 ; K[4]='x', K[116]=-483.0
+0154 [line None] SETTABLE   A=30  B=262 C=362 Bx=134506 sBx=3435    raw=0x835A8789 ; K[6]='y', K[106]=-97.0
+0155 [line None] SETTABLE   A=30  B=264 C=373 Bx=135541 sBx=4470    raw=0x845D4789 ; K[8]='scale', K[117]=1.67
+0156 [line None] SETTABLE   A=30  B=266 C=374 Bx=136566 sBx=5495    raw=0x855D8789 ; K[10]='ring_scale', K[118]=2.01
+0157 [line None] SETLIST    A=0   B=30  C=1   Bx=15361  sBx=-115710 raw=0x0F004022 ; base=R0 count=30 block=1
+0158 [line None] SETGLOBAL  A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C007 ; 'player_persona'
+0159 [line None] NEWTABLE   A=0   B=38  C=0   Bx=19456  sBx=-111615 raw=0x1300000A
+0160 [line None] NEWTABLE   A=1   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001004A
+0161 [line None] SETTABLE   A=1   B=260 C=376 Bx=133496 sBx=2425    raw=0x825E0049 ; K[4]='x', K[120]=469.0
+0162 [line None] SETTABLE   A=1   B=262 C=377 Bx=134521 sBx=3450    raw=0x835E4049 ; K[6]='y', K[121]=-351.0
+0163 [line None] SETTABLE   A=1   B=264 C=378 Bx=135546 sBx=4475    raw=0x845E8049 ; K[8]='scale', K[122]=1.075
+0164 [line None] SETTABLE   A=1   B=266 C=379 Bx=136571 sBx=5500    raw=0x855EC049 ; K[10]='ring_scale', K[123]=1.3
+0165 [line None] NEWTABLE   A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001008A
+0166 [line None] SETTABLE   A=2   B=260 C=380 Bx=133500 sBx=2429    raw=0x825F0089 ; K[4]='x', K[124]=402.0
+0167 [line None] SETTABLE   A=2   B=262 C=381 Bx=134525 sBx=3454    raw=0x835F4089 ; K[6]='y', K[125]=-330.0
+0168 [line None] SETTABLE   A=2   B=264 C=382 Bx=135550 sBx=4479    raw=0x845F8089 ; K[8]='scale', K[126]=1.65
+0169 [line None] SETTABLE   A=2   B=266 C=383 Bx=136575 sBx=5504    raw=0x855FC089 ; K[10]='ring_scale', K[127]=1.99
+0170 [line None] NEWTABLE   A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100CA
+0171 [line None] SETTABLE   A=3   B=260 C=384 Bx=133504 sBx=2433    raw=0x826000C9 ; K[4]='x', K[128]=444.0
+0172 [line None] SETTABLE   A=3   B=262 C=385 Bx=134529 sBx=3458    raw=0x836040C9 ; K[6]='y', K[129]=-313.0
+0173 [line None] SETTABLE   A=3   B=264 C=386 Bx=135554 sBx=4483    raw=0x846080C9 ; K[8]='scale', K[130]=2.11
+0174 [line None] SETTABLE   A=3   B=266 C=302 Bx=136494 sBx=5423    raw=0x854B80C9 ; K[10]='ring_scale', K[46]=2.54
+0175 [line None] NEWTABLE   A=4   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001010A
+0176 [line None] SETTABLE   A=4   B=260 C=387 Bx=133507 sBx=2436    raw=0x8260C109 ; K[4]='x', K[131]=341.0
+0177 [line None] SETTABLE   A=4   B=262 C=388 Bx=134532 sBx=3461    raw=0x83610109 ; K[6]='y', K[132]=-288.0
+0178 [line None] SETTABLE   A=4   B=264 C=389 Bx=135557 sBx=4486    raw=0x84614109 ; K[8]='scale', K[133]=1.26
+0179 [line None] SETTABLE   A=4   B=266 C=390 Bx=136582 sBx=5511    raw=0x85618109 ; K[10]='ring_scale', K[134]=1.5
+0180 [line None] NEWTABLE   A=5   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001014A
+0181 [line None] SETTABLE   A=5   B=260 C=391 Bx=133511 sBx=2440    raw=0x8261C149 ; K[4]='x', K[135]=271.0
+0182 [line None] SETTABLE   A=5   B=262 C=313 Bx=134457 sBx=3386    raw=0x834E4149 ; K[6]='y', K[57]=-195.0
+0183 [line None] SETTABLE   A=5   B=264 C=392 Bx=135560 sBx=4489    raw=0x84620149 ; K[8]='scale', K[136]=1.44
+0184 [line None] SETTABLE   A=5   B=266 C=393 Bx=136585 sBx=5514    raw=0x85624149 ; K[10]='ring_scale', K[137]=1.72
+0185 [line None] NEWTABLE   A=6   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001018A
+0186 [line None] SETTABLE   A=6   B=260 C=394 Bx=133514 sBx=2443    raw=0x82628189 ; K[4]='x', K[138]=472.0
+0187 [line None] SETTABLE   A=6   B=262 C=395 Bx=134539 sBx=3468    raw=0x8362C189 ; K[6]='y', K[139]=-394.0
+0188 [line None] SETTABLE   A=6   B=264 C=396 Bx=135564 sBx=4493    raw=0x84630189 ; K[8]='scale', K[140]=1.055
+0189 [line None] SETTABLE   A=6   B=266 C=397 Bx=136589 sBx=5518    raw=0x85634189 ; K[10]='ring_scale', K[141]=1.24
+0190 [line None] NEWTABLE   A=7   B=0   C=4   Bx=4      sBx=-131067 raw=0x000101CA
+0191 [line None] SETTABLE   A=7   B=260 C=398 Bx=133518 sBx=2447    raw=0x826381C9 ; K[4]='x', K[142]=454.0
+0192 [line None] SETTABLE   A=7   B=262 C=399 Bx=134543 sBx=3472    raw=0x8363C1C9 ; K[6]='y', K[143]=-395.0
+0193 [line None] SETTABLE   A=7   B=264 C=396 Bx=135564 sBx=4493    raw=0x846301C9 ; K[8]='scale', K[140]=1.055
+0194 [line None] SETTABLE   A=7   B=266 C=400 Bx=136592 sBx=5521    raw=0x856401C9 ; K[10]='ring_scale', K[144]=1.27
+0195 [line None] NEWTABLE   A=8   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001020A
+0196 [line None] SETTABLE   A=8   B=260 C=401 Bx=133521 sBx=2450    raw=0x82644209 ; K[4]='x', K[145]=404.0
+0197 [line None] SETTABLE   A=8   B=262 C=402 Bx=134546 sBx=3475    raw=0x83648209 ; K[6]='y', K[146]=-217.0
+0198 [line None] SETTABLE   A=8   B=264 C=403 Bx=135571 sBx=4500    raw=0x8464C209 ; K[8]='scale', K[147]=1.85
+0199 [line None] SETTABLE   A=8   B=266 C=404 Bx=136596 sBx=5525    raw=0x85650209 ; K[10]='ring_scale', K[148]=2.24
+0200 [line None] NEWTABLE   A=9   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001024A
+0201 [line None] SETTABLE   A=9   B=260 C=405 Bx=133525 sBx=2454    raw=0x82654249 ; K[4]='x', K[149]=501.0
+0202 [line None] SETTABLE   A=9   B=262 C=406 Bx=134550 sBx=3479    raw=0x83658249 ; K[6]='y', K[150]=-278.0
+0203 [line None] SETTABLE   A=9   B=264 C=407 Bx=135575 sBx=4504    raw=0x8465C249 ; K[8]='scale', K[151]=1.86
+0204 [line None] SETTABLE   A=9   B=266 C=342 Bx=136534 sBx=5463    raw=0x85558249 ; K[10]='ring_scale', K[86]=2.21
+0205 [line None] NEWTABLE   A=10  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001028A
+0206 [line None] SETTABLE   A=10  B=260 C=408 Bx=133528 sBx=2457    raw=0x82660289 ; K[4]='x', K[152]=360.0
+0207 [line None] SETTABLE   A=10  B=262 C=409 Bx=134553 sBx=3482    raw=0x83664289 ; K[6]='y', K[153]=-333.0
+0208 [line None] SETTABLE   A=10  B=264 C=410 Bx=135578 sBx=4507    raw=0x84668289 ; K[8]='scale', K[154]=1.21
+0209 [line None] SETTABLE   A=10  B=266 C=411 Bx=136603 sBx=5532    raw=0x8566C289 ; K[10]='ring_scale', K[155]=1.45
+0210 [line None] NEWTABLE   A=11  B=0   C=4   Bx=4      sBx=-131067 raw=0x000102CA
+0211 [line None] SETTABLE   A=11  B=260 C=412 Bx=133532 sBx=2461    raw=0x826702C9 ; K[4]='x', K[156]=520.0
+0212 [line None] SETTABLE   A=11  B=262 C=413 Bx=134557 sBx=3486    raw=0x836742C9 ; K[6]='y', K[157]=-309.0
+0213 [line None] SETTABLE   A=11  B=264 C=414 Bx=135582 sBx=4511    raw=0x846782C9 ; K[8]='scale', K[158]=1.085
+0214 [line None] SETTABLE   A=11  B=266 C=379 Bx=136571 sBx=5500    raw=0x855EC2C9 ; K[10]='ring_scale', K[123]=1.3
+0215 [line None] NEWTABLE   A=12  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001030A
+0216 [line None] SETTABLE   A=12  B=260 C=415 Bx=133535 sBx=2464    raw=0x8267C309 ; K[4]='x', K[159]=429.0
+0217 [line None] SETTABLE   A=12  B=262 C=416 Bx=134560 sBx=3489    raw=0x83680309 ; K[6]='y', K[160]=-120.0
+0218 [line None] SETTABLE   A=12  B=264 C=339 Bx=135507 sBx=4436    raw=0x8454C309 ; K[8]='scale', K[83]=2.44
+0219 [line None] SETTABLE   A=12  B=266 C=417 Bx=136609 sBx=5538    raw=0x85684309 ; K[10]='ring_scale', K[161]=2.92
+0220 [line None] NEWTABLE   A=13  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001034A
+0221 [line None] SETTABLE   A=13  B=260 C=418 Bx=133538 sBx=2467    raw=0x82688349 ; K[4]='x', K[162]=417.0
+0222 [line None] SETTABLE   A=13  B=262 C=419 Bx=134563 sBx=3492    raw=0x8368C349 ; K[6]='y', K[163]=-363.0
+0223 [line None] SETTABLE   A=13  B=264 C=420 Bx=135588 sBx=4517    raw=0x84690349 ; K[8]='scale', K[164]=1.157
+0224 [line None] SETTABLE   A=13  B=266 C=421 Bx=136613 sBx=5542    raw=0x85694349 ; K[10]='ring_scale', K[165]=1.39
+0225 [line None] NEWTABLE   A=14  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001038A
+0226 [line None] SETTABLE   A=14  B=260 C=422 Bx=133542 sBx=2471    raw=0x82698389 ; K[4]='x', K[166]=518.0
+0227 [line None] SETTABLE   A=14  B=262 C=317 Bx=134461 sBx=3390    raw=0x834F4389 ; K[6]='y', K[61]=-242.0
+0228 [line None] SETTABLE   A=14  B=264 C=423 Bx=135591 sBx=4520    raw=0x8469C389 ; K[8]='scale', K[167]=2.12
+0229 [line None] SETTABLE   A=14  B=266 C=424 Bx=136616 sBx=5545    raw=0x856A0389 ; K[10]='ring_scale', K[168]=2.52
+0230 [line None] NEWTABLE   A=15  B=0   C=4   Bx=4      sBx=-131067 raw=0x000103CA
+0231 [line None] SETTABLE   A=15  B=260 C=425 Bx=133545 sBx=2474    raw=0x826A43C9 ; K[4]='x', K[169]=422.0
+0232 [line None] SETTABLE   A=15  B=262 C=426 Bx=134570 sBx=3499    raw=0x836A83C9 ; K[6]='y', K[170]=-244.0
+0233 [line None] SETTABLE   A=15  B=264 C=427 Bx=135595 sBx=4524    raw=0x846AC3C9 ; K[8]='scale', K[171]=1.42
+0234 [line None] SETTABLE   A=15  B=266 C=428 Bx=136620 sBx=5549    raw=0x856B03C9 ; K[10]='ring_scale', K[172]=1.7
+0235 [line None] NEWTABLE   A=16  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001040A
+0236 [line None] SETTABLE   A=16  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4409 ; K[4]='x', K[173]=0.0
+0237 [line None] SETTABLE   A=16  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4409 ; K[6]='y', K[173]=0.0
+0238 [line None] SETTABLE   A=16  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4409 ; K[8]='scale', K[173]=0.0
+0239 [line None] SETTABLE   A=16  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4409 ; K[10]='ring_scale', K[173]=0.0
+0240 [line None] NEWTABLE   A=17  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001044A
+0241 [line None] SETTABLE   A=17  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4449 ; K[4]='x', K[173]=0.0
+0242 [line None] SETTABLE   A=17  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4449 ; K[6]='y', K[173]=0.0
+0243 [line None] SETTABLE   A=17  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4449 ; K[8]='scale', K[173]=0.0
+0244 [line None] SETTABLE   A=17  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4449 ; K[10]='ring_scale', K[173]=0.0
+0245 [line None] NEWTABLE   A=18  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001048A
+0246 [line None] SETTABLE   A=18  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4489 ; K[4]='x', K[173]=0.0
+0247 [line None] SETTABLE   A=18  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4489 ; K[6]='y', K[173]=0.0
+0248 [line None] SETTABLE   A=18  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4489 ; K[8]='scale', K[173]=0.0
+0249 [line None] SETTABLE   A=18  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4489 ; K[10]='ring_scale', K[173]=0.0
+0250 [line None] NEWTABLE   A=19  B=0   C=4   Bx=4      sBx=-131067 raw=0x000104CA
+0251 [line None] SETTABLE   A=19  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B44C9 ; K[4]='x', K[173]=0.0
+0252 [line None] SETTABLE   A=19  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B44C9 ; K[6]='y', K[173]=0.0
+0253 [line None] SETTABLE   A=19  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B44C9 ; K[8]='scale', K[173]=0.0
+0254 [line None] SETTABLE   A=19  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B44C9 ; K[10]='ring_scale', K[173]=0.0
+0255 [line None] NEWTABLE   A=20  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001050A
+0256 [line None] SETTABLE   A=20  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4509 ; K[4]='x', K[173]=0.0
+0257 [line None] SETTABLE   A=20  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4509 ; K[6]='y', K[173]=0.0
+0258 [line None] SETTABLE   A=20  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4509 ; K[8]='scale', K[173]=0.0
+0259 [line None] SETTABLE   A=20  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4509 ; K[10]='ring_scale', K[173]=0.0
+0260 [line None] NEWTABLE   A=21  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001054A
+0261 [line None] SETTABLE   A=21  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4549 ; K[4]='x', K[173]=0.0
+0262 [line None] SETTABLE   A=21  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4549 ; K[6]='y', K[173]=0.0
+0263 [line None] SETTABLE   A=21  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4549 ; K[8]='scale', K[173]=0.0
+0264 [line None] SETTABLE   A=21  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4549 ; K[10]='ring_scale', K[173]=0.0
+0265 [line None] NEWTABLE   A=22  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001058A
+0266 [line None] SETTABLE   A=22  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4589 ; K[4]='x', K[173]=0.0
+0267 [line None] SETTABLE   A=22  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4589 ; K[6]='y', K[173]=0.0
+0268 [line None] SETTABLE   A=22  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4589 ; K[8]='scale', K[173]=0.0
+0269 [line None] SETTABLE   A=22  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4589 ; K[10]='ring_scale', K[173]=0.0
+0270 [line None] NEWTABLE   A=23  B=0   C=4   Bx=4      sBx=-131067 raw=0x000105CA
+0271 [line None] SETTABLE   A=23  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B45C9 ; K[4]='x', K[173]=0.0
+0272 [line None] SETTABLE   A=23  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B45C9 ; K[6]='y', K[173]=0.0
+0273 [line None] SETTABLE   A=23  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B45C9 ; K[8]='scale', K[173]=0.0
+0274 [line None] SETTABLE   A=23  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B45C9 ; K[10]='ring_scale', K[173]=0.0
+0275 [line None] NEWTABLE   A=24  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001060A
+0276 [line None] SETTABLE   A=24  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4609 ; K[4]='x', K[173]=0.0
+0277 [line None] SETTABLE   A=24  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4609 ; K[6]='y', K[173]=0.0
+0278 [line None] SETTABLE   A=24  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4609 ; K[8]='scale', K[173]=0.0
+0279 [line None] SETTABLE   A=24  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4609 ; K[10]='ring_scale', K[173]=0.0
+0280 [line None] NEWTABLE   A=25  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001064A
+0281 [line None] SETTABLE   A=25  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4649 ; K[4]='x', K[173]=0.0
+0282 [line None] SETTABLE   A=25  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4649 ; K[6]='y', K[173]=0.0
+0283 [line None] SETTABLE   A=25  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4649 ; K[8]='scale', K[173]=0.0
+0284 [line None] SETTABLE   A=25  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4649 ; K[10]='ring_scale', K[173]=0.0
+0285 [line None] NEWTABLE   A=26  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001068A
+0286 [line None] SETTABLE   A=26  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4689 ; K[4]='x', K[173]=0.0
+0287 [line None] SETTABLE   A=26  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4689 ; K[6]='y', K[173]=0.0
+0288 [line None] SETTABLE   A=26  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4689 ; K[8]='scale', K[173]=0.0
+0289 [line None] SETTABLE   A=26  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4689 ; K[10]='ring_scale', K[173]=0.0
+0290 [line None] NEWTABLE   A=27  B=0   C=4   Bx=4      sBx=-131067 raw=0x000106CA
+0291 [line None] SETTABLE   A=27  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B46C9 ; K[4]='x', K[173]=0.0
+0292 [line None] SETTABLE   A=27  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B46C9 ; K[6]='y', K[173]=0.0
+0293 [line None] SETTABLE   A=27  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B46C9 ; K[8]='scale', K[173]=0.0
+0294 [line None] SETTABLE   A=27  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B46C9 ; K[10]='ring_scale', K[173]=0.0
+0295 [line None] NEWTABLE   A=28  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001070A
+0296 [line None] SETTABLE   A=28  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4709 ; K[4]='x', K[173]=0.0
+0297 [line None] SETTABLE   A=28  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4709 ; K[6]='y', K[173]=0.0
+0298 [line None] SETTABLE   A=28  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4709 ; K[8]='scale', K[173]=0.0
+0299 [line None] SETTABLE   A=28  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4709 ; K[10]='ring_scale', K[173]=0.0
+0300 [line None] NEWTABLE   A=29  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001074A
+0301 [line None] SETTABLE   A=29  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4749 ; K[4]='x', K[173]=0.0
+0302 [line None] SETTABLE   A=29  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4749 ; K[6]='y', K[173]=0.0
+0303 [line None] SETTABLE   A=29  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4749 ; K[8]='scale', K[173]=0.0
+0304 [line None] SETTABLE   A=29  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4749 ; K[10]='ring_scale', K[173]=0.0
+0305 [line None] NEWTABLE   A=30  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001078A
+0306 [line None] SETTABLE   A=30  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4789 ; K[4]='x', K[173]=0.0
+0307 [line None] SETTABLE   A=30  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4789 ; K[6]='y', K[173]=0.0
+0308 [line None] SETTABLE   A=30  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4789 ; K[8]='scale', K[173]=0.0
+0309 [line None] SETTABLE   A=30  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4789 ; K[10]='ring_scale', K[173]=0.0
+0310 [line None] NEWTABLE   A=31  B=0   C=4   Bx=4      sBx=-131067 raw=0x000107CA
+0311 [line None] SETTABLE   A=31  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B47C9 ; K[4]='x', K[173]=0.0
+0312 [line None] SETTABLE   A=31  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B47C9 ; K[6]='y', K[173]=0.0
+0313 [line None] SETTABLE   A=31  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B47C9 ; K[8]='scale', K[173]=0.0
+0314 [line None] SETTABLE   A=31  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B47C9 ; K[10]='ring_scale', K[173]=0.0
+0315 [line None] NEWTABLE   A=32  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001080A
+0316 [line None] SETTABLE   A=32  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4809 ; K[4]='x', K[173]=0.0
+0317 [line None] SETTABLE   A=32  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4809 ; K[6]='y', K[173]=0.0
+0318 [line None] SETTABLE   A=32  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4809 ; K[8]='scale', K[173]=0.0
+0319 [line None] SETTABLE   A=32  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4809 ; K[10]='ring_scale', K[173]=0.0
+0320 [line None] NEWTABLE   A=33  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001084A
+0321 [line None] SETTABLE   A=33  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4849 ; K[4]='x', K[173]=0.0
+0322 [line None] SETTABLE   A=33  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4849 ; K[6]='y', K[173]=0.0
+0323 [line None] SETTABLE   A=33  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4849 ; K[8]='scale', K[173]=0.0
+0324 [line None] SETTABLE   A=33  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4849 ; K[10]='ring_scale', K[173]=0.0
+0325 [line None] NEWTABLE   A=34  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001088A
+0326 [line None] SETTABLE   A=34  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4889 ; K[4]='x', K[173]=0.0
+0327 [line None] SETTABLE   A=34  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4889 ; K[6]='y', K[173]=0.0
+0328 [line None] SETTABLE   A=34  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4889 ; K[8]='scale', K[173]=0.0
+0329 [line None] SETTABLE   A=34  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4889 ; K[10]='ring_scale', K[173]=0.0
+0330 [line None] NEWTABLE   A=35  B=0   C=4   Bx=4      sBx=-131067 raw=0x000108CA
+0331 [line None] SETTABLE   A=35  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B48C9 ; K[4]='x', K[173]=0.0
+0332 [line None] SETTABLE   A=35  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B48C9 ; K[6]='y', K[173]=0.0
+0333 [line None] SETTABLE   A=35  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B48C9 ; K[8]='scale', K[173]=0.0
+0334 [line None] SETTABLE   A=35  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B48C9 ; K[10]='ring_scale', K[173]=0.0
+0335 [line None] NEWTABLE   A=36  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001090A
+0336 [line None] SETTABLE   A=36  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4909 ; K[4]='x', K[173]=0.0
+0337 [line None] SETTABLE   A=36  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4909 ; K[6]='y', K[173]=0.0
+0338 [line None] SETTABLE   A=36  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4909 ; K[8]='scale', K[173]=0.0
+0339 [line None] SETTABLE   A=36  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4909 ; K[10]='ring_scale', K[173]=0.0
+0340 [line None] NEWTABLE   A=37  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001094A
+0341 [line None] SETTABLE   A=37  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4949 ; K[4]='x', K[173]=0.0
+0342 [line None] SETTABLE   A=37  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4949 ; K[6]='y', K[173]=0.0
+0343 [line None] SETTABLE   A=37  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4949 ; K[8]='scale', K[173]=0.0
+0344 [line None] SETTABLE   A=37  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4949 ; K[10]='ring_scale', K[173]=0.0
+0345 [line None] NEWTABLE   A=38  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001098A
+0346 [line None] SETTABLE   A=38  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4989 ; K[4]='x', K[173]=0.0
+0347 [line None] SETTABLE   A=38  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4989 ; K[6]='y', K[173]=0.0
+0348 [line None] SETTABLE   A=38  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4989 ; K[8]='scale', K[173]=0.0
+0349 [line None] SETTABLE   A=38  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4989 ; K[10]='ring_scale', K[173]=0.0
+0350 [line None] NEWTABLE   A=39  B=0   C=4   Bx=4      sBx=-131067 raw=0x000109CA
+0351 [line None] SETTABLE   A=39  B=260 C=408 Bx=133528 sBx=2457    raw=0x826609C9 ; K[4]='x', K[152]=360.0
+0352 [line None] SETTABLE   A=39  B=262 C=409 Bx=134553 sBx=3482    raw=0x836649C9 ; K[6]='y', K[153]=-333.0
+0353 [line None] SETTABLE   A=39  B=264 C=410 Bx=135578 sBx=4507    raw=0x846689C9 ; K[8]='scale', K[154]=1.21
+0354 [line None] SETTABLE   A=39  B=266 C=411 Bx=136603 sBx=5532    raw=0x8566C9C9 ; K[10]='ring_scale', K[155]=1.45
+0355 [line None] NEWTABLE   A=40  B=0   C=4   Bx=4      sBx=-131067 raw=0x00010A0A
+0356 [line None] SETTABLE   A=40  B=260 C=376 Bx=133496 sBx=2425    raw=0x825E0A09 ; K[4]='x', K[120]=469.0
+0357 [line None] SETTABLE   A=40  B=262 C=377 Bx=134521 sBx=3450    raw=0x835E4A09 ; K[6]='y', K[121]=-351.0
+0358 [line None] SETTABLE   A=40  B=264 C=378 Bx=135546 sBx=4475    raw=0x845E8A09 ; K[8]='scale', K[122]=1.075
+0359 [line None] SETTABLE   A=40  B=266 C=379 Bx=136571 sBx=5500    raw=0x855ECA09 ; K[10]='ring_scale', K[123]=1.3
+0360 [line None] NEWTABLE   A=41  B=0   C=4   Bx=4      sBx=-131067 raw=0x00010A4A
+0361 [line None] SETTABLE   A=41  B=260 C=387 Bx=133507 sBx=2436    raw=0x8260CA49 ; K[4]='x', K[131]=341.0
+0362 [line None] SETTABLE   A=41  B=262 C=388 Bx=134532 sBx=3461    raw=0x83610A49 ; K[6]='y', K[132]=-288.0
+0363 [line None] SETTABLE   A=41  B=264 C=389 Bx=135557 sBx=4486    raw=0x84614A49 ; K[8]='scale', K[133]=1.26
+0364 [line None] SETTABLE   A=41  B=266 C=390 Bx=136582 sBx=5511    raw=0x85618A49 ; K[10]='ring_scale', K[134]=1.5
+0365 [line None] NEWTABLE   A=42  B=0   C=4   Bx=4      sBx=-131067 raw=0x00010A8A
+0366 [line None] SETTABLE   A=42  B=260 C=394 Bx=133514 sBx=2443    raw=0x82628A89 ; K[4]='x', K[138]=472.0
+0367 [line None] SETTABLE   A=42  B=262 C=395 Bx=134539 sBx=3468    raw=0x8362CA89 ; K[6]='y', K[139]=-394.0
+0368 [line None] SETTABLE   A=42  B=264 C=396 Bx=135564 sBx=4493    raw=0x84630A89 ; K[8]='scale', K[140]=1.055
+0369 [line None] SETTABLE   A=42  B=266 C=397 Bx=136589 sBx=5518    raw=0x85634A89 ; K[10]='ring_scale', K[141]=1.24
+0370 [line None] NEWTABLE   A=43  B=0   C=4   Bx=4      sBx=-131067 raw=0x00010ACA
+0371 [line None] SETTABLE   A=43  B=260 C=398 Bx=133518 sBx=2447    raw=0x82638AC9 ; K[4]='x', K[142]=454.0
+0372 [line None] SETTABLE   A=43  B=262 C=399 Bx=134543 sBx=3472    raw=0x8363CAC9 ; K[6]='y', K[143]=-395.0
+0373 [line None] SETTABLE   A=43  B=264 C=396 Bx=135564 sBx=4493    raw=0x84630AC9 ; K[8]='scale', K[140]=1.055
+0374 [line None] SETTABLE   A=43  B=266 C=400 Bx=136592 sBx=5521    raw=0x85640AC9 ; K[10]='ring_scale', K[144]=1.27
+0375 [line None] NEWTABLE   A=44  B=0   C=4   Bx=4      sBx=-131067 raw=0x00010B0A
+0376 [line None] SETTABLE   A=44  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4B09 ; K[4]='x', K[173]=0.0
+0377 [line None] SETTABLE   A=44  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4B09 ; K[6]='y', K[173]=0.0
+0378 [line None] SETTABLE   A=44  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4B09 ; K[8]='scale', K[173]=0.0
+0379 [line None] SETTABLE   A=44  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4B09 ; K[10]='ring_scale', K[173]=0.0
+0380 [line None] NEWTABLE   A=45  B=0   C=4   Bx=4      sBx=-131067 raw=0x00010B4A
+0381 [line None] SETTABLE   A=45  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4B49 ; K[4]='x', K[173]=0.0
+0382 [line None] SETTABLE   A=45  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4B49 ; K[6]='y', K[173]=0.0
+0383 [line None] SETTABLE   A=45  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4B49 ; K[8]='scale', K[173]=0.0
+0384 [line None] SETTABLE   A=45  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4B49 ; K[10]='ring_scale', K[173]=0.0
+0385 [line None] NEWTABLE   A=46  B=0   C=4   Bx=4      sBx=-131067 raw=0x00010B8A
+0386 [line None] SETTABLE   A=46  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4B89 ; K[4]='x', K[173]=0.0
+0387 [line None] SETTABLE   A=46  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4B89 ; K[6]='y', K[173]=0.0
+0388 [line None] SETTABLE   A=46  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4B89 ; K[8]='scale', K[173]=0.0
+0389 [line None] SETTABLE   A=46  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4B89 ; K[10]='ring_scale', K[173]=0.0
+0390 [line None] NEWTABLE   A=47  B=0   C=4   Bx=4      sBx=-131067 raw=0x00010BCA
+0391 [line None] SETTABLE   A=47  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4BC9 ; K[4]='x', K[173]=0.0
+0392 [line None] SETTABLE   A=47  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4BC9 ; K[6]='y', K[173]=0.0
+0393 [line None] SETTABLE   A=47  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4BC9 ; K[8]='scale', K[173]=0.0
+0394 [line None] SETTABLE   A=47  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4BC9 ; K[10]='ring_scale', K[173]=0.0
+0395 [line None] NEWTABLE   A=48  B=0   C=4   Bx=4      sBx=-131067 raw=0x00010C0A
+0396 [line None] SETTABLE   A=48  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4C09 ; K[4]='x', K[173]=0.0
+0397 [line None] SETTABLE   A=48  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4C09 ; K[6]='y', K[173]=0.0
+0398 [line None] SETTABLE   A=48  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4C09 ; K[8]='scale', K[173]=0.0
+0399 [line None] SETTABLE   A=48  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4C09 ; K[10]='ring_scale', K[173]=0.0
+0400 [line None] NEWTABLE   A=49  B=0   C=4   Bx=4      sBx=-131067 raw=0x00010C4A
+0401 [line None] SETTABLE   A=49  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4C49 ; K[4]='x', K[173]=0.0
+0402 [line None] SETTABLE   A=49  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4C49 ; K[6]='y', K[173]=0.0
+0403 [line None] SETTABLE   A=49  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4C49 ; K[8]='scale', K[173]=0.0
+0404 [line None] SETTABLE   A=49  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4C49 ; K[10]='ring_scale', K[173]=0.0
+0405 [line None] NEWTABLE   A=50  B=0   C=4   Bx=4      sBx=-131067 raw=0x00010C8A
+0406 [line None] SETTABLE   A=50  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4C89 ; K[4]='x', K[173]=0.0
+0407 [line None] SETTABLE   A=50  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4C89 ; K[6]='y', K[173]=0.0
+0408 [line None] SETTABLE   A=50  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4C89 ; K[8]='scale', K[173]=0.0
+0409 [line None] SETTABLE   A=50  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4C89 ; K[10]='ring_scale', K[173]=0.0
+0410 [line None] SETLIST    A=0   B=50  C=1   Bx=25601  sBx=-105470 raw=0x19004022 ; base=R0 count=50 block=1
+0411 [line None] NEWTABLE   A=1   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001004A
+0412 [line None] SETTABLE   A=1   B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4049 ; K[4]='x', K[173]=0.0
+0413 [line None] SETTABLE   A=1   B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4049 ; K[6]='y', K[173]=0.0
+0414 [line None] SETTABLE   A=1   B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4049 ; K[8]='scale', K[173]=0.0
+0415 [line None] SETTABLE   A=1   B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4049 ; K[10]='ring_scale', K[173]=0.0
+0416 [line None] NEWTABLE   A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001008A
+0417 [line None] SETTABLE   A=2   B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4089 ; K[4]='x', K[173]=0.0
+0418 [line None] SETTABLE   A=2   B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4089 ; K[6]='y', K[173]=0.0
+0419 [line None] SETTABLE   A=2   B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4089 ; K[8]='scale', K[173]=0.0
+0420 [line None] SETTABLE   A=2   B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4089 ; K[10]='ring_scale', K[173]=0.0
+0421 [line None] NEWTABLE   A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100CA
+0422 [line None] SETTABLE   A=3   B=260 C=429 Bx=133549 sBx=2478    raw=0x826B40C9 ; K[4]='x', K[173]=0.0
+0423 [line None] SETTABLE   A=3   B=262 C=429 Bx=134573 sBx=3502    raw=0x836B40C9 ; K[6]='y', K[173]=0.0
+0424 [line None] SETTABLE   A=3   B=264 C=429 Bx=135597 sBx=4526    raw=0x846B40C9 ; K[8]='scale', K[173]=0.0
+0425 [line None] SETTABLE   A=3   B=266 C=429 Bx=136621 sBx=5550    raw=0x856B40C9 ; K[10]='ring_scale', K[173]=0.0
+0426 [line None] NEWTABLE   A=4   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001010A
+0427 [line None] SETTABLE   A=4   B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4109 ; K[4]='x', K[173]=0.0
+0428 [line None] SETTABLE   A=4   B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4109 ; K[6]='y', K[173]=0.0
+0429 [line None] SETTABLE   A=4   B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4109 ; K[8]='scale', K[173]=0.0
+0430 [line None] SETTABLE   A=4   B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4109 ; K[10]='ring_scale', K[173]=0.0
+0431 [line None] NEWTABLE   A=5   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001014A
+0432 [line None] SETTABLE   A=5   B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4149 ; K[4]='x', K[173]=0.0
+0433 [line None] SETTABLE   A=5   B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4149 ; K[6]='y', K[173]=0.0
+0434 [line None] SETTABLE   A=5   B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4149 ; K[8]='scale', K[173]=0.0
+0435 [line None] SETTABLE   A=5   B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4149 ; K[10]='ring_scale', K[173]=0.0
+0436 [line None] NEWTABLE   A=6   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001018A
+0437 [line None] SETTABLE   A=6   B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4189 ; K[4]='x', K[173]=0.0
+0438 [line None] SETTABLE   A=6   B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4189 ; K[6]='y', K[173]=0.0
+0439 [line None] SETTABLE   A=6   B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4189 ; K[8]='scale', K[173]=0.0
+0440 [line None] SETTABLE   A=6   B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4189 ; K[10]='ring_scale', K[173]=0.0
+0441 [line None] NEWTABLE   A=7   B=0   C=4   Bx=4      sBx=-131067 raw=0x000101CA
+0442 [line None] SETTABLE   A=7   B=260 C=429 Bx=133549 sBx=2478    raw=0x826B41C9 ; K[4]='x', K[173]=0.0
+0443 [line None] SETTABLE   A=7   B=262 C=429 Bx=134573 sBx=3502    raw=0x836B41C9 ; K[6]='y', K[173]=0.0
+0444 [line None] SETTABLE   A=7   B=264 C=429 Bx=135597 sBx=4526    raw=0x846B41C9 ; K[8]='scale', K[173]=0.0
+0445 [line None] SETTABLE   A=7   B=266 C=429 Bx=136621 sBx=5550    raw=0x856B41C9 ; K[10]='ring_scale', K[173]=0.0
+0446 [line None] NEWTABLE   A=8   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001020A
+0447 [line None] SETTABLE   A=8   B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4209 ; K[4]='x', K[173]=0.0
+0448 [line None] SETTABLE   A=8   B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4209 ; K[6]='y', K[173]=0.0
+0449 [line None] SETTABLE   A=8   B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4209 ; K[8]='scale', K[173]=0.0
+0450 [line None] SETTABLE   A=8   B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4209 ; K[10]='ring_scale', K[173]=0.0
+0451 [line None] NEWTABLE   A=9   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001024A
+0452 [line None] SETTABLE   A=9   B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4249 ; K[4]='x', K[173]=0.0
+0453 [line None] SETTABLE   A=9   B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4249 ; K[6]='y', K[173]=0.0
+0454 [line None] SETTABLE   A=9   B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4249 ; K[8]='scale', K[173]=0.0
+0455 [line None] SETTABLE   A=9   B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4249 ; K[10]='ring_scale', K[173]=0.0
+0456 [line None] NEWTABLE   A=10  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001028A
+0457 [line None] SETTABLE   A=10  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4289 ; K[4]='x', K[173]=0.0
+0458 [line None] SETTABLE   A=10  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4289 ; K[6]='y', K[173]=0.0
+0459 [line None] SETTABLE   A=10  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4289 ; K[8]='scale', K[173]=0.0
+0460 [line None] SETTABLE   A=10  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4289 ; K[10]='ring_scale', K[173]=0.0
+0461 [line None] NEWTABLE   A=11  B=0   C=4   Bx=4      sBx=-131067 raw=0x000102CA
+0462 [line None] SETTABLE   A=11  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B42C9 ; K[4]='x', K[173]=0.0
+0463 [line None] SETTABLE   A=11  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B42C9 ; K[6]='y', K[173]=0.0
+0464 [line None] SETTABLE   A=11  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B42C9 ; K[8]='scale', K[173]=0.0
+0465 [line None] SETTABLE   A=11  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B42C9 ; K[10]='ring_scale', K[173]=0.0
+0466 [line None] NEWTABLE   A=12  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001030A
+0467 [line None] SETTABLE   A=12  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4309 ; K[4]='x', K[173]=0.0
+0468 [line None] SETTABLE   A=12  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4309 ; K[6]='y', K[173]=0.0
+0469 [line None] SETTABLE   A=12  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4309 ; K[8]='scale', K[173]=0.0
+0470 [line None] SETTABLE   A=12  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4309 ; K[10]='ring_scale', K[173]=0.0
+0471 [line None] NEWTABLE   A=13  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001034A
+0472 [line None] SETTABLE   A=13  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4349 ; K[4]='x', K[173]=0.0
+0473 [line None] SETTABLE   A=13  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4349 ; K[6]='y', K[173]=0.0
+0474 [line None] SETTABLE   A=13  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4349 ; K[8]='scale', K[173]=0.0
+0475 [line None] SETTABLE   A=13  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4349 ; K[10]='ring_scale', K[173]=0.0
+0476 [line None] NEWTABLE   A=14  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001038A
+0477 [line None] SETTABLE   A=14  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4389 ; K[4]='x', K[173]=0.0
+0478 [line None] SETTABLE   A=14  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4389 ; K[6]='y', K[173]=0.0
+0479 [line None] SETTABLE   A=14  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4389 ; K[8]='scale', K[173]=0.0
+0480 [line None] SETTABLE   A=14  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4389 ; K[10]='ring_scale', K[173]=0.0
+0481 [line None] NEWTABLE   A=15  B=0   C=4   Bx=4      sBx=-131067 raw=0x000103CA
+0482 [line None] SETTABLE   A=15  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B43C9 ; K[4]='x', K[173]=0.0
+0483 [line None] SETTABLE   A=15  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B43C9 ; K[6]='y', K[173]=0.0
+0484 [line None] SETTABLE   A=15  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B43C9 ; K[8]='scale', K[173]=0.0
+0485 [line None] SETTABLE   A=15  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B43C9 ; K[10]='ring_scale', K[173]=0.0
+0486 [line None] NEWTABLE   A=16  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001040A
+0487 [line None] SETTABLE   A=16  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4409 ; K[4]='x', K[173]=0.0
+0488 [line None] SETTABLE   A=16  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4409 ; K[6]='y', K[173]=0.0
+0489 [line None] SETTABLE   A=16  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4409 ; K[8]='scale', K[173]=0.0
+0490 [line None] SETTABLE   A=16  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4409 ; K[10]='ring_scale', K[173]=0.0
+0491 [line None] NEWTABLE   A=17  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001044A
+0492 [line None] SETTABLE   A=17  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4449 ; K[4]='x', K[173]=0.0
+0493 [line None] SETTABLE   A=17  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4449 ; K[6]='y', K[173]=0.0
+0494 [line None] SETTABLE   A=17  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4449 ; K[8]='scale', K[173]=0.0
+0495 [line None] SETTABLE   A=17  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4449 ; K[10]='ring_scale', K[173]=0.0
+0496 [line None] NEWTABLE   A=18  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001048A
+0497 [line None] SETTABLE   A=18  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4489 ; K[4]='x', K[173]=0.0
+0498 [line None] SETTABLE   A=18  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4489 ; K[6]='y', K[173]=0.0
+0499 [line None] SETTABLE   A=18  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4489 ; K[8]='scale', K[173]=0.0
+0500 [line None] SETTABLE   A=18  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4489 ; K[10]='ring_scale', K[173]=0.0
+0501 [line None] NEWTABLE   A=19  B=0   C=4   Bx=4      sBx=-131067 raw=0x000104CA
+0502 [line None] SETTABLE   A=19  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B44C9 ; K[4]='x', K[173]=0.0
+0503 [line None] SETTABLE   A=19  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B44C9 ; K[6]='y', K[173]=0.0
+0504 [line None] SETTABLE   A=19  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B44C9 ; K[8]='scale', K[173]=0.0
+0505 [line None] SETTABLE   A=19  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B44C9 ; K[10]='ring_scale', K[173]=0.0
+0506 [line None] NEWTABLE   A=20  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001050A
+0507 [line None] SETTABLE   A=20  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4509 ; K[4]='x', K[173]=0.0
+0508 [line None] SETTABLE   A=20  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4509 ; K[6]='y', K[173]=0.0
+0509 [line None] SETTABLE   A=20  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4509 ; K[8]='scale', K[173]=0.0
+0510 [line None] SETTABLE   A=20  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4509 ; K[10]='ring_scale', K[173]=0.0
+0511 [line None] NEWTABLE   A=21  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001054A
+0512 [line None] SETTABLE   A=21  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4549 ; K[4]='x', K[173]=0.0
+0513 [line None] SETTABLE   A=21  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4549 ; K[6]='y', K[173]=0.0
+0514 [line None] SETTABLE   A=21  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4549 ; K[8]='scale', K[173]=0.0
+0515 [line None] SETTABLE   A=21  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4549 ; K[10]='ring_scale', K[173]=0.0
+0516 [line None] NEWTABLE   A=22  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001058A
+0517 [line None] SETTABLE   A=22  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4589 ; K[4]='x', K[173]=0.0
+0518 [line None] SETTABLE   A=22  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4589 ; K[6]='y', K[173]=0.0
+0519 [line None] SETTABLE   A=22  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4589 ; K[8]='scale', K[173]=0.0
+0520 [line None] SETTABLE   A=22  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4589 ; K[10]='ring_scale', K[173]=0.0
+0521 [line None] NEWTABLE   A=23  B=0   C=4   Bx=4      sBx=-131067 raw=0x000105CA
+0522 [line None] SETTABLE   A=23  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B45C9 ; K[4]='x', K[173]=0.0
+0523 [line None] SETTABLE   A=23  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B45C9 ; K[6]='y', K[173]=0.0
+0524 [line None] SETTABLE   A=23  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B45C9 ; K[8]='scale', K[173]=0.0
+0525 [line None] SETTABLE   A=23  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B45C9 ; K[10]='ring_scale', K[173]=0.0
+0526 [line None] NEWTABLE   A=24  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001060A
+0527 [line None] SETTABLE   A=24  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4609 ; K[4]='x', K[173]=0.0
+0528 [line None] SETTABLE   A=24  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4609 ; K[6]='y', K[173]=0.0
+0529 [line None] SETTABLE   A=24  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4609 ; K[8]='scale', K[173]=0.0
+0530 [line None] SETTABLE   A=24  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4609 ; K[10]='ring_scale', K[173]=0.0
+0531 [line None] NEWTABLE   A=25  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001064A
+0532 [line None] SETTABLE   A=25  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4649 ; K[4]='x', K[173]=0.0
+0533 [line None] SETTABLE   A=25  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4649 ; K[6]='y', K[173]=0.0
+0534 [line None] SETTABLE   A=25  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4649 ; K[8]='scale', K[173]=0.0
+0535 [line None] SETTABLE   A=25  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4649 ; K[10]='ring_scale', K[173]=0.0
+0536 [line None] NEWTABLE   A=26  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001068A
+0537 [line None] SETTABLE   A=26  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4689 ; K[4]='x', K[173]=0.0
+0538 [line None] SETTABLE   A=26  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4689 ; K[6]='y', K[173]=0.0
+0539 [line None] SETTABLE   A=26  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4689 ; K[8]='scale', K[173]=0.0
+0540 [line None] SETTABLE   A=26  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4689 ; K[10]='ring_scale', K[173]=0.0
+0541 [line None] NEWTABLE   A=27  B=0   C=4   Bx=4      sBx=-131067 raw=0x000106CA
+0542 [line None] SETTABLE   A=27  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B46C9 ; K[4]='x', K[173]=0.0
+0543 [line None] SETTABLE   A=27  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B46C9 ; K[6]='y', K[173]=0.0
+0544 [line None] SETTABLE   A=27  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B46C9 ; K[8]='scale', K[173]=0.0
+0545 [line None] SETTABLE   A=27  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B46C9 ; K[10]='ring_scale', K[173]=0.0
+0546 [line None] NEWTABLE   A=28  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001070A
+0547 [line None] SETTABLE   A=28  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4709 ; K[4]='x', K[173]=0.0
+0548 [line None] SETTABLE   A=28  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4709 ; K[6]='y', K[173]=0.0
+0549 [line None] SETTABLE   A=28  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4709 ; K[8]='scale', K[173]=0.0
+0550 [line None] SETTABLE   A=28  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4709 ; K[10]='ring_scale', K[173]=0.0
+0551 [line None] NEWTABLE   A=29  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001074A
+0552 [line None] SETTABLE   A=29  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4749 ; K[4]='x', K[173]=0.0
+0553 [line None] SETTABLE   A=29  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4749 ; K[6]='y', K[173]=0.0
+0554 [line None] SETTABLE   A=29  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4749 ; K[8]='scale', K[173]=0.0
+0555 [line None] SETTABLE   A=29  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4749 ; K[10]='ring_scale', K[173]=0.0
+0556 [line None] NEWTABLE   A=30  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001078A
+0557 [line None] SETTABLE   A=30  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4789 ; K[4]='x', K[173]=0.0
+0558 [line None] SETTABLE   A=30  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4789 ; K[6]='y', K[173]=0.0
+0559 [line None] SETTABLE   A=30  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4789 ; K[8]='scale', K[173]=0.0
+0560 [line None] SETTABLE   A=30  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4789 ; K[10]='ring_scale', K[173]=0.0
+0561 [line None] NEWTABLE   A=31  B=0   C=4   Bx=4      sBx=-131067 raw=0x000107CA
+0562 [line None] SETTABLE   A=31  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B47C9 ; K[4]='x', K[173]=0.0
+0563 [line None] SETTABLE   A=31  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B47C9 ; K[6]='y', K[173]=0.0
+0564 [line None] SETTABLE   A=31  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B47C9 ; K[8]='scale', K[173]=0.0
+0565 [line None] SETTABLE   A=31  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B47C9 ; K[10]='ring_scale', K[173]=0.0
+0566 [line None] NEWTABLE   A=32  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001080A
+0567 [line None] SETTABLE   A=32  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4809 ; K[4]='x', K[173]=0.0
+0568 [line None] SETTABLE   A=32  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4809 ; K[6]='y', K[173]=0.0
+0569 [line None] SETTABLE   A=32  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4809 ; K[8]='scale', K[173]=0.0
+0570 [line None] SETTABLE   A=32  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4809 ; K[10]='ring_scale', K[173]=0.0
+0571 [line None] NEWTABLE   A=33  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001084A
+0572 [line None] SETTABLE   A=33  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4849 ; K[4]='x', K[173]=0.0
+0573 [line None] SETTABLE   A=33  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4849 ; K[6]='y', K[173]=0.0
+0574 [line None] SETTABLE   A=33  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4849 ; K[8]='scale', K[173]=0.0
+0575 [line None] SETTABLE   A=33  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4849 ; K[10]='ring_scale', K[173]=0.0
+0576 [line None] NEWTABLE   A=34  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001088A
+0577 [line None] SETTABLE   A=34  B=260 C=430 Bx=133550 sBx=2479    raw=0x826B8889 ; K[4]='x', K[174]=450.0
+0578 [line None] SETTABLE   A=34  B=262 C=431 Bx=134575 sBx=3504    raw=0x836BC889 ; K[6]='y', K[175]=-373.0
+0579 [line None] SETTABLE   A=34  B=264 C=392 Bx=135560 sBx=4489    raw=0x84620889 ; K[8]='scale', K[136]=1.44
+0580 [line None] SETTABLE   A=34  B=266 C=432 Bx=136624 sBx=5553    raw=0x856C0889 ; K[10]='ring_scale', K[176]=1.74
+0581 [line None] NEWTABLE   A=35  B=0   C=4   Bx=4      sBx=-131067 raw=0x000108CA
+0582 [line None] SETTABLE   A=35  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B48C9 ; K[4]='x', K[173]=0.0
+0583 [line None] SETTABLE   A=35  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B48C9 ; K[6]='y', K[173]=0.0
+0584 [line None] SETTABLE   A=35  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B48C9 ; K[8]='scale', K[173]=0.0
+0585 [line None] SETTABLE   A=35  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B48C9 ; K[10]='ring_scale', K[173]=0.0
+0586 [line None] NEWTABLE   A=36  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001090A
+0587 [line None] SETTABLE   A=36  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4909 ; K[4]='x', K[173]=0.0
+0588 [line None] SETTABLE   A=36  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4909 ; K[6]='y', K[173]=0.0
+0589 [line None] SETTABLE   A=36  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4909 ; K[8]='scale', K[173]=0.0
+0590 [line None] SETTABLE   A=36  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4909 ; K[10]='ring_scale', K[173]=0.0
+0591 [line None] NEWTABLE   A=37  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001094A
+0592 [line None] SETTABLE   A=37  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4949 ; K[4]='x', K[173]=0.0
+0593 [line None] SETTABLE   A=37  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4949 ; K[6]='y', K[173]=0.0
+0594 [line None] SETTABLE   A=37  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4949 ; K[8]='scale', K[173]=0.0
+0595 [line None] SETTABLE   A=37  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4949 ; K[10]='ring_scale', K[173]=0.0
+0596 [line None] NEWTABLE   A=38  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001098A
+0597 [line None] SETTABLE   A=38  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4989 ; K[4]='x', K[173]=0.0
+0598 [line None] SETTABLE   A=38  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4989 ; K[6]='y', K[173]=0.0
+0599 [line None] SETTABLE   A=38  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4989 ; K[8]='scale', K[173]=0.0
+0600 [line None] SETTABLE   A=38  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4989 ; K[10]='ring_scale', K[173]=0.0
+0601 [line None] NEWTABLE   A=39  B=0   C=4   Bx=4      sBx=-131067 raw=0x000109CA
+0602 [line None] SETTABLE   A=39  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B49C9 ; K[4]='x', K[173]=0.0
+0603 [line None] SETTABLE   A=39  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B49C9 ; K[6]='y', K[173]=0.0
+0604 [line None] SETTABLE   A=39  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B49C9 ; K[8]='scale', K[173]=0.0
+0605 [line None] SETTABLE   A=39  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B49C9 ; K[10]='ring_scale', K[173]=0.0
+0606 [line None] NEWTABLE   A=40  B=0   C=4   Bx=4      sBx=-131067 raw=0x00010A0A
+0607 [line None] SETTABLE   A=40  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4A09 ; K[4]='x', K[173]=0.0
+0608 [line None] SETTABLE   A=40  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4A09 ; K[6]='y', K[173]=0.0
+0609 [line None] SETTABLE   A=40  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4A09 ; K[8]='scale', K[173]=0.0
+0610 [line None] SETTABLE   A=40  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4A09 ; K[10]='ring_scale', K[173]=0.0
+0611 [line None] NEWTABLE   A=41  B=0   C=4   Bx=4      sBx=-131067 raw=0x00010A4A
+0612 [line None] SETTABLE   A=41  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4A49 ; K[4]='x', K[173]=0.0
+0613 [line None] SETTABLE   A=41  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4A49 ; K[6]='y', K[173]=0.0
+0614 [line None] SETTABLE   A=41  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4A49 ; K[8]='scale', K[173]=0.0
+0615 [line None] SETTABLE   A=41  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4A49 ; K[10]='ring_scale', K[173]=0.0
+0616 [line None] NEWTABLE   A=42  B=0   C=4   Bx=4      sBx=-131067 raw=0x00010A8A
+0617 [line None] SETTABLE   A=42  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4A89 ; K[4]='x', K[173]=0.0
+0618 [line None] SETTABLE   A=42  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4A89 ; K[6]='y', K[173]=0.0
+0619 [line None] SETTABLE   A=42  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4A89 ; K[8]='scale', K[173]=0.0
+0620 [line None] SETTABLE   A=42  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4A89 ; K[10]='ring_scale', K[173]=0.0
+0621 [line None] NEWTABLE   A=43  B=0   C=4   Bx=4      sBx=-131067 raw=0x00010ACA
+0622 [line None] SETTABLE   A=43  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4AC9 ; K[4]='x', K[173]=0.0
+0623 [line None] SETTABLE   A=43  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4AC9 ; K[6]='y', K[173]=0.0
+0624 [line None] SETTABLE   A=43  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4AC9 ; K[8]='scale', K[173]=0.0
+0625 [line None] SETTABLE   A=43  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4AC9 ; K[10]='ring_scale', K[173]=0.0
+0626 [line None] NEWTABLE   A=44  B=0   C=4   Bx=4      sBx=-131067 raw=0x00010B0A
+0627 [line None] SETTABLE   A=44  B=260 C=376 Bx=133496 sBx=2425    raw=0x825E0B09 ; K[4]='x', K[120]=469.0
+0628 [line None] SETTABLE   A=44  B=262 C=377 Bx=134521 sBx=3450    raw=0x835E4B09 ; K[6]='y', K[121]=-351.0
+0629 [line None] SETTABLE   A=44  B=264 C=378 Bx=135546 sBx=4475    raw=0x845E8B09 ; K[8]='scale', K[122]=1.075
+0630 [line None] SETTABLE   A=44  B=266 C=379 Bx=136571 sBx=5500    raw=0x855ECB09 ; K[10]='ring_scale', K[123]=1.3
+0631 [line None] NEWTABLE   A=45  B=0   C=4   Bx=4      sBx=-131067 raw=0x00010B4A
+0632 [line None] SETTABLE   A=45  B=260 C=429 Bx=133549 sBx=2478    raw=0x826B4B49 ; K[4]='x', K[173]=0.0
+0633 [line None] SETTABLE   A=45  B=262 C=429 Bx=134573 sBx=3502    raw=0x836B4B49 ; K[6]='y', K[173]=0.0
+0634 [line None] SETTABLE   A=45  B=264 C=429 Bx=135597 sBx=4526    raw=0x846B4B49 ; K[8]='scale', K[173]=0.0
+0635 [line None] SETTABLE   A=45  B=266 C=429 Bx=136621 sBx=5550    raw=0x856B4B49 ; K[10]='ring_scale', K[173]=0.0
+0636 [line None] NEWTABLE   A=46  B=0   C=4   Bx=4      sBx=-131067 raw=0x00010B8A
+0637 [line None] SETTABLE   A=46  B=260 C=380 Bx=133500 sBx=2429    raw=0x825F0B89 ; K[4]='x', K[124]=402.0
+0638 [line None] SETTABLE   A=46  B=262 C=381 Bx=134525 sBx=3454    raw=0x835F4B89 ; K[6]='y', K[125]=-330.0
+0639 [line None] SETTABLE   A=46  B=264 C=382 Bx=135550 sBx=4479    raw=0x845F8B89 ; K[8]='scale', K[126]=1.65
+0640 [line None] SETTABLE   A=46  B=266 C=383 Bx=136575 sBx=5504    raw=0x855FCB89 ; K[10]='ring_scale', K[127]=1.99
+0641 [line None] NEWTABLE   A=47  B=0   C=4   Bx=4      sBx=-131067 raw=0x00010BCA
+0642 [line None] SETTABLE   A=47  B=260 C=384 Bx=133504 sBx=2433    raw=0x82600BC9 ; K[4]='x', K[128]=444.0
+0643 [line None] SETTABLE   A=47  B=262 C=385 Bx=134529 sBx=3458    raw=0x83604BC9 ; K[6]='y', K[129]=-313.0
+0644 [line None] SETTABLE   A=47  B=264 C=386 Bx=135554 sBx=4483    raw=0x84608BC9 ; K[8]='scale', K[130]=2.11
+0645 [line None] SETTABLE   A=47  B=266 C=302 Bx=136494 sBx=5423    raw=0x854B8BC9 ; K[10]='ring_scale', K[46]=2.54
+0646 [line None] NEWTABLE   A=48  B=0   C=4   Bx=4      sBx=-131067 raw=0x00010C0A
+0647 [line None] SETTABLE   A=48  B=260 C=387 Bx=133507 sBx=2436    raw=0x8260CC09 ; K[4]='x', K[131]=341.0
+0648 [line None] SETTABLE   A=48  B=262 C=388 Bx=134532 sBx=3461    raw=0x83610C09 ; K[6]='y', K[132]=-288.0
+0649 [line None] SETTABLE   A=48  B=264 C=389 Bx=135557 sBx=4486    raw=0x84614C09 ; K[8]='scale', K[133]=1.26
+0650 [line None] SETTABLE   A=48  B=266 C=390 Bx=136582 sBx=5511    raw=0x85618C09 ; K[10]='ring_scale', K[134]=1.5
+0651 [line None] NEWTABLE   A=49  B=0   C=4   Bx=4      sBx=-131067 raw=0x00010C4A
+0652 [line None] SETTABLE   A=49  B=260 C=391 Bx=133511 sBx=2440    raw=0x8261CC49 ; K[4]='x', K[135]=271.0
+0653 [line None] SETTABLE   A=49  B=262 C=313 Bx=134457 sBx=3386    raw=0x834E4C49 ; K[6]='y', K[57]=-195.0
+0654 [line None] SETTABLE   A=49  B=264 C=392 Bx=135560 sBx=4489    raw=0x84620C49 ; K[8]='scale', K[136]=1.44
+0655 [line None] SETTABLE   A=49  B=266 C=393 Bx=136585 sBx=5514    raw=0x85624C49 ; K[10]='ring_scale', K[137]=1.72
+0656 [line None] NEWTABLE   A=50  B=0   C=4   Bx=4      sBx=-131067 raw=0x00010C8A
+0657 [line None] SETTABLE   A=50  B=260 C=394 Bx=133514 sBx=2443    raw=0x82628C89 ; K[4]='x', K[138]=472.0
+0658 [line None] SETTABLE   A=50  B=262 C=395 Bx=134539 sBx=3468    raw=0x8362CC89 ; K[6]='y', K[139]=-394.0
+0659 [line None] SETTABLE   A=50  B=264 C=396 Bx=135564 sBx=4493    raw=0x84630C89 ; K[8]='scale', K[140]=1.055
+0660 [line None] SETTABLE   A=50  B=266 C=397 Bx=136589 sBx=5518    raw=0x85634C89 ; K[10]='ring_scale', K[141]=1.24
+0661 [line None] SETLIST    A=0   B=50  C=2   Bx=25602  sBx=-105469 raw=0x19008022 ; base=R0 count=50 block=2
+0662 [line None] NEWTABLE   A=1   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001004A
+0663 [line None] SETTABLE   A=1   B=260 C=398 Bx=133518 sBx=2447    raw=0x82638049 ; K[4]='x', K[142]=454.0
+0664 [line None] SETTABLE   A=1   B=262 C=399 Bx=134543 sBx=3472    raw=0x8363C049 ; K[6]='y', K[143]=-395.0
+0665 [line None] SETTABLE   A=1   B=264 C=396 Bx=135564 sBx=4493    raw=0x84630049 ; K[8]='scale', K[140]=1.055
+0666 [line None] SETTABLE   A=1   B=266 C=400 Bx=136592 sBx=5521    raw=0x85640049 ; K[10]='ring_scale', K[144]=1.27
+0667 [line None] NEWTABLE   A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001008A
+0668 [line None] SETTABLE   A=2   B=260 C=401 Bx=133521 sBx=2450    raw=0x82644089 ; K[4]='x', K[145]=404.0
+0669 [line None] SETTABLE   A=2   B=262 C=402 Bx=134546 sBx=3475    raw=0x83648089 ; K[6]='y', K[146]=-217.0
+0670 [line None] SETTABLE   A=2   B=264 C=403 Bx=135571 sBx=4500    raw=0x8464C089 ; K[8]='scale', K[147]=1.85
+0671 [line None] SETTABLE   A=2   B=266 C=404 Bx=136596 sBx=5525    raw=0x85650089 ; K[10]='ring_scale', K[148]=2.24
+0672 [line None] NEWTABLE   A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100CA
+0673 [line None] SETTABLE   A=3   B=260 C=408 Bx=133528 sBx=2457    raw=0x826600C9 ; K[4]='x', K[152]=360.0
+0674 [line None] SETTABLE   A=3   B=262 C=409 Bx=134553 sBx=3482    raw=0x836640C9 ; K[6]='y', K[153]=-333.0
+0675 [line None] SETTABLE   A=3   B=264 C=410 Bx=135578 sBx=4507    raw=0x846680C9 ; K[8]='scale', K[154]=1.21
+0676 [line None] SETTABLE   A=3   B=266 C=411 Bx=136603 sBx=5532    raw=0x8566C0C9 ; K[10]='ring_scale', K[155]=1.45
+0677 [line None] NEWTABLE   A=4   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001010A
+0678 [line None] SETTABLE   A=4   B=260 C=412 Bx=133532 sBx=2461    raw=0x82670109 ; K[4]='x', K[156]=520.0
+0679 [line None] SETTABLE   A=4   B=262 C=413 Bx=134557 sBx=3486    raw=0x83674109 ; K[6]='y', K[157]=-309.0
+0680 [line None] SETTABLE   A=4   B=264 C=414 Bx=135582 sBx=4511    raw=0x84678109 ; K[8]='scale', K[158]=1.085
+0681 [line None] SETTABLE   A=4   B=266 C=379 Bx=136571 sBx=5500    raw=0x855EC109 ; K[10]='ring_scale', K[123]=1.3
+0682 [line None] NEWTABLE   A=5   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001014A
+0683 [line None] SETTABLE   A=5   B=260 C=418 Bx=133538 sBx=2467    raw=0x82688149 ; K[4]='x', K[162]=417.0
+0684 [line None] SETTABLE   A=5   B=262 C=419 Bx=134563 sBx=3492    raw=0x8368C149 ; K[6]='y', K[163]=-363.0
+0685 [line None] SETTABLE   A=5   B=264 C=420 Bx=135588 sBx=4517    raw=0x84690149 ; K[8]='scale', K[164]=1.157
+0686 [line None] SETTABLE   A=5   B=266 C=421 Bx=136613 sBx=5542    raw=0x85694149 ; K[10]='ring_scale', K[165]=1.39
+0687 [line None] NEWTABLE   A=6   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001018A
+0688 [line None] SETTABLE   A=6   B=260 C=422 Bx=133542 sBx=2471    raw=0x82698189 ; K[4]='x', K[166]=518.0
+0689 [line None] SETTABLE   A=6   B=262 C=317 Bx=134461 sBx=3390    raw=0x834F4189 ; K[6]='y', K[61]=-242.0
+0690 [line None] SETTABLE   A=6   B=264 C=423 Bx=135591 sBx=4520    raw=0x8469C189 ; K[8]='scale', K[167]=2.12
+0691 [line None] SETTABLE   A=6   B=266 C=424 Bx=136616 sBx=5545    raw=0x856A0189 ; K[10]='ring_scale', K[168]=2.52
+0692 [line None] NEWTABLE   A=7   B=0   C=4   Bx=4      sBx=-131067 raw=0x000101CA
+0693 [line None] SETTABLE   A=7   B=260 C=425 Bx=133545 sBx=2474    raw=0x826A41C9 ; K[4]='x', K[169]=422.0
+0694 [line None] SETTABLE   A=7   B=262 C=426 Bx=134570 sBx=3499    raw=0x836A81C9 ; K[6]='y', K[170]=-244.0
+0695 [line None] SETTABLE   A=7   B=264 C=427 Bx=135595 sBx=4524    raw=0x846AC1C9 ; K[8]='scale', K[171]=1.42
+0696 [line None] SETTABLE   A=7   B=266 C=428 Bx=136620 sBx=5549    raw=0x856B01C9 ; K[10]='ring_scale', K[172]=1.7
+0697 [line None] NEWTABLE   A=8   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001020A
+0698 [line None] SETTABLE   A=8   B=260 C=430 Bx=133550 sBx=2479    raw=0x826B8209 ; K[4]='x', K[174]=450.0
+0699 [line None] SETTABLE   A=8   B=262 C=431 Bx=134575 sBx=3504    raw=0x836BC209 ; K[6]='y', K[175]=-373.0
+0700 [line None] SETTABLE   A=8   B=264 C=392 Bx=135560 sBx=4489    raw=0x84620209 ; K[8]='scale', K[136]=1.44
+0701 [line None] SETTABLE   A=8   B=266 C=432 Bx=136624 sBx=5553    raw=0x856C0209 ; K[10]='ring_scale', K[176]=1.74
+0702 [line None] NEWTABLE   A=9   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001024A
+0703 [line None] SETTABLE   A=9   B=260 C=405 Bx=133525 sBx=2454    raw=0x82654249 ; K[4]='x', K[149]=501.0
+0704 [line None] SETTABLE   A=9   B=262 C=406 Bx=134550 sBx=3479    raw=0x83658249 ; K[6]='y', K[150]=-278.0
+0705 [line None] SETTABLE   A=9   B=264 C=407 Bx=135575 sBx=4504    raw=0x8465C249 ; K[8]='scale', K[151]=1.86
+0706 [line None] SETTABLE   A=9   B=266 C=342 Bx=136534 sBx=5463    raw=0x85558249 ; K[10]='ring_scale', K[86]=2.21
+0707 [line None] NEWTABLE   A=10  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001028A
+0708 [line None] SETTABLE   A=10  B=260 C=415 Bx=133535 sBx=2464    raw=0x8267C289 ; K[4]='x', K[159]=429.0
+0709 [line None] SETTABLE   A=10  B=262 C=416 Bx=134560 sBx=3489    raw=0x83680289 ; K[6]='y', K[160]=-120.0
+0710 [line None] SETTABLE   A=10  B=264 C=339 Bx=135507 sBx=4436    raw=0x8454C289 ; K[8]='scale', K[83]=2.44
+0711 [line None] SETTABLE   A=10  B=266 C=417 Bx=136609 sBx=5538    raw=0x85684289 ; K[10]='ring_scale', K[161]=2.92
+0712 [line None] SETLIST    A=0   B=10  C=3   Bx=5123   sBx=-125948 raw=0x0500C022 ; base=R0 count=10 block=3
+0713 [line None] SETGLOBAL  A=0   B=0   C=119 Bx=119    sBx=-130952 raw=0x001DC007 ; 'AI_persona'
+0714 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0

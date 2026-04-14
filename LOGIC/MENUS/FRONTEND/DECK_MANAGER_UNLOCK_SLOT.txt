@@ -1,0 +1,158 @@
+; file=LOGIC/MENUS/FRONTEND/DECK_MANAGER_UNLOCK_SLOT.LOL
+; lua_signature=\x1bLua
+; version=0x51
+; format=0x5F
+; endianness=little
+; int_size=4
+; size_t_size=4
+; instruction_size=4
+; number_size=8
+; integral_flag=0
+
+; ============================================================
+; PROTO LOGIC/MENUS/FRONTEND/DECK_MANAGER_UNLOCK_SLOT.LOL
+; source=None
+; linedefined=0 lastlinedefined=0
+; numparams=0 is_vararg=2 nups=0 maxstack=3
+; code=24 consts=10 protos=4 lineinfo=0 locvars=0 upvalues=0
+; constants:
+;   K[0] = 'module'
+;   K[1] = 'lube'
+;   K[2] = 'menu_logic'
+;   K[3] = 'on_event'
+;   K[4] = 'system'
+;   K[5] = 'id'
+;   K[6] = 'a_button'
+;   K[7] = 'b_button'
+;   K[8] = 'on_message'
+;   K[9] = 'on_pop'
+; instructions:
+0001 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'module'
+0002 [line None] VARARG     A=1   B=2   C=0   Bx=1024   sBx=-130047 raw=0x01000065 ; A=1 B=2 C=0
+0003 [line None] GETGLOBAL  A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004085 ; 'lube'
+0004 [line None] GETTABLE   A=2   B=2   C=258 Bx=1282   sBx=-129789 raw=0x01408086 ; R2, K[2]='menu_logic'
+0005 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0006 [line None] GETGLOBAL  A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C005 ; 'on_event'
+0007 [line None] GETGLOBAL  A=1   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004045 ; 'lube'
+0008 [line None] GETTABLE   A=1   B=1   C=260 Bx=772    sBx=-130299 raw=0x00C10046 ; R1, K[4]='system'
+0009 [line None] GETTABLE   A=1   B=1   C=261 Bx=773    sBx=-130298 raw=0x00C14046 ; R1, K[5]='id'
+0010 [line None] GETTABLE   A=1   B=1   C=262 Bx=774    sBx=-130297 raw=0x00C18046 ; R1, K[6]='a_button'
+0011 [line None] CLOSURE    A=2   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000A4 ; proto[0]
+0012 [line None] SETTABLE   A=0   B=1   C=2   Bx=514    sBx=-130557 raw=0x00808009 ; R1, R2
+0013 [line None] GETGLOBAL  A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C005 ; 'on_event'
+0014 [line None] GETGLOBAL  A=1   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004045 ; 'lube'
+0015 [line None] GETTABLE   A=1   B=1   C=260 Bx=772    sBx=-130299 raw=0x00C10046 ; R1, K[4]='system'
+0016 [line None] GETTABLE   A=1   B=1   C=261 Bx=773    sBx=-130298 raw=0x00C14046 ; R1, K[5]='id'
+0017 [line None] GETTABLE   A=1   B=1   C=263 Bx=775    sBx=-130296 raw=0x00C1C046 ; R1, K[7]='b_button'
+0018 [line None] CLOSURE    A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x000040A4 ; proto[1]
+0019 [line None] SETTABLE   A=0   B=1   C=2   Bx=514    sBx=-130557 raw=0x00808009 ; R1, R2
+0020 [line None] CLOSURE    A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008024 ; proto[2]
+0021 [line None] SETGLOBAL  A=0   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020007 ; 'on_message'
+0022 [line None] CLOSURE    A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C024 ; proto[3]
+0023 [line None] SETGLOBAL  A=0   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024007 ; 'on_pop'
+0024 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/FRONTEND/DECK_MANAGER_UNLOCK_SLOT.LOL.0
+  ; source=None
+  ; linedefined=3 lastlinedefined=14
+  ; numparams=3 is_vararg=0 nups=0 maxstack=6
+  ; code=24 consts=11 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'event'
+  ;   K[1] = 'click'
+  ;   K[2] = 'user'
+  ;   K[3] = 'check_for_online'
+  ;   K[4] = 'slot_id'
+  ;   K[5] = 'dprint'
+  ;   K[6] = 'consume slot token'
+  ;   K[7] = 'DeckManager'
+  ;   K[8] = 'onPressConsumeSlotToken'
+  ;   K[9] = 'dlg'
+  ;   K[10] = 'pop'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'event'
+  0002 [line None] GETTABLE   A=3   B=3   C=257 Bx=1793   sBx=-129278 raw=0x01C040C6 ; R3, K[1]='click'
+  0003 [line None] EQ         A=0   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C017 ; R2, R3
+  0004 [line None] JMP        A=0   B=256 C=18  Bx=131090 sBx=19      raw=0x80048016 ; target=24
+  0005 [line None] GETGLOBAL  A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C5 ; 'user'
+  0006 [line None] GETTABLE   A=3   B=3   C=259 Bx=1795   sBx=-129276 raw=0x01C0C0C6 ; R3, K[3]='check_for_online'
+  0007 [line None] LOADBOOL   A=4   B=1   C=0   Bx=512    sBx=-130559 raw=0x00800102 ; set R4=True skip_next=0
+  0008 [line None] CALL       A=3   B=2   C=2   Bx=1026   sBx=-130045 raw=0x010080DC ; func=R3 args=2 rets=2
+  0009 [line None] TEST       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000DA ; A=3 B=0 C=0
+  0010 [line None] JMP        A=0   B=256 C=9   Bx=131081 sBx=10      raw=0x80024016 ; target=21
+  0011 [line None] GETTABLE   A=3   B=0   C=260 Bx=260    sBx=-130811 raw=0x004100C6 ; R0, K[4]='slot_id'
+  0012 [line None] TEST       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000DA ; A=3 B=0 C=0
+  0013 [line None] JMP        A=0   B=256 C=6   Bx=131078 sBx=7       raw=0x80018016 ; target=21
+  0014 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'dprint'
+  0015 [line None] LOADK      A=4   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018101 ; 'consume slot token'
+  0016 [line None] CALL       A=3   B=2   C=1   Bx=1025   sBx=-130046 raw=0x010040DC ; func=R3 args=2 rets=1
+  0017 [line None] GETGLOBAL  A=3   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C0C5 ; 'DeckManager'
+  0018 [line None] SELF       A=3   B=3   C=264 Bx=1800   sBx=-129271 raw=0x01C200CB ; R3, K[8]='onPressConsumeSlotToken'
+  0019 [line None] GETTABLE   A=5   B=0   C=260 Bx=260    sBx=-130811 raw=0x00410146 ; R0, K[4]='slot_id'
+  0020 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0021 [line None] GETGLOBAL  A=3   B=0   C=9   Bx=9      sBx=-131062 raw=0x000240C5 ; 'dlg'
+  0022 [line None] SELF       A=3   B=3   C=266 Bx=1802   sBx=-129269 raw=0x01C280CB ; R3, K[10]='pop'
+  0023 [line None] CALL       A=3   B=2   C=1   Bx=1025   sBx=-130046 raw=0x010040DC ; func=R3 args=2 rets=1
+  0024 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/FRONTEND/DECK_MANAGER_UNLOCK_SLOT.LOL.1
+  ; source=None
+  ; linedefined=16 lastlinedefined=20
+  ; numparams=3 is_vararg=0 nups=0 maxstack=5
+  ; code=8 consts=4 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'event'
+  ;   K[1] = 'click'
+  ;   K[2] = 'dlg'
+  ;   K[3] = 'pop'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'event'
+  0002 [line None] GETTABLE   A=3   B=3   C=257 Bx=1793   sBx=-129278 raw=0x01C040C6 ; R3, K[1]='click'
+  0003 [line None] EQ         A=0   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C017 ; R2, R3
+  0004 [line None] JMP        A=0   B=256 C=2   Bx=131074 sBx=3       raw=0x80008016 ; target=8
+  0005 [line None] GETGLOBAL  A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C5 ; 'dlg'
+  0006 [line None] SELF       A=3   B=3   C=259 Bx=1795   sBx=-129276 raw=0x01C0C0CB ; R3, K[3]='pop'
+  0007 [line None] CALL       A=3   B=2   C=1   Bx=1025   sBx=-130046 raw=0x010040DC ; func=R3 args=2 rets=1
+  0008 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/FRONTEND/DECK_MANAGER_UNLOCK_SLOT.LOL.2
+  ; source=None
+  ; linedefined=22 lastlinedefined=29
+  ; numparams=3 is_vararg=0 nups=0 maxstack=5
+  ; code=13 consts=5 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'message'
+  ;   K[1] = 'setDeckID'
+  ;   K[2] = 'slot_id'
+  ;   K[3] = 'dprint'
+  ;   K[4] = 'Set slot id unlock_slot'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'message'
+  0002 [line None] GETTABLE   A=3   B=3   C=257 Bx=1793   sBx=-129278 raw=0x01C040C6 ; R3, K[1]='setDeckID'
+  0003 [line None] EQ         A=0   B=1   C=3   Bx=515    sBx=-130556 raw=0x0080C017 ; R1, R3
+  0004 [line None] JMP        A=0   B=256 C=7   Bx=131079 sBx=8       raw=0x8001C016 ; target=13
+  0005 [line None] GETTABLE   A=3   B=2   C=258 Bx=1282   sBx=-129789 raw=0x014080C6 ; R2, K[2]='slot_id'
+  0006 [line None] TEST       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000DA ; A=3 B=0 C=0
+  0007 [line None] JMP        A=0   B=256 C=4   Bx=131076 sBx=5       raw=0x80010016 ; target=13
+  0008 [line None] GETGLOBAL  A=3   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C0C5 ; 'dprint'
+  0009 [line None] LOADK      A=4   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010101 ; 'Set slot id unlock_slot'
+  0010 [line None] CALL       A=3   B=2   C=1   Bx=1025   sBx=-130046 raw=0x010040DC ; func=R3 args=2 rets=1
+  0011 [line None] GETTABLE   A=3   B=2   C=258 Bx=1282   sBx=-129789 raw=0x014080C6 ; R2, K[2]='slot_id'
+  0012 [line None] SETTABLE   A=0   B=258 C=3   Bx=132099 sBx=1028    raw=0x8100C009 ; K[2]='slot_id', R3
+  0013 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/FRONTEND/DECK_MANAGER_UNLOCK_SLOT.LOL.3
+  ; source=None
+  ; linedefined=31 lastlinedefined=33
+  ; numparams=1 is_vararg=0 nups=0 maxstack=2
+  ; code=2 consts=2 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'slot_id'
+  ;   K[1] = None
+  ; instructions:
+  0001 [line None] SETTABLE   A=0   B=256 C=257 Bx=131329 sBx=258     raw=0x80404009 ; K[0]='slot_id', K[1]=None
+  0002 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0

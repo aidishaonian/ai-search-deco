@@ -1,0 +1,529 @@
+; file=LOGIC/MENUS/MULTIPLAYER/TWO_HEADED_GIANT_FIND_DLG.LOL
+; lua_signature=\x1bLua
+; version=0x51
+; format=0x5F
+; endianness=little
+; int_size=4
+; size_t_size=4
+; instruction_size=4
+; number_size=8
+; integral_flag=0
+
+; ============================================================
+; PROTO LOGIC/MENUS/MULTIPLAYER/TWO_HEADED_GIANT_FIND_DLG.LOL
+; source=None
+; linedefined=0 lastlinedefined=0
+; numparams=0 is_vararg=2 nups=0 maxstack=4
+; code=54 consts=23 protos=12 lineinfo=0 locvars=0 upvalues=0
+; constants:
+;   K[0] = 'module'
+;   K[1] = 'lube'
+;   K[2] = 'menu_logic'
+;   K[3] = 'server_list'
+;   K[4] = 'require'
+;   K[5] = 'menus.frontend.server_list'
+;   K[6] = 'net_errors'
+;   K[7] = 'menus.dialog.network_errors'
+;   K[8] = 'on_message'
+;   K[9] = 'on_push'
+;   K[10] = 'on_pop'
+;   K[11] = 'on_event'
+;   K[12] = 103.0
+;   K[13] = 'find_local_two_headed_giant'
+;   K[14] = 'find_random_two_headed_giant'
+;   K[15] = 201.0
+;   K[16] = 202.0
+;   K[17] = 'on_focus'
+;   K[18] = 'on_update'
+;   K[19] = 'system'
+;   K[20] = 'id'
+;   K[21] = 'b_button'
+;   K[22] = 32768.0
+; instructions:
+0001 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'module'
+0002 [line None] VARARG     A=1   B=2   C=0   Bx=1024   sBx=-130047 raw=0x01000065 ; A=1 B=2 C=0
+0003 [line None] GETGLOBAL  A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004085 ; 'lube'
+0004 [line None] GETTABLE   A=2   B=2   C=258 Bx=1282   sBx=-129789 raw=0x01408086 ; R2, K[2]='menu_logic'
+0005 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0006 [line None] GETGLOBAL  A=0   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010005 ; 'require'
+0007 [line None] LOADK      A=1   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014041 ; 'menus.frontend.server_list'
+0008 [line None] CALL       A=0   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100801C ; func=R0 args=2 rets=2
+0009 [line None] SETGLOBAL  A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C007 ; 'server_list'
+0010 [line None] GETGLOBAL  A=0   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010005 ; 'require'
+0011 [line None] LOADK      A=1   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C041 ; 'menus.dialog.network_errors'
+0012 [line None] CALL       A=0   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100801C ; func=R0 args=2 rets=2
+0013 [line None] SETGLOBAL  A=0   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018007 ; 'net_errors'
+0014 [line None] LOADNIL    A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000003 ; R0..R0=nil
+0015 [line None] CLOSURE    A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000064 ; proto[0]
+0016 [line None] MOVE       A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000000 ; A=0 B=0 C=0
+0017 [line None] SETGLOBAL  A=1   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020047 ; 'on_message'
+0018 [line None] CLOSURE    A=1   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004064 ; proto[1]
+0019 [line None] SETGLOBAL  A=1   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024047 ; 'on_push'
+0020 [line None] CLOSURE    A=1   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008064 ; proto[2]
+0021 [line None] SETGLOBAL  A=1   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028047 ; 'on_pop'
+0022 [line None] GETGLOBAL  A=1   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C045 ; 'on_event'
+0023 [line None] CLOSURE    A=2   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C0A4 ; proto[3]
+0024 [line None] SETTABLE   A=1   B=268 C=2   Bx=137218 sBx=6147    raw=0x86008049 ; K[12]=103.0, R2
+0025 [line None] CLOSURE    A=1   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010064 ; proto[4]
+0026 [line None] SETGLOBAL  A=1   B=0   C=13  Bx=13     sBx=-131058 raw=0x00034047 ; 'find_local_two_headed_giant'
+0027 [line None] CLOSURE    A=1   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014064 ; proto[5]
+0028 [line None] SETGLOBAL  A=1   B=0   C=14  Bx=14     sBx=-131057 raw=0x00038047 ; 'find_random_two_headed_giant'
+0029 [line None] GETGLOBAL  A=1   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C045 ; 'on_event'
+0030 [line None] CLOSURE    A=2   B=0   C=6   Bx=6      sBx=-131065 raw=0x000180A4 ; proto[6]
+0031 [line None] SETTABLE   A=1   B=271 C=2   Bx=138754 sBx=7683    raw=0x87808049 ; K[15]=201.0, R2
+0032 [line None] GETGLOBAL  A=1   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C045 ; 'on_event'
+0033 [line None] CLOSURE    A=2   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C0A4 ; proto[7]
+0034 [line None] SETTABLE   A=1   B=272 C=2   Bx=139266 sBx=8195    raw=0x88008049 ; K[16]=202.0, R2
+0035 [line None] CLOSURE    A=1   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020064 ; proto[8]
+0036 [line None] SETGLOBAL  A=1   B=0   C=17  Bx=17     sBx=-131054 raw=0x00044047 ; 'on_focus'
+0037 [line None] CLOSURE    A=1   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024064 ; proto[9]
+0038 [line None] SETGLOBAL  A=1   B=0   C=18  Bx=18     sBx=-131053 raw=0x00048047 ; 'on_update'
+0039 [line None] GETGLOBAL  A=1   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C045 ; 'on_event'
+0040 [line None] GETGLOBAL  A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004085 ; 'lube'
+0041 [line None] GETTABLE   A=2   B=2   C=275 Bx=1299   sBx=-129772 raw=0x0144C086 ; R2, K[19]='system'
+0042 [line None] GETTABLE   A=2   B=2   C=276 Bx=1300   sBx=-129771 raw=0x01450086 ; R2, K[20]='id'
+0043 [line None] GETTABLE   A=2   B=2   C=277 Bx=1301   sBx=-129770 raw=0x01454086 ; R2, K[21]='b_button'
+0044 [line None] CLOSURE    A=3   B=0   C=10  Bx=10     sBx=-131061 raw=0x000280E4 ; proto[10]
+0045 [line None] SETTABLE   A=1   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C049 ; R2, R3
+0046 [line None] GETGLOBAL  A=1   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C045 ; 'on_event'
+0047 [line None] GETGLOBAL  A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004085 ; 'lube'
+0048 [line None] GETTABLE   A=2   B=2   C=275 Bx=1299   sBx=-129772 raw=0x0144C086 ; R2, K[19]='system'
+0049 [line None] GETTABLE   A=2   B=2   C=276 Bx=1300   sBx=-129771 raw=0x01450086 ; R2, K[20]='id'
+0050 [line None] GETTABLE   A=2   B=2   C=277 Bx=1301   sBx=-129770 raw=0x01454086 ; R2, K[21]='b_button'
+0051 [line None] ADD        A=2   B=278 C=2   Bx=142338 sBx=11267   raw=0x8B00808C ; K[22]=32768.0, R2
+0052 [line None] CLOSURE    A=3   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C0E4 ; proto[11]
+0053 [line None] SETTABLE   A=1   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C049 ; R2, R3
+0054 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/MULTIPLAYER/TWO_HEADED_GIANT_FIND_DLG.LOL.0
+  ; source=None
+  ; linedefined=8 lastlinedefined=30
+  ; numparams=3 is_vararg=0 nups=1 maxstack=5
+  ; code=37 consts=12 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'message'
+  ;   K[1] = 'disable'
+  ;   K[2] = 'hide'
+  ;   K[3] = 'enable'
+  ;   K[4] = 'show'
+  ;   K[5] = 'get_size'
+  ;   K[6] = 800.0
+  ;   K[7] = 600.0
+  ;   K[8] = 'set_values'
+  ;   K[9] = 'deactivate'
+  ;   K[10] = 'activate'
+  ;   K[11] = 'my_parent'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'message'
+  0002 [line None] GETTABLE   A=3   B=3   C=257 Bx=1793   sBx=-129278 raw=0x01C040C6 ; R3, K[1]='disable'
+  0003 [line None] EQ         A=0   B=1   C=3   Bx=515    sBx=-130556 raw=0x0080C017 ; R1, R3
+  0004 [line None] JMP        A=0   B=256 C=1   Bx=131073 sBx=2       raw=0x80004016 ; target=7
+  0005 [line None] SELF       A=3   B=0   C=258 Bx=258    sBx=-130813 raw=0x004080CB ; R0, K[2]='hide'
+  0006 [line None] CALL       A=3   B=2   C=1   Bx=1025   sBx=-130046 raw=0x010040DC ; func=R3 args=2 rets=1
+  0007 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'message'
+  0008 [line None] GETTABLE   A=3   B=3   C=259 Bx=1795   sBx=-129276 raw=0x01C0C0C6 ; R3, K[3]='enable'
+  0009 [line None] EQ         A=0   B=1   C=3   Bx=515    sBx=-130556 raw=0x0080C017 ; R1, R3
+  0010 [line None] JMP        A=0   B=256 C=1   Bx=131073 sBx=2       raw=0x80004016 ; target=13
+  0011 [line None] SELF       A=3   B=0   C=260 Bx=260    sBx=-130811 raw=0x004100CB ; R0, K[4]='show'
+  0012 [line None] CALL       A=3   B=2   C=1   Bx=1025   sBx=-130046 raw=0x010040DC ; func=R3 args=2 rets=1
+  0013 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'message'
+  0014 [line None] GETTABLE   A=3   B=3   C=261 Bx=1797   sBx=-129274 raw=0x01C140C6 ; R3, K[5]='get_size'
+  0015 [line None] EQ         A=0   B=1   C=3   Bx=515    sBx=-130556 raw=0x0080C017 ; R1, R3
+  0016 [line None] JMP        A=0   B=256 C=2   Bx=131074 sBx=3       raw=0x80008016 ; target=20
+  0017 [line None] LOADK      A=3   B=0   C=6   Bx=6      sBx=-131065 raw=0x000180C1 ; 800.0
+  0018 [line None] LOADK      A=4   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C101 ; 600.0
+  0019 [line None] RETURN     A=3   B=3   C=0   Bx=1536   sBx=-129535 raw=0x018000DE ; A=3 B=3 C=0
+  0020 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'message'
+  0021 [line None] GETTABLE   A=3   B=3   C=264 Bx=1800   sBx=-129271 raw=0x01C200C6 ; R3, K[8]='set_values'
+  0022 [line None] EQ         A=0   B=1   C=3   Bx=515    sBx=-130556 raw=0x0080C017 ; R1, R3
+  0023 [line None] JMP        A=0   B=255 C=511 Bx=131071 sBx=0       raw=0x7FFFC016 ; target=24
+  0024 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'message'
+  0025 [line None] GETTABLE   A=3   B=3   C=265 Bx=1801   sBx=-129270 raw=0x01C240C6 ; R3, K[9]='deactivate'
+  0026 [line None] EQ         A=0   B=1   C=3   Bx=515    sBx=-130556 raw=0x0080C017 ; R1, R3
+  0027 [line None] JMP        A=0   B=255 C=511 Bx=131071 sBx=0       raw=0x7FFFC016 ; target=28
+  0028 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'message'
+  0029 [line None] GETTABLE   A=3   B=3   C=266 Bx=1802   sBx=-129269 raw=0x01C280C6 ; R3, K[10]='activate'
+  0030 [line None] EQ         A=0   B=1   C=3   Bx=515    sBx=-130556 raw=0x0080C017 ; R1, R3
+  0031 [line None] JMP        A=0   B=255 C=511 Bx=131071 sBx=0       raw=0x7FFFC016 ; target=32
+  0032 [line None] GETTABLE   A=3   B=2   C=267 Bx=1291   sBx=-129780 raw=0x0142C0C6 ; R2, K[11]='my_parent'
+  0033 [line None] TEST       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000DA ; A=3 B=0 C=0
+  0034 [line None] JMP        A=0   B=256 C=1   Bx=131073 sBx=2       raw=0x80004016 ; target=37
+  0035 [line None] GETTABLE   A=3   B=2   C=267 Bx=1291   sBx=-129780 raw=0x0142C0C6 ; R2, K[11]='my_parent'
+  0036 [line None] SETUPVAL   A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C8 ; A=3 B=0 C=0
+  0037 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/MULTIPLAYER/TWO_HEADED_GIANT_FIND_DLG.LOL.1
+  ; source=None
+  ; linedefined=32 lastlinedefined=34
+  ; numparams=1 is_vararg=0 nups=0 maxstack=2
+  ; code=1 consts=0 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; instructions:
+  0001 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/MULTIPLAYER/TWO_HEADED_GIANT_FIND_DLG.LOL.2
+  ; source=None
+  ; linedefined=36 lastlinedefined=38
+  ; numparams=1 is_vararg=0 nups=0 maxstack=3
+  ; code=4 consts=2 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'destroy_menu'
+  ;   K[1] = 'menus.multiplayer.two_headed_giant_find_dlg'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000045 ; 'destroy_menu'
+  0002 [line None] LOADK      A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004081 ; 'menus.multiplayer.two_headed_giant_find_dlg'
+  0003 [line None] CALL       A=1   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100405C ; func=R1 args=2 rets=1
+  0004 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/MULTIPLAYER/TWO_HEADED_GIANT_FIND_DLG.LOL.3
+  ; source=None
+  ; linedefined=40 lastlinedefined=44
+  ; numparams=3 is_vararg=0 nups=0 maxstack=5
+  ; code=8 consts=4 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'event'
+  ;   K[1] = 'click'
+  ;   K[2] = 'ui'
+  ;   K[3] = 'pop'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'event'
+  0002 [line None] GETTABLE   A=3   B=3   C=257 Bx=1793   sBx=-129278 raw=0x01C040C6 ; R3, K[1]='click'
+  0003 [line None] EQ         A=0   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C017 ; R2, R3
+  0004 [line None] JMP        A=0   B=256 C=2   Bx=131074 sBx=3       raw=0x80008016 ; target=8
+  0005 [line None] GETGLOBAL  A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C5 ; 'ui'
+  0006 [line None] SELF       A=3   B=3   C=259 Bx=1795   sBx=-129276 raw=0x01C0C0CB ; R3, K[3]='pop'
+  0007 [line None] CALL       A=3   B=2   C=1   Bx=1025   sBx=-130046 raw=0x010040DC ; func=R3 args=2 rets=1
+  0008 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/MULTIPLAYER/TWO_HEADED_GIANT_FIND_DLG.LOL.4
+  ; source=None
+  ; linedefined=46 lastlinedefined=68
+  ; numparams=1 is_vararg=0 nups=0 maxstack=8
+  ; code=65 consts=26 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'ui'
+  ;   K[1] = 'pop'
+  ;   K[2] = 'is_PC_version'
+  ;   K[3] = 'frontend'
+  ;   K[4] = 'GetNumInputDevicesAttached'
+  ;   K[5] = 0.0
+  ;   K[6] = 'properties'
+  ;   K[7] = 'local_two_headed_giant'
+  ;   K[8] = True
+  ;   K[9] = 'pre_game_client_lobby'
+  ;   K[10] = 'require'
+  ;   K[11] = 'menus.multiplayer.two_headed_giant_pre_game_client_lobby'
+  ;   K[12] = 'session_active'
+  ;   K[13] = False
+  ;   K[14] = 'main_stack'
+  ;   K[15] = 'push'
+  ;   K[16] = 'send_message'
+  ;   K[17] = 'message'
+  ;   K[18] = 'set_values'
+  ;   K[19] = 'two_headed_giant'
+  ;   K[20] = 'netLobby'
+  ;   K[21] = 'ResetServerIndex'
+  ;   K[22] = 'user'
+  ;   K[23] = 'DisplayErrorMessage'
+  ;   K[24] = 'txt'
+  ;   K[25] = 'UI_CONTROLLER_SETUP_REQUIRE_CONTROLLER'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000045 ; 'ui'
+  0002 [line None] SELF       A=1   B=1   C=257 Bx=769    sBx=-130302 raw=0x00C0404B ; R1, K[1]='pop'
+  0003 [line None] CALL       A=1   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100405C ; func=R1 args=2 rets=1
+  0004 [line None] GETGLOBAL  A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000045 ; 'ui'
+  0005 [line None] SELF       A=1   B=1   C=258 Bx=770    sBx=-130301 raw=0x00C0804B ; R1, K[2]='is_PC_version'
+  0006 [line None] CALL       A=1   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100805C ; func=R1 args=2 rets=2
+  0007 [line None] TEST       A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000005A ; A=1 B=0 C=0
+  0008 [line None] JMP        A=0   B=256 C=33  Bx=131105 sBx=34      raw=0x80084016 ; target=43
+  0009 [line None] GETGLOBAL  A=1   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C045 ; 'frontend'
+  0010 [line None] SELF       A=1   B=1   C=260 Bx=772    sBx=-130299 raw=0x00C1004B ; R1, K[4]='GetNumInputDevicesAttached'
+  0011 [line None] CALL       A=1   B=2   C=4   Bx=1028   sBx=-130043 raw=0x0101005C ; func=R1 args=2 rets=4
+  0012 [line None] LT         A=0   B=261 C=3   Bx=133635 sBx=2564    raw=0x8280C018 ; K[5]=0.0, R3
+  0013 [line None] JMP        A=0   B=256 C=22  Bx=131094 sBx=23      raw=0x80058016 ; target=37
+  0014 [line None] GETGLOBAL  A=4   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018105 ; 'properties'
+  0015 [line None] SETTABLE   A=4   B=263 C=264 Bx=134920 sBx=3849    raw=0x83C20109 ; K[7]='local_two_headed_giant', K[8]=True
+  0016 [line None] GETGLOBAL  A=4   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028105 ; 'require'
+  0017 [line None] LOADK      A=5   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C141 ; 'menus.multiplayer.two_headed_giant_pre_game_client_lobby'
+  0018 [line None] CALL       A=4   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100811C ; func=R4 args=2 rets=2
+  0019 [line None] SETGLOBAL  A=4   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024107 ; 'pre_game_client_lobby'
+  0020 [line None] GETGLOBAL  A=4   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018105 ; 'properties'
+  0021 [line None] SETTABLE   A=4   B=268 C=269 Bx=137485 sBx=6414    raw=0x86434109 ; K[12]='session_active', K[13]=False
+  0022 [line None] GETGLOBAL  A=4   B=0   C=14  Bx=14     sBx=-131057 raw=0x00038105 ; 'main_stack'
+  0023 [line None] SELF       A=4   B=4   C=271 Bx=2319   sBx=-128752 raw=0x0243C10B ; R4, K[15]='push'
+  0024 [line None] GETGLOBAL  A=6   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024185 ; 'pre_game_client_lobby'
+  0025 [line None] CALL       A=4   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180411C ; func=R4 args=3 rets=1
+  0026 [line None] GETGLOBAL  A=4   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024105 ; 'pre_game_client_lobby'
+  0027 [line None] SELF       A=4   B=4   C=272 Bx=2320   sBx=-128751 raw=0x0244010B ; R4, K[16]='send_message'
+  0028 [line None] GETGLOBAL  A=6   B=0   C=17  Bx=17     sBx=-131054 raw=0x00044185 ; 'message'
+  0029 [line None] GETTABLE   A=6   B=6   C=274 Bx=3346   sBx=-127725 raw=0x03448186 ; R6, K[18]='set_values'
+  0030 [line None] NEWTABLE   A=7   B=0   C=1   Bx=1      sBx=-131070 raw=0x000041CA
+  0031 [line None] SETTABLE   A=7   B=275 C=264 Bx=141064 sBx=9993    raw=0x89C201C9 ; K[19]='two_headed_giant', K[8]=True
+  0032 [line None] CALL       A=4   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200411C ; func=R4 args=4 rets=1
+  0033 [line None] GETGLOBAL  A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050105 ; 'netLobby'
+  0034 [line None] SELF       A=4   B=4   C=277 Bx=2325   sBx=-128746 raw=0x0245410B ; R4, K[21]='ResetServerIndex'
+  0035 [line None] CALL       A=4   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100411C ; func=R4 args=2 rets=1
+  0036 [line None] JMP        A=0   B=256 C=27  Bx=131099 sBx=28      raw=0x8006C016 ; target=65
+  0037 [line None] GETGLOBAL  A=4   B=0   C=22  Bx=22     sBx=-131049 raw=0x00058105 ; 'user'
+  0038 [line None] GETTABLE   A=4   B=4   C=279 Bx=2327   sBx=-128744 raw=0x0245C106 ; R4, K[23]='DisplayErrorMessage'
+  0039 [line None] GETGLOBAL  A=5   B=0   C=24  Bx=24     sBx=-131047 raw=0x00060145 ; 'txt'
+  0040 [line None] GETTABLE   A=5   B=5   C=281 Bx=2841   sBx=-128230 raw=0x02C64146 ; R5, K[25]='UI_CONTROLLER_SETUP_REQUIRE_CONTROLLER'
+  0041 [line None] CALL       A=4   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100411C ; func=R4 args=2 rets=1
+  0042 [line None] JMP        A=0   B=256 C=21  Bx=131093 sBx=22      raw=0x80054016 ; target=65
+  0043 [line None] GETGLOBAL  A=1   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018045 ; 'properties'
+  0044 [line None] SETTABLE   A=1   B=263 C=264 Bx=134920 sBx=3849    raw=0x83C20049 ; K[7]='local_two_headed_giant', K[8]=True
+  0045 [line None] GETGLOBAL  A=1   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028045 ; 'require'
+  0046 [line None] LOADK      A=2   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C081 ; 'menus.multiplayer.two_headed_giant_pre_game_client_lobby'
+  0047 [line None] CALL       A=1   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100805C ; func=R1 args=2 rets=2
+  0048 [line None] SETGLOBAL  A=1   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024047 ; 'pre_game_client_lobby'
+  0049 [line None] GETGLOBAL  A=1   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018045 ; 'properties'
+  0050 [line None] SETTABLE   A=1   B=268 C=269 Bx=137485 sBx=6414    raw=0x86434049 ; K[12]='session_active', K[13]=False
+  0051 [line None] GETGLOBAL  A=1   B=0   C=14  Bx=14     sBx=-131057 raw=0x00038045 ; 'main_stack'
+  0052 [line None] SELF       A=1   B=1   C=271 Bx=783    sBx=-130288 raw=0x00C3C04B ; R1, K[15]='push'
+  0053 [line None] GETGLOBAL  A=3   B=0   C=9   Bx=9      sBx=-131062 raw=0x000240C5 ; 'pre_game_client_lobby'
+  0054 [line None] CALL       A=1   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180405C ; func=R1 args=3 rets=1
+  0055 [line None] GETGLOBAL  A=1   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024045 ; 'pre_game_client_lobby'
+  0056 [line None] SELF       A=1   B=1   C=272 Bx=784    sBx=-130287 raw=0x00C4004B ; R1, K[16]='send_message'
+  0057 [line None] GETGLOBAL  A=3   B=0   C=17  Bx=17     sBx=-131054 raw=0x000440C5 ; 'message'
+  0058 [line None] GETTABLE   A=3   B=3   C=274 Bx=1810   sBx=-129261 raw=0x01C480C6 ; R3, K[18]='set_values'
+  0059 [line None] NEWTABLE   A=4   B=0   C=1   Bx=1      sBx=-131070 raw=0x0000410A
+  0060 [line None] SETTABLE   A=4   B=275 C=264 Bx=141064 sBx=9993    raw=0x89C20109 ; K[19]='two_headed_giant', K[8]=True
+  0061 [line None] CALL       A=1   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200405C ; func=R1 args=4 rets=1
+  0062 [line None] GETGLOBAL  A=1   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050045 ; 'netLobby'
+  0063 [line None] SELF       A=1   B=1   C=277 Bx=789    sBx=-130282 raw=0x00C5404B ; R1, K[21]='ResetServerIndex'
+  0064 [line None] CALL       A=1   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100405C ; func=R1 args=2 rets=1
+  0065 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/MULTIPLAYER/TWO_HEADED_GIANT_FIND_DLG.LOL.5
+  ; source=None
+  ; linedefined=91 lastlinedefined=108
+  ; numparams=1 is_vararg=0 nups=0 maxstack=7
+  ; code=51 consts=28 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'net'
+  ;   K[1] = 'SetGameType'
+  ;   K[2] = 'network_game_type'
+  ;   K[3] = 'GAMETYPE_TWO_HEADED_GIANTS'
+  ;   K[4] = 'FindMatch'
+  ;   K[5] = 1.0
+  ;   K[6] = 0.0
+  ;   K[7] = 'network_connection_status'
+  ;   K[8] = 'NETWORK_SESSION_AVAILABLE'
+  ;   K[9] = 'ui'
+  ;   K[10] = 'pop'
+  ;   K[11] = 'properties'
+  ;   K[12] = 'session_active'
+  ;   K[13] = False
+  ;   K[14] = 'main_stack'
+  ;   K[15] = 'push'
+  ;   K[16] = 'server_list'
+  ;   K[17] = 'send_message'
+  ;   K[18] = 'message'
+  ;   K[19] = 'set_values'
+  ;   K[20] = 'text'
+  ;   K[21] = 'txt'
+  ;   K[22] = 'UI_MULTIPLAYER_DEFAULT_SERVER_2HG'
+  ;   K[23] = 'netLobby'
+  ;   K[24] = 'ResetServerIndex'
+  ;   K[25] = 'net_errors'
+  ;   K[26] = 'net_error'
+  ;   K[27] = 'dlg'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000045 ; 'net'
+  0002 [line None] SELF       A=1   B=1   C=257 Bx=769    sBx=-130302 raw=0x00C0404B ; R1, K[1]='SetGameType'
+  0003 [line None] GETGLOBAL  A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C5 ; 'network_game_type'
+  0004 [line None] GETTABLE   A=3   B=3   C=259 Bx=1795   sBx=-129276 raw=0x01C0C0C6 ; R3, K[3]='GAMETYPE_TWO_HEADED_GIANTS'
+  0005 [line None] CALL       A=1   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180405C ; func=R1 args=3 rets=1
+  0006 [line None] GETGLOBAL  A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000045 ; 'net'
+  0007 [line None] SELF       A=1   B=1   C=260 Bx=772    sBx=-130299 raw=0x00C1004B ; R1, K[4]='FindMatch'
+  0008 [line None] LOADK      A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C1 ; 1.0
+  0009 [line None] LOADK      A=4   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018101 ; 0.0
+  0010 [line None] CALL       A=1   B=4   C=2   Bx=2050   sBx=-129021 raw=0x0200805C ; func=R1 args=4 rets=2
+  0011 [line None] GETGLOBAL  A=2   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C085 ; 'network_connection_status'
+  0012 [line None] GETTABLE   A=2   B=2   C=264 Bx=1288   sBx=-129783 raw=0x01420086 ; R2, K[8]='NETWORK_SESSION_AVAILABLE'
+  0013 [line None] EQ         A=0   B=1   C=2   Bx=514    sBx=-130557 raw=0x00808017 ; R1, R2
+  0014 [line None] JMP        A=0   B=256 C=21  Bx=131093 sBx=22      raw=0x80054016 ; target=37
+  0015 [line None] GETGLOBAL  A=2   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024085 ; 'ui'
+  0016 [line None] SELF       A=2   B=2   C=266 Bx=1290   sBx=-129781 raw=0x0142808B ; R2, K[10]='pop'
+  0017 [line None] CALL       A=2   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100409C ; func=R2 args=2 rets=1
+  0018 [line None] GETGLOBAL  A=2   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C085 ; 'properties'
+  0019 [line None] SETTABLE   A=2   B=268 C=269 Bx=137485 sBx=6414    raw=0x86434089 ; K[12]='session_active', K[13]=False
+  0020 [line None] GETGLOBAL  A=2   B=0   C=14  Bx=14     sBx=-131057 raw=0x00038085 ; 'main_stack'
+  0021 [line None] SELF       A=2   B=2   C=271 Bx=1295   sBx=-129776 raw=0x0143C08B ; R2, K[15]='push'
+  0022 [line None] GETGLOBAL  A=4   B=0   C=16  Bx=16     sBx=-131055 raw=0x00040105 ; 'server_list'
+  0023 [line None] CALL       A=2   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180409C ; func=R2 args=3 rets=1
+  0024 [line None] GETGLOBAL  A=2   B=0   C=16  Bx=16     sBx=-131055 raw=0x00040085 ; 'server_list'
+  0025 [line None] SELF       A=2   B=2   C=273 Bx=1297   sBx=-129774 raw=0x0144408B ; R2, K[17]='send_message'
+  0026 [line None] GETGLOBAL  A=4   B=0   C=18  Bx=18     sBx=-131053 raw=0x00048105 ; 'message'
+  0027 [line None] GETTABLE   A=4   B=4   C=275 Bx=2323   sBx=-128748 raw=0x0244C106 ; R4, K[19]='set_values'
+  0028 [line None] NEWTABLE   A=5   B=0   C=1   Bx=1      sBx=-131070 raw=0x0000414A
+  0029 [line None] GETGLOBAL  A=6   B=0   C=21  Bx=21     sBx=-131050 raw=0x00054185 ; 'txt'
+  0030 [line None] GETTABLE   A=6   B=6   C=278 Bx=3350   sBx=-127721 raw=0x03458186 ; R6, K[22]='UI_MULTIPLAYER_DEFAULT_SERVER_2HG'
+  0031 [line None] SETTABLE   A=5   B=276 C=6   Bx=141318 sBx=10247   raw=0x8A018149 ; K[20]='text', R6
+  0032 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0033 [line None] GETGLOBAL  A=2   B=0   C=23  Bx=23     sBx=-131048 raw=0x0005C085 ; 'netLobby'
+  0034 [line None] SELF       A=2   B=2   C=280 Bx=1304   sBx=-129767 raw=0x0146008B ; R2, K[24]='ResetServerIndex'
+  0035 [line None] CALL       A=2   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100409C ; func=R2 args=2 rets=1
+  0036 [line None] JMP        A=0   B=256 C=13  Bx=131085 sBx=14      raw=0x80034016 ; target=51
+  0037 [line None] GETGLOBAL  A=2   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024085 ; 'ui'
+  0038 [line None] SELF       A=2   B=2   C=266 Bx=1290   sBx=-129781 raw=0x0142808B ; R2, K[10]='pop'
+  0039 [line None] CALL       A=2   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100409C ; func=R2 args=2 rets=1
+  0040 [line None] GETGLOBAL  A=2   B=0   C=25  Bx=25     sBx=-131046 raw=0x00064085 ; 'net_errors'
+  0041 [line None] SELF       A=2   B=2   C=273 Bx=1297   sBx=-129774 raw=0x0144408B ; R2, K[17]='send_message'
+  0042 [line None] GETGLOBAL  A=4   B=0   C=18  Bx=18     sBx=-131053 raw=0x00048105 ; 'message'
+  0043 [line None] GETTABLE   A=4   B=4   C=275 Bx=2323   sBx=-128748 raw=0x0244C106 ; R4, K[19]='set_values'
+  0044 [line None] NEWTABLE   A=5   B=0   C=1   Bx=1      sBx=-131070 raw=0x0000414A
+  0045 [line None] SETTABLE   A=5   B=282 C=1   Bx=144385 sBx=13314   raw=0x8D004149 ; K[26]='net_error', R1
+  0046 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0047 [line None] GETGLOBAL  A=2   B=0   C=27  Bx=27     sBx=-131044 raw=0x0006C085 ; 'dlg'
+  0048 [line None] SELF       A=2   B=2   C=271 Bx=1295   sBx=-129776 raw=0x0143C08B ; R2, K[15]='push'
+  0049 [line None] GETGLOBAL  A=4   B=0   C=25  Bx=25     sBx=-131046 raw=0x00064105 ; 'net_errors'
+  0050 [line None] CALL       A=2   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180409C ; func=R2 args=3 rets=1
+  0051 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/MULTIPLAYER/TWO_HEADED_GIANT_FIND_DLG.LOL.6
+  ; source=None
+  ; linedefined=110 lastlinedefined=114
+  ; numparams=3 is_vararg=0 nups=0 maxstack=5
+  ; code=8 consts=3 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'event'
+  ;   K[1] = 'click'
+  ;   K[2] = 'find_local_two_headed_giant'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'event'
+  0002 [line None] GETTABLE   A=3   B=3   C=257 Bx=1793   sBx=-129278 raw=0x01C040C6 ; R3, K[1]='click'
+  0003 [line None] EQ         A=0   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C017 ; R2, R3
+  0004 [line None] JMP        A=0   B=256 C=2   Bx=131074 sBx=3       raw=0x80008016 ; target=8
+  0005 [line None] GETGLOBAL  A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C5 ; 'find_local_two_headed_giant'
+  0006 [line None] MOVE       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000100 ; A=4 B=0 C=0
+  0007 [line None] CALL       A=3   B=2   C=1   Bx=1025   sBx=-130046 raw=0x010040DC ; func=R3 args=2 rets=1
+  0008 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/MULTIPLAYER/TWO_HEADED_GIANT_FIND_DLG.LOL.7
+  ; source=None
+  ; linedefined=116 lastlinedefined=120
+  ; numparams=3 is_vararg=0 nups=0 maxstack=5
+  ; code=8 consts=3 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'event'
+  ;   K[1] = 'click'
+  ;   K[2] = 'find_random_two_headed_giant'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'event'
+  0002 [line None] GETTABLE   A=3   B=3   C=257 Bx=1793   sBx=-129278 raw=0x01C040C6 ; R3, K[1]='click'
+  0003 [line None] EQ         A=0   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C017 ; R2, R3
+  0004 [line None] JMP        A=0   B=256 C=2   Bx=131074 sBx=3       raw=0x80008016 ; target=8
+  0005 [line None] GETGLOBAL  A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C5 ; 'find_random_two_headed_giant'
+  0006 [line None] MOVE       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000100 ; A=4 B=0 C=0
+  0007 [line None] CALL       A=3   B=2   C=1   Bx=1025   sBx=-130046 raw=0x010040DC ; func=R3 args=2 rets=1
+  0008 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/MULTIPLAYER/TWO_HEADED_GIANT_FIND_DLG.LOL.8
+  ; source=None
+  ; linedefined=122 lastlinedefined=127
+  ; numparams=2 is_vararg=0 nups=0 maxstack=6
+  ; code=9 consts=5 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'send_message'
+  ;   K[1] = 'message'
+  ;   K[2] = 'set_content'
+  ;   K[3] = 'set_no_back'
+  ;   K[4] = True
+  ; instructions:
+  0001 [line None] TEST       A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000005A ; A=1 B=0 C=0
+  0002 [line None] JMP        A=0   B=256 C=5   Bx=131077 sBx=6       raw=0x80014016 ; target=9
+  0003 [line None] SELF       A=2   B=0   C=256 Bx=256    sBx=-130815 raw=0x0040008B ; R0, K[0]='send_message'
+  0004 [line None] GETGLOBAL  A=4   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004105 ; 'message'
+  0005 [line None] GETTABLE   A=4   B=4   C=258 Bx=2306   sBx=-128765 raw=0x02408106 ; R4, K[2]='set_content'
+  0006 [line None] NEWTABLE   A=5   B=0   C=1   Bx=1      sBx=-131070 raw=0x0000414A
+  0007 [line None] SETTABLE   A=5   B=259 C=260 Bx=132868 sBx=1797    raw=0x81C10149 ; K[3]='set_no_back', K[4]=True
+  0008 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0009 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/MULTIPLAYER/TWO_HEADED_GIANT_FIND_DLG.LOL.9
+  ; source=None
+  ; linedefined=129 lastlinedefined=133
+  ; numparams=1 is_vararg=0 nups=0 maxstack=5
+  ; code=11 consts=6 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'ui'
+  ;   K[1] = 'is_PC_version'
+  ;   K[2] = True
+  ;   K[3] = 'send_message'
+  ;   K[4] = 'message'
+  ;   K[5] = 'update_dynamic_callout'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000045 ; 'ui'
+  0002 [line None] SELF       A=1   B=1   C=257 Bx=769    sBx=-130302 raw=0x00C0404B ; R1, K[1]='is_PC_version'
+  0003 [line None] CALL       A=1   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100805C ; func=R1 args=2 rets=2
+  0004 [line None] EQ         A=0   B=1   C=258 Bx=770    sBx=-130301 raw=0x00C08017 ; R1, K[2]=True
+  0005 [line None] JMP        A=0   B=256 C=4   Bx=131076 sBx=5       raw=0x80010016 ; target=11
+  0006 [line None] SELF       A=1   B=0   C=259 Bx=259    sBx=-130812 raw=0x0040C04B ; R0, K[3]='send_message'
+  0007 [line None] GETGLOBAL  A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100C5 ; 'message'
+  0008 [line None] GETTABLE   A=3   B=3   C=261 Bx=1797   sBx=-129274 raw=0x01C140C6 ; R3, K[5]='update_dynamic_callout'
+  0009 [line None] NEWTABLE   A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000010A
+  0010 [line None] CALL       A=1   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200405C ; func=R1 args=4 rets=1
+  0011 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/MULTIPLAYER/TWO_HEADED_GIANT_FIND_DLG.LOL.10
+  ; source=None
+  ; linedefined=135 lastlinedefined=139
+  ; numparams=3 is_vararg=0 nups=0 maxstack=5
+  ; code=8 consts=4 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'event'
+  ;   K[1] = 'click'
+  ;   K[2] = 'ui'
+  ;   K[3] = 'pop'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'event'
+  0002 [line None] GETTABLE   A=3   B=3   C=257 Bx=1793   sBx=-129278 raw=0x01C040C6 ; R3, K[1]='click'
+  0003 [line None] EQ         A=0   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C017 ; R2, R3
+  0004 [line None] JMP        A=0   B=256 C=2   Bx=131074 sBx=3       raw=0x80008016 ; target=8
+  0005 [line None] GETGLOBAL  A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C5 ; 'ui'
+  0006 [line None] SELF       A=3   B=3   C=259 Bx=1795   sBx=-129276 raw=0x01C0C0CB ; R3, K[3]='pop'
+  0007 [line None] CALL       A=3   B=2   C=1   Bx=1025   sBx=-130046 raw=0x010040DC ; func=R3 args=2 rets=1
+  0008 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/MULTIPLAYER/TWO_HEADED_GIANT_FIND_DLG.LOL.11
+  ; source=None
+  ; linedefined=141 lastlinedefined=145
+  ; numparams=3 is_vararg=0 nups=0 maxstack=8
+  ; code=15 consts=8 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'event'
+  ;   K[1] = 'click'
+  ;   K[2] = 'item_event'
+  ;   K[3] = 'get_item_by_id'
+  ;   K[4] = 'lube'
+  ;   K[5] = 'system'
+  ;   K[6] = 'id'
+  ;   K[7] = 'b_button'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'event'
+  0002 [line None] GETTABLE   A=3   B=3   C=257 Bx=1793   sBx=-129278 raw=0x01C040C6 ; R3, K[1]='click'
+  0003 [line None] EQ         A=0   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C017 ; R2, R3
+  0004 [line None] JMP        A=0   B=256 C=9   Bx=131081 sBx=10      raw=0x80024016 ; target=15
+  0005 [line None] SELF       A=3   B=0   C=258 Bx=258    sBx=-130813 raw=0x004080CB ; R0, K[2]='item_event'
+  0006 [line None] SELF       A=5   B=0   C=259 Bx=259    sBx=-130812 raw=0x0040C14B ; R0, K[3]='get_item_by_id'
+  0007 [line None] GETGLOBAL  A=7   B=0   C=4   Bx=4      sBx=-131067 raw=0x000101C5 ; 'lube'
+  0008 [line None] GETTABLE   A=7   B=7   C=261 Bx=3845   sBx=-127226 raw=0x03C141C6 ; R7, K[5]='system'
+  0009 [line None] GETTABLE   A=7   B=7   C=262 Bx=3846   sBx=-127225 raw=0x03C181C6 ; R7, K[6]='id'
+  0010 [line None] GETTABLE   A=7   B=7   C=263 Bx=3847   sBx=-127224 raw=0x03C1C1C6 ; R7, K[7]='b_button'
+  0011 [line None] CALL       A=5   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180815C ; func=R5 args=3 rets=2
+  0012 [line None] GETGLOBAL  A=6   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000185 ; 'event'
+  0013 [line None] GETTABLE   A=6   B=6   C=257 Bx=3329   sBx=-127742 raw=0x03404186 ; R6, K[1]='click'
+  0014 [line None] CALL       A=3   B=4   C=1   Bx=2049   sBx=-129022 raw=0x020040DC ; func=R3 args=4 rets=1
+  0015 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0

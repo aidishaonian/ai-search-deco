@@ -1,0 +1,133 @@
+; file=LOGIC/MENUS/FRONTEND/SEALED_DECK_INCORRECT_SIZE.LOL
+; lua_signature=\x1bLua
+; version=0x51
+; format=0x5F
+; endianness=little
+; int_size=4
+; size_t_size=4
+; instruction_size=4
+; number_size=8
+; integral_flag=0
+
+; ============================================================
+; PROTO LOGIC/MENUS/FRONTEND/SEALED_DECK_INCORRECT_SIZE.LOL
+; source=None
+; linedefined=0 lastlinedefined=0
+; numparams=0 is_vararg=2 nups=0 maxstack=3
+; code=17 consts=9 protos=3 lineinfo=0 locvars=0 upvalues=0
+; constants:
+;   K[0] = 'module'
+;   K[1] = 'lube'
+;   K[2] = 'menu_logic'
+;   K[3] = 'on_event'
+;   K[4] = 'system'
+;   K[5] = 'id'
+;   K[6] = 'a_button'
+;   K[7] = 'on_focus'
+;   K[8] = 'on_push'
+; instructions:
+0001 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'module'
+0002 [line None] VARARG     A=1   B=2   C=0   Bx=1024   sBx=-130047 raw=0x01000065 ; A=1 B=2 C=0
+0003 [line None] GETGLOBAL  A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004085 ; 'lube'
+0004 [line None] GETTABLE   A=2   B=2   C=258 Bx=1282   sBx=-129789 raw=0x01408086 ; R2, K[2]='menu_logic'
+0005 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0006 [line None] GETGLOBAL  A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C005 ; 'on_event'
+0007 [line None] GETGLOBAL  A=1   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004045 ; 'lube'
+0008 [line None] GETTABLE   A=1   B=1   C=260 Bx=772    sBx=-130299 raw=0x00C10046 ; R1, K[4]='system'
+0009 [line None] GETTABLE   A=1   B=1   C=261 Bx=773    sBx=-130298 raw=0x00C14046 ; R1, K[5]='id'
+0010 [line None] GETTABLE   A=1   B=1   C=262 Bx=774    sBx=-130297 raw=0x00C18046 ; R1, K[6]='a_button'
+0011 [line None] CLOSURE    A=2   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000A4 ; proto[0]
+0012 [line None] SETTABLE   A=0   B=1   C=2   Bx=514    sBx=-130557 raw=0x00808009 ; R1, R2
+0013 [line None] CLOSURE    A=0   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004024 ; proto[1]
+0014 [line None] SETGLOBAL  A=0   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C007 ; 'on_focus'
+0015 [line None] CLOSURE    A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008024 ; proto[2]
+0016 [line None] SETGLOBAL  A=0   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020007 ; 'on_push'
+0017 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/FRONTEND/SEALED_DECK_INCORRECT_SIZE.LOL.0
+  ; source=None
+  ; linedefined=3 lastlinedefined=7
+  ; numparams=3 is_vararg=0 nups=0 maxstack=5
+  ; code=8 consts=4 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'event'
+  ;   K[1] = 'click'
+  ;   K[2] = 'ui'
+  ;   K[3] = 'pop'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'event'
+  0002 [line None] GETTABLE   A=3   B=3   C=257 Bx=1793   sBx=-129278 raw=0x01C040C6 ; R3, K[1]='click'
+  0003 [line None] EQ         A=0   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C017 ; R2, R3
+  0004 [line None] JMP        A=0   B=256 C=2   Bx=131074 sBx=3       raw=0x80008016 ; target=8
+  0005 [line None] GETGLOBAL  A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C5 ; 'ui'
+  0006 [line None] SELF       A=3   B=3   C=259 Bx=1795   sBx=-129276 raw=0x01C0C0CB ; R3, K[3]='pop'
+  0007 [line None] CALL       A=3   B=2   C=1   Bx=1025   sBx=-130046 raw=0x010040DC ; func=R3 args=2 rets=1
+  0008 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/FRONTEND/SEALED_DECK_INCORRECT_SIZE.LOL.1
+  ; source=None
+  ; linedefined=9 lastlinedefined=13
+  ; numparams=2 is_vararg=0 nups=0 maxstack=6
+  ; code=9 consts=2 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'user'
+  ;   K[1] = 'update_foreground_visibility'
+  ; instructions:
+  0001 [line None] TEST       A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000005A ; A=1 B=0 C=0
+  0002 [line None] JMP        A=0   B=256 C=5   Bx=131077 sBx=6       raw=0x80014016 ; target=9
+  0003 [line None] GETGLOBAL  A=2   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000085 ; 'user'
+  0004 [line None] GETTABLE   A=2   B=2   C=257 Bx=1281   sBx=-129790 raw=0x01404086 ; R2, K[1]='update_foreground_visibility'
+  0005 [line None] MOVE       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C0 ; A=3 B=0 C=0
+  0006 [line None] LOADBOOL   A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000102 ; set R4=False skip_next=0
+  0007 [line None] LOADBOOL   A=5   B=1   C=0   Bx=512    sBx=-130559 raw=0x00800142 ; set R5=True skip_next=0
+  0008 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0009 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/FRONTEND/SEALED_DECK_INCORRECT_SIZE.LOL.2
+  ; source=None
+  ; linedefined=15 lastlinedefined=24
+  ; numparams=1 is_vararg=0 nups=0 maxstack=15
+  ; code=24 consts=14 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'DeckManager'
+  ;   K[1] = 'GetLandCounts'
+  ;   K[2] = 'GetDeckSize'
+  ;   K[3] = 100.0
+  ;   K[4] = 'hide_item'
+  ;   K[5] = 'id'
+  ;   K[6] = 'size_error_title'
+  ;   K[7] = 'send_item_message'
+  ;   K[8] = 'size_error'
+  ;   K[9] = 'message'
+  ;   K[10] = 'set_text'
+  ;   K[11] = 'text'
+  ;   K[12] = 'txt'
+  ;   K[13] = 'UI_DECK_MANAGER_DECK_MORE_THAN_100'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000045 ; 'DeckManager'
+  0002 [line None] SELF       A=1   B=1   C=257 Bx=769    sBx=-130302 raw=0x00C0404B ; R1, K[1]='GetLandCounts'
+  0003 [line None] CALL       A=1   B=2   C=7   Bx=1031   sBx=-130040 raw=0x0101C05C ; func=R1 args=2 rets=7
+  0004 [line None] GETGLOBAL  A=7   B=0   C=0   Bx=0      sBx=-131071 raw=0x000001C5 ; 'DeckManager'
+  0005 [line None] SELF       A=7   B=7   C=258 Bx=3842   sBx=-127229 raw=0x03C081CB ; R7, K[2]='GetDeckSize'
+  0006 [line None] CALL       A=7   B=2   C=2   Bx=1026   sBx=-130045 raw=0x010081DC ; func=R7 args=2 rets=2
+  0007 [line None] ADD        A=8   B=7   C=6   Bx=3590   sBx=-127481 raw=0x0381820C ; R7, R6
+  0008 [line None] LT         A=0   B=259 C=8   Bx=132616 sBx=1545    raw=0x81820018 ; K[3]=100.0, R8
+  0009 [line None] JMP        A=0   B=256 C=13  Bx=131085 sBx=14      raw=0x80034016 ; target=24
+  0010 [line None] SELF       A=9   B=0   C=260 Bx=260    sBx=-130811 raw=0x0041024B ; R0, K[4]='hide_item'
+  0011 [line None] GETGLOBAL  A=11  B=0   C=5   Bx=5      sBx=-131066 raw=0x000142C5 ; 'id'
+  0012 [line None] GETTABLE   A=11  B=11  C=262 Bx=5894   sBx=-125177 raw=0x05C182C6 ; R11, K[6]='size_error_title'
+  0013 [line None] CALL       A=9   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180425C ; func=R9 args=3 rets=1
+  0014 [line None] SELF       A=9   B=0   C=263 Bx=263    sBx=-130808 raw=0x0041C24B ; R0, K[7]='send_item_message'
+  0015 [line None] GETGLOBAL  A=11  B=0   C=5   Bx=5      sBx=-131066 raw=0x000142C5 ; 'id'
+  0016 [line None] GETTABLE   A=11  B=11  C=264 Bx=5896   sBx=-125175 raw=0x05C202C6 ; R11, K[8]='size_error'
+  0017 [line None] GETGLOBAL  A=12  B=0   C=9   Bx=9      sBx=-131062 raw=0x00024305 ; 'message'
+  0018 [line None] GETTABLE   A=12  B=12  C=266 Bx=6410   sBx=-124661 raw=0x06428306 ; R12, K[10]='set_text'
+  0019 [line None] NEWTABLE   A=13  B=0   C=1   Bx=1      sBx=-131070 raw=0x0000434A
+  0020 [line None] GETGLOBAL  A=14  B=0   C=12  Bx=12     sBx=-131059 raw=0x00030385 ; 'txt'
+  0021 [line None] GETTABLE   A=14  B=14  C=269 Bx=7437   sBx=-123634 raw=0x07434386 ; R14, K[13]='UI_DECK_MANAGER_DECK_MORE_THAN_100'
+  0022 [line None] SETTABLE   A=13  B=267 C=14  Bx=136718 sBx=5647    raw=0x85838349 ; K[11]='text', R14
+  0023 [line None] CALL       A=9   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280425C ; func=R9 args=5 rets=1
+  0024 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0

@@ -1,0 +1,1005 @@
+; file=DEFINITIONS/FONT.LOL
+; lua_signature=\x1bLua
+; version=0x51
+; format=0x5F
+; endianness=little
+; int_size=4
+; size_t_size=4
+; instruction_size=4
+; number_size=8
+; integral_flag=0
+
+; ============================================================
+; PROTO DEFINITIONS/FONT.LOL
+; source=None
+; linedefined=0 lastlinedefined=0
+; numparams=0 is_vararg=2 nups=0 maxstack=10
+; code=909 consts=77 protos=0 lineinfo=0 locvars=0 upvalues=0
+; constants:
+;   K[0] = 'module'
+;   K[1] = 'lube'
+;   K[2] = 'seeall'
+;   K[3] = 'frontend'
+;   K[4] = 'get_current_resolution'
+;   K[5] = 'ui'
+;   K[6] = 'is_PC_version'
+;   K[7] = 'add_font'
+;   K[8] = 'chat_JA'
+;   K[9] = 'MaruGothic_22_IME'
+;   K[10] = 1.09375
+;   K[11] = 'chat_KO'
+;   K[12] = '2002_IME'
+;   K[13] = 0.78125
+;   K[14] = 'chat_RU'
+;   K[15] = 'Minion_pro_cond_24pt'
+;   K[16] = 1.25
+;   K[17] = 'chat_default'
+;   K[18] = 'Museo_8pt'
+;   K[19] = 0.625
+;   K[20] = 'get_current_language'
+;   K[21] = 'languageDefines'
+;   K[22] = 'BZ_LANGUAGE_JA'
+;   K[23] = 'general'
+;   K[24] = 1.4
+;   K[25] = 'general1'
+;   K[26] = 1.3125
+;   K[27] = 'general2'
+;   K[28] = 'general_advert'
+;   K[29] = 'desc'
+;   K[30] = 'desc_sm'
+;   K[31] = 0.875
+;   K[32] = 'desc_big'
+;   K[33] = 1.75
+;   K[34] = 'desc_sm2'
+;   K[35] = 'tooltips'
+;   K[36] = 'title'
+;   K[37] = 2.0999999999999996
+;   K[38] = 'title_sm'
+;   K[39] = 'bios_title'
+;   K[40] = 1.3
+;   K[41] = 'symbols'
+;   K[42] = 'Symbols_FE'
+;   K[43] = 0.5
+;   K[44] = 'symbols_sm'
+;   K[45] = 'tab_active_font'
+;   K[46] = 'tab_background_font'
+;   K[47] = 1.0499999999999998
+;   K[48] = 'kyokasho'
+;   K[49] = 'KyoKaSho_19'
+;   K[50] = 'BZ_LANGUAGE_KO'
+;   K[51] = 1.0
+;   K[52] = 0.9375
+;   K[53] = 1.5
+;   K[54] = 0.75
+;   K[55] = 'HYgo_Thic_medium_19'
+;   K[56] = 'BZ_LANGUAGE_RU'
+;   K[57] = 576.0
+;   K[58] = 2.0
+;   K[59] = 'Minion_pro_cond_ital_24pt'
+;   K[60] = 'Minion_pro_cond_48pt'
+;   K[61] = 'BZ_LANGUAGE_ZH_CS'
+;   K[62] = 'dprint'
+;   K[63] = 'MHeiPRC_ime'
+;   K[64] = 1.9
+;   K[65] = 0.8
+;   K[66] = 0.375
+;   K[67] = 'BZ_LANGUAGE_ZH_CT'
+;   K[68] = 'DFKai-SB_ime'
+;   K[69] = 'museo_sans_700_16pt'
+;   K[70] = 1.2
+;   K[71] = 0.9
+;   K[72] = 'museo_sans_700_12pt'
+;   K[73] = 'museo_sans_500_italic_16pt'
+;   K[74] = 'Trajan_bold_26pt'
+;   K[75] = 'Trajan_pro_regular_18pt'
+;   K[76] = 'Trajan_bold_16pt'
+; instructions:
+0001 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'module'
+0002 [line None] VARARG     A=1   B=2   C=0   Bx=1024   sBx=-130047 raw=0x01000065 ; A=1 B=2 C=0
+0003 [line None] GETGLOBAL  A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004085 ; 'lube'
+0004 [line None] GETTABLE   A=2   B=2   C=258 Bx=1282   sBx=-129789 raw=0x01408086 ; R2, K[2]='seeall'
+0005 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0006 [line None] GETGLOBAL  A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C005 ; 'frontend'
+0007 [line None] SELF       A=0   B=0   C=260 Bx=260    sBx=-130811 raw=0x0041000B ; R0, K[4]='get_current_resolution'
+0008 [line None] CALL       A=0   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C01C ; func=R0 args=2 rets=3
+0009 [line None] GETGLOBAL  A=2   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014085 ; 'ui'
+0010 [line None] SELF       A=2   B=2   C=262 Bx=1286   sBx=-129785 raw=0x0141808B ; R2, K[6]='is_PC_version'
+0011 [line None] CALL       A=2   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100809C ; func=R2 args=2 rets=2
+0012 [line None] TEST       A=2   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000009A ; A=2 B=0 C=0
+0013 [line None] JMP        A=0   B=256 C=27  Bx=131099 sBx=28      raw=0x8006C016 ; target=42
+0014 [line None] GETGLOBAL  A=2   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014085 ; 'ui'
+0015 [line None] SELF       A=2   B=2   C=263 Bx=1287   sBx=-129784 raw=0x0141C08B ; R2, K[7]='add_font'
+0016 [line None] LOADK      A=4   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020101 ; 'chat_JA'
+0017 [line None] LOADK      A=5   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024141 ; 'MaruGothic_22_IME'
+0018 [line None] LOADK      A=6   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028181 ; 1.09375
+0019 [line None] LOADK      A=7   B=0   C=10  Bx=10     sBx=-131061 raw=0x000281C1 ; 1.09375
+0020 [line None] CALL       A=2   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300409C ; func=R2 args=6 rets=1
+0021 [line None] GETGLOBAL  A=2   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014085 ; 'ui'
+0022 [line None] SELF       A=2   B=2   C=263 Bx=1287   sBx=-129784 raw=0x0141C08B ; R2, K[7]='add_font'
+0023 [line None] LOADK      A=4   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C101 ; 'chat_KO'
+0024 [line None] LOADK      A=5   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030141 ; '2002_IME'
+0025 [line None] LOADK      A=6   B=0   C=13  Bx=13     sBx=-131058 raw=0x00034181 ; 0.78125
+0026 [line None] LOADK      A=7   B=0   C=13  Bx=13     sBx=-131058 raw=0x000341C1 ; 0.78125
+0027 [line None] CALL       A=2   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300409C ; func=R2 args=6 rets=1
+0028 [line None] GETGLOBAL  A=2   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014085 ; 'ui'
+0029 [line None] SELF       A=2   B=2   C=263 Bx=1287   sBx=-129784 raw=0x0141C08B ; R2, K[7]='add_font'
+0030 [line None] LOADK      A=4   B=0   C=14  Bx=14     sBx=-131057 raw=0x00038101 ; 'chat_RU'
+0031 [line None] LOADK      A=5   B=0   C=15  Bx=15     sBx=-131056 raw=0x0003C141 ; 'Minion_pro_cond_24pt'
+0032 [line None] LOADK      A=6   B=0   C=16  Bx=16     sBx=-131055 raw=0x00040181 ; 1.25
+0033 [line None] LOADK      A=7   B=0   C=16  Bx=16     sBx=-131055 raw=0x000401C1 ; 1.25
+0034 [line None] CALL       A=2   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300409C ; func=R2 args=6 rets=1
+0035 [line None] GETGLOBAL  A=2   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014085 ; 'ui'
+0036 [line None] SELF       A=2   B=2   C=263 Bx=1287   sBx=-129784 raw=0x0141C08B ; R2, K[7]='add_font'
+0037 [line None] LOADK      A=4   B=0   C=17  Bx=17     sBx=-131054 raw=0x00044101 ; 'chat_default'
+0038 [line None] LOADK      A=5   B=0   C=18  Bx=18     sBx=-131053 raw=0x00048141 ; 'Museo_8pt'
+0039 [line None] LOADK      A=6   B=0   C=19  Bx=19     sBx=-131052 raw=0x0004C181 ; 0.625
+0040 [line None] LOADK      A=7   B=0   C=19  Bx=19     sBx=-131052 raw=0x0004C1C1 ; 0.625
+0041 [line None] CALL       A=2   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300409C ; func=R2 args=6 rets=1
+0042 [line None] GETGLOBAL  A=2   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014085 ; 'ui'
+0043 [line None] SELF       A=2   B=2   C=276 Bx=1300   sBx=-129771 raw=0x0145008B ; R2, K[20]='get_current_language'
+0044 [line None] CALL       A=2   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100809C ; func=R2 args=2 rets=2
+0045 [line None] GETGLOBAL  A=3   B=0   C=21  Bx=21     sBx=-131050 raw=0x000540C5 ; 'languageDefines'
+0046 [line None] GETTABLE   A=3   B=3   C=278 Bx=1814   sBx=-129257 raw=0x01C580C6 ; R3, K[22]='BZ_LANGUAGE_JA'
+0047 [line None] EQ         A=0   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C017 ; R2, R3
+0048 [line None] JMP        A=0   B=256 C=119 Bx=131191 sBx=120     raw=0x801DC016 ; target=169
+0049 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0050 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0051 [line None] LOADK      A=5   B=0   C=23  Bx=23     sBx=-131048 raw=0x0005C141 ; 'general'
+0052 [line None] LOADK      A=6   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024181 ; 'MaruGothic_22_IME'
+0053 [line None] LOADK      A=7   B=0   C=24  Bx=24     sBx=-131047 raw=0x000601C1 ; 1.4
+0054 [line None] LOADK      A=8   B=0   C=24  Bx=24     sBx=-131047 raw=0x00060201 ; 1.4
+0055 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0056 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0057 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0058 [line None] LOADK      A=5   B=0   C=25  Bx=25     sBx=-131046 raw=0x00064141 ; 'general1'
+0059 [line None] LOADK      A=6   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024181 ; 'MaruGothic_22_IME'
+0060 [line None] LOADK      A=7   B=0   C=26  Bx=26     sBx=-131045 raw=0x000681C1 ; 1.3125
+0061 [line None] LOADK      A=8   B=0   C=26  Bx=26     sBx=-131045 raw=0x00068201 ; 1.3125
+0062 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0063 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0064 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0065 [line None] LOADK      A=5   B=0   C=27  Bx=27     sBx=-131044 raw=0x0006C141 ; 'general2'
+0066 [line None] LOADK      A=6   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024181 ; 'MaruGothic_22_IME'
+0067 [line None] LOADK      A=7   B=0   C=10  Bx=10     sBx=-131061 raw=0x000281C1 ; 1.09375
+0068 [line None] LOADK      A=8   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028201 ; 1.09375
+0069 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0070 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0071 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0072 [line None] LOADK      A=5   B=0   C=28  Bx=28     sBx=-131043 raw=0x00070141 ; 'general_advert'
+0073 [line None] LOADK      A=6   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024181 ; 'MaruGothic_22_IME'
+0074 [line None] LOADK      A=7   B=0   C=26  Bx=26     sBx=-131045 raw=0x000681C1 ; 1.3125
+0075 [line None] LOADK      A=8   B=0   C=26  Bx=26     sBx=-131045 raw=0x00068201 ; 1.3125
+0076 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0077 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0078 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0079 [line None] LOADK      A=5   B=0   C=29  Bx=29     sBx=-131042 raw=0x00074141 ; 'desc'
+0080 [line None] LOADK      A=6   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024181 ; 'MaruGothic_22_IME'
+0081 [line None] LOADK      A=7   B=0   C=26  Bx=26     sBx=-131045 raw=0x000681C1 ; 1.3125
+0082 [line None] LOADK      A=8   B=0   C=26  Bx=26     sBx=-131045 raw=0x00068201 ; 1.3125
+0083 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0084 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0085 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0086 [line None] LOADK      A=5   B=0   C=30  Bx=30     sBx=-131041 raw=0x00078141 ; 'desc_sm'
+0087 [line None] LOADK      A=6   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024181 ; 'MaruGothic_22_IME'
+0088 [line None] LOADK      A=7   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C1C1 ; 0.875
+0089 [line None] LOADK      A=8   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C201 ; 0.875
+0090 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0091 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0092 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0093 [line None] LOADK      A=5   B=0   C=32  Bx=32     sBx=-131039 raw=0x00080141 ; 'desc_big'
+0094 [line None] LOADK      A=6   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024181 ; 'MaruGothic_22_IME'
+0095 [line None] LOADK      A=7   B=0   C=33  Bx=33     sBx=-131038 raw=0x000841C1 ; 1.75
+0096 [line None] LOADK      A=8   B=0   C=33  Bx=33     sBx=-131038 raw=0x00084201 ; 1.75
+0097 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0098 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0099 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0100 [line None] LOADK      A=5   B=0   C=34  Bx=34     sBx=-131037 raw=0x00088141 ; 'desc_sm2'
+0101 [line None] LOADK      A=6   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024181 ; 'MaruGothic_22_IME'
+0102 [line None] LOADK      A=7   B=0   C=10  Bx=10     sBx=-131061 raw=0x000281C1 ; 1.09375
+0103 [line None] LOADK      A=8   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028201 ; 1.09375
+0104 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0105 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0106 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0107 [line None] LOADK      A=5   B=0   C=35  Bx=35     sBx=-131036 raw=0x0008C141 ; 'tooltips'
+0108 [line None] LOADK      A=6   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024181 ; 'MaruGothic_22_IME'
+0109 [line None] LOADK      A=7   B=0   C=26  Bx=26     sBx=-131045 raw=0x000681C1 ; 1.3125
+0110 [line None] LOADK      A=8   B=0   C=26  Bx=26     sBx=-131045 raw=0x00068201 ; 1.3125
+0111 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0112 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0113 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0114 [line None] LOADK      A=5   B=0   C=36  Bx=36     sBx=-131035 raw=0x00090141 ; 'title'
+0115 [line None] LOADK      A=6   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024181 ; 'MaruGothic_22_IME'
+0116 [line None] LOADK      A=7   B=0   C=37  Bx=37     sBx=-131034 raw=0x000941C1 ; 2.0999999999999996
+0117 [line None] LOADK      A=8   B=0   C=37  Bx=37     sBx=-131034 raw=0x00094201 ; 2.0999999999999996
+0118 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0119 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0120 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0121 [line None] LOADK      A=5   B=0   C=38  Bx=38     sBx=-131033 raw=0x00098141 ; 'title_sm'
+0122 [line None] LOADK      A=6   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024181 ; 'MaruGothic_22_IME'
+0123 [line None] LOADK      A=7   B=0   C=24  Bx=24     sBx=-131047 raw=0x000601C1 ; 1.4
+0124 [line None] LOADK      A=8   B=0   C=24  Bx=24     sBx=-131047 raw=0x00060201 ; 1.4
+0125 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0126 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0127 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0128 [line None] LOADK      A=5   B=0   C=39  Bx=39     sBx=-131032 raw=0x0009C141 ; 'bios_title'
+0129 [line None] LOADK      A=6   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024181 ; 'MaruGothic_22_IME'
+0130 [line None] LOADK      A=7   B=0   C=40  Bx=40     sBx=-131031 raw=0x000A01C1 ; 1.3
+0131 [line None] LOADK      A=8   B=0   C=40  Bx=40     sBx=-131031 raw=0x000A0201 ; 1.3
+0132 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0133 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0134 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0135 [line None] LOADK      A=5   B=0   C=41  Bx=41     sBx=-131030 raw=0x000A4141 ; 'symbols'
+0136 [line None] LOADK      A=6   B=0   C=42  Bx=42     sBx=-131029 raw=0x000A8181 ; 'Symbols_FE'
+0137 [line None] LOADK      A=7   B=0   C=43  Bx=43     sBx=-131028 raw=0x000AC1C1 ; 0.5
+0138 [line None] LOADK      A=8   B=0   C=43  Bx=43     sBx=-131028 raw=0x000AC201 ; 0.5
+0139 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0140 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0141 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0142 [line None] LOADK      A=5   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0141 ; 'symbols_sm'
+0143 [line None] LOADK      A=6   B=0   C=42  Bx=42     sBx=-131029 raw=0x000A8181 ; 'Symbols_FE'
+0144 [line None] LOADK      A=7   B=0   C=43  Bx=43     sBx=-131028 raw=0x000AC1C1 ; 0.5
+0145 [line None] LOADK      A=8   B=0   C=43  Bx=43     sBx=-131028 raw=0x000AC201 ; 0.5
+0146 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0147 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0148 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0149 [line None] LOADK      A=5   B=0   C=45  Bx=45     sBx=-131026 raw=0x000B4141 ; 'tab_active_font'
+0150 [line None] LOADK      A=6   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024181 ; 'MaruGothic_22_IME'
+0151 [line None] LOADK      A=7   B=0   C=24  Bx=24     sBx=-131047 raw=0x000601C1 ; 1.4
+0152 [line None] LOADK      A=8   B=0   C=24  Bx=24     sBx=-131047 raw=0x00060201 ; 1.4
+0153 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0154 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0155 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0156 [line None] LOADK      A=5   B=0   C=46  Bx=46     sBx=-131025 raw=0x000B8141 ; 'tab_background_font'
+0157 [line None] LOADK      A=6   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024181 ; 'MaruGothic_22_IME'
+0158 [line None] LOADK      A=7   B=0   C=47  Bx=47     sBx=-131024 raw=0x000BC1C1 ; 1.0499999999999998
+0159 [line None] LOADK      A=8   B=0   C=47  Bx=47     sBx=-131024 raw=0x000BC201 ; 1.0499999999999998
+0160 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0161 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0162 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0163 [line None] LOADK      A=5   B=0   C=48  Bx=48     sBx=-131023 raw=0x000C0141 ; 'kyokasho'
+0164 [line None] LOADK      A=6   B=0   C=49  Bx=49     sBx=-131022 raw=0x000C4181 ; 'KyoKaSho_19'
+0165 [line None] LOADK      A=7   B=0   C=33  Bx=33     sBx=-131038 raw=0x000841C1 ; 1.75
+0166 [line None] LOADK      A=8   B=0   C=33  Bx=33     sBx=-131038 raw=0x00084201 ; 1.75
+0167 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0168 [line None] JMP        A=0   B=257 C=227 Bx=131811 sBx=740     raw=0x80B8C016 ; target=909
+0169 [line None] GETGLOBAL  A=3   B=0   C=21  Bx=21     sBx=-131050 raw=0x000540C5 ; 'languageDefines'
+0170 [line None] GETTABLE   A=3   B=3   C=306 Bx=1842   sBx=-129229 raw=0x01CC80C6 ; R3, K[50]='BZ_LANGUAGE_KO'
+0171 [line None] EQ         A=0   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C017 ; R2, R3
+0172 [line None] JMP        A=0   B=256 C=119 Bx=131191 sBx=120     raw=0x801DC016 ; target=293
+0173 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0174 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0175 [line None] LOADK      A=5   B=0   C=23  Bx=23     sBx=-131048 raw=0x0005C141 ; 'general'
+0176 [line None] LOADK      A=6   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030181 ; '2002_IME'
+0177 [line None] LOADK      A=7   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC1C1 ; 1.0
+0178 [line None] LOADK      A=8   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC201 ; 1.0
+0179 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0180 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0181 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0182 [line None] LOADK      A=5   B=0   C=25  Bx=25     sBx=-131046 raw=0x00064141 ; 'general1'
+0183 [line None] LOADK      A=6   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030181 ; '2002_IME'
+0184 [line None] LOADK      A=7   B=0   C=52  Bx=52     sBx=-131019 raw=0x000D01C1 ; 0.9375
+0185 [line None] LOADK      A=8   B=0   C=52  Bx=52     sBx=-131019 raw=0x000D0201 ; 0.9375
+0186 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0187 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0188 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0189 [line None] LOADK      A=5   B=0   C=27  Bx=27     sBx=-131044 raw=0x0006C141 ; 'general2'
+0190 [line None] LOADK      A=6   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030181 ; '2002_IME'
+0191 [line None] LOADK      A=7   B=0   C=13  Bx=13     sBx=-131058 raw=0x000341C1 ; 0.78125
+0192 [line None] LOADK      A=8   B=0   C=13  Bx=13     sBx=-131058 raw=0x00034201 ; 0.78125
+0193 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0194 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0195 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0196 [line None] LOADK      A=5   B=0   C=28  Bx=28     sBx=-131043 raw=0x00070141 ; 'general_advert'
+0197 [line None] LOADK      A=6   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030181 ; '2002_IME'
+0198 [line None] LOADK      A=7   B=0   C=52  Bx=52     sBx=-131019 raw=0x000D01C1 ; 0.9375
+0199 [line None] LOADK      A=8   B=0   C=52  Bx=52     sBx=-131019 raw=0x000D0201 ; 0.9375
+0200 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0201 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0202 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0203 [line None] LOADK      A=5   B=0   C=29  Bx=29     sBx=-131042 raw=0x00074141 ; 'desc'
+0204 [line None] LOADK      A=6   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030181 ; '2002_IME'
+0205 [line None] LOADK      A=7   B=0   C=52  Bx=52     sBx=-131019 raw=0x000D01C1 ; 0.9375
+0206 [line None] LOADK      A=8   B=0   C=52  Bx=52     sBx=-131019 raw=0x000D0201 ; 0.9375
+0207 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0208 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0209 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0210 [line None] LOADK      A=5   B=0   C=30  Bx=30     sBx=-131041 raw=0x00078141 ; 'desc_sm'
+0211 [line None] LOADK      A=6   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030181 ; '2002_IME'
+0212 [line None] LOADK      A=7   B=0   C=19  Bx=19     sBx=-131052 raw=0x0004C1C1 ; 0.625
+0213 [line None] LOADK      A=8   B=0   C=19  Bx=19     sBx=-131052 raw=0x0004C201 ; 0.625
+0214 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0215 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0216 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0217 [line None] LOADK      A=5   B=0   C=32  Bx=32     sBx=-131039 raw=0x00080141 ; 'desc_big'
+0218 [line None] LOADK      A=6   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030181 ; '2002_IME'
+0219 [line None] LOADK      A=7   B=0   C=16  Bx=16     sBx=-131055 raw=0x000401C1 ; 1.25
+0220 [line None] LOADK      A=8   B=0   C=16  Bx=16     sBx=-131055 raw=0x00040201 ; 1.25
+0221 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0222 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0223 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0224 [line None] LOADK      A=5   B=0   C=34  Bx=34     sBx=-131037 raw=0x00088141 ; 'desc_sm2'
+0225 [line None] LOADK      A=6   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030181 ; '2002_IME'
+0226 [line None] LOADK      A=7   B=0   C=13  Bx=13     sBx=-131058 raw=0x000341C1 ; 0.78125
+0227 [line None] LOADK      A=8   B=0   C=13  Bx=13     sBx=-131058 raw=0x00034201 ; 0.78125
+0228 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0229 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0230 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0231 [line None] LOADK      A=5   B=0   C=35  Bx=35     sBx=-131036 raw=0x0008C141 ; 'tooltips'
+0232 [line None] LOADK      A=6   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030181 ; '2002_IME'
+0233 [line None] LOADK      A=7   B=0   C=52  Bx=52     sBx=-131019 raw=0x000D01C1 ; 0.9375
+0234 [line None] LOADK      A=8   B=0   C=52  Bx=52     sBx=-131019 raw=0x000D0201 ; 0.9375
+0235 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0236 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0237 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0238 [line None] LOADK      A=5   B=0   C=36  Bx=36     sBx=-131035 raw=0x00090141 ; 'title'
+0239 [line None] LOADK      A=6   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030181 ; '2002_IME'
+0240 [line None] LOADK      A=7   B=0   C=53  Bx=53     sBx=-131018 raw=0x000D41C1 ; 1.5
+0241 [line None] LOADK      A=8   B=0   C=53  Bx=53     sBx=-131018 raw=0x000D4201 ; 1.5
+0242 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0243 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0244 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0245 [line None] LOADK      A=5   B=0   C=38  Bx=38     sBx=-131033 raw=0x00098141 ; 'title_sm'
+0246 [line None] LOADK      A=6   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030181 ; '2002_IME'
+0247 [line None] LOADK      A=7   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC1C1 ; 1.0
+0248 [line None] LOADK      A=8   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC201 ; 1.0
+0249 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0250 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0251 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0252 [line None] LOADK      A=5   B=0   C=39  Bx=39     sBx=-131032 raw=0x0009C141 ; 'bios_title'
+0253 [line None] LOADK      A=6   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030181 ; '2002_IME'
+0254 [line None] LOADK      A=7   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC1C1 ; 1.0
+0255 [line None] LOADK      A=8   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC201 ; 1.0
+0256 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0257 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0258 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0259 [line None] LOADK      A=5   B=0   C=41  Bx=41     sBx=-131030 raw=0x000A4141 ; 'symbols'
+0260 [line None] LOADK      A=6   B=0   C=42  Bx=42     sBx=-131029 raw=0x000A8181 ; 'Symbols_FE'
+0261 [line None] LOADK      A=7   B=0   C=43  Bx=43     sBx=-131028 raw=0x000AC1C1 ; 0.5
+0262 [line None] LOADK      A=8   B=0   C=43  Bx=43     sBx=-131028 raw=0x000AC201 ; 0.5
+0263 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0264 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0265 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0266 [line None] LOADK      A=5   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0141 ; 'symbols_sm'
+0267 [line None] LOADK      A=6   B=0   C=42  Bx=42     sBx=-131029 raw=0x000A8181 ; 'Symbols_FE'
+0268 [line None] LOADK      A=7   B=0   C=43  Bx=43     sBx=-131028 raw=0x000AC1C1 ; 0.5
+0269 [line None] LOADK      A=8   B=0   C=43  Bx=43     sBx=-131028 raw=0x000AC201 ; 0.5
+0270 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0271 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0272 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0273 [line None] LOADK      A=5   B=0   C=45  Bx=45     sBx=-131026 raw=0x000B4141 ; 'tab_active_font'
+0274 [line None] LOADK      A=6   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030181 ; '2002_IME'
+0275 [line None] LOADK      A=7   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC1C1 ; 1.0
+0276 [line None] LOADK      A=8   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC201 ; 1.0
+0277 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0278 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0279 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0280 [line None] LOADK      A=5   B=0   C=46  Bx=46     sBx=-131025 raw=0x000B8141 ; 'tab_background_font'
+0281 [line None] LOADK      A=6   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030181 ; '2002_IME'
+0282 [line None] LOADK      A=7   B=0   C=54  Bx=54     sBx=-131017 raw=0x000D81C1 ; 0.75
+0283 [line None] LOADK      A=8   B=0   C=54  Bx=54     sBx=-131017 raw=0x000D8201 ; 0.75
+0284 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0285 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0286 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0287 [line None] LOADK      A=5   B=0   C=48  Bx=48     sBx=-131023 raw=0x000C0141 ; 'kyokasho'
+0288 [line None] LOADK      A=6   B=0   C=55  Bx=55     sBx=-131016 raw=0x000DC181 ; 'HYgo_Thic_medium_19'
+0289 [line None] LOADK      A=7   B=0   C=16  Bx=16     sBx=-131055 raw=0x000401C1 ; 1.25
+0290 [line None] LOADK      A=8   B=0   C=16  Bx=16     sBx=-131055 raw=0x00040201 ; 1.25
+0291 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0292 [line None] JMP        A=0   B=257 C=103 Bx=131687 sBx=616     raw=0x8099C016 ; target=909
+0293 [line None] GETGLOBAL  A=3   B=0   C=21  Bx=21     sBx=-131050 raw=0x000540C5 ; 'languageDefines'
+0294 [line None] GETTABLE   A=3   B=3   C=312 Bx=1848   sBx=-129223 raw=0x01CE00C6 ; R3, K[56]='BZ_LANGUAGE_RU'
+0295 [line None] EQ         A=0   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C017 ; R2, R3
+0296 [line None] JMP        A=0   B=256 C=185 Bx=131257 sBx=186     raw=0x802E4016 ; target=483
+0297 [line None] LE         A=0   B=1   C=313 Bx=825    sBx=-130246 raw=0x00CE4019 ; R1, K[57]=576.0
+0298 [line None] JMP        A=0   B=256 C=70  Bx=131142 sBx=71      raw=0x80118016 ; target=370
+0299 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0300 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0301 [line None] LOADK      A=5   B=0   C=23  Bx=23     sBx=-131048 raw=0x0005C141 ; 'general'
+0302 [line None] LOADK      A=6   B=0   C=15  Bx=15     sBx=-131056 raw=0x0003C181 ; 'Minion_pro_cond_24pt'
+0303 [line None] LOADK      A=7   B=0   C=58  Bx=58     sBx=-131013 raw=0x000E81C1 ; 2.0
+0304 [line None] LOADK      A=8   B=0   C=58  Bx=58     sBx=-131013 raw=0x000E8201 ; 2.0
+0305 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0306 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0307 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0308 [line None] LOADK      A=5   B=0   C=25  Bx=25     sBx=-131046 raw=0x00064141 ; 'general1'
+0309 [line None] LOADK      A=6   B=0   C=15  Bx=15     sBx=-131056 raw=0x0003C181 ; 'Minion_pro_cond_24pt'
+0310 [line None] LOADK      A=7   B=0   C=53  Bx=53     sBx=-131018 raw=0x000D41C1 ; 1.5
+0311 [line None] LOADK      A=8   B=0   C=53  Bx=53     sBx=-131018 raw=0x000D4201 ; 1.5
+0312 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0313 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0314 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0315 [line None] LOADK      A=5   B=0   C=27  Bx=27     sBx=-131044 raw=0x0006C141 ; 'general2'
+0316 [line None] LOADK      A=6   B=0   C=15  Bx=15     sBx=-131056 raw=0x0003C181 ; 'Minion_pro_cond_24pt'
+0317 [line None] LOADK      A=7   B=0   C=16  Bx=16     sBx=-131055 raw=0x000401C1 ; 1.25
+0318 [line None] LOADK      A=8   B=0   C=16  Bx=16     sBx=-131055 raw=0x00040201 ; 1.25
+0319 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0320 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0321 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0322 [line None] LOADK      A=5   B=0   C=28  Bx=28     sBx=-131043 raw=0x00070141 ; 'general_advert'
+0323 [line None] LOADK      A=6   B=0   C=15  Bx=15     sBx=-131056 raw=0x0003C181 ; 'Minion_pro_cond_24pt'
+0324 [line None] LOADK      A=7   B=0   C=53  Bx=53     sBx=-131018 raw=0x000D41C1 ; 1.5
+0325 [line None] LOADK      A=8   B=0   C=53  Bx=53     sBx=-131018 raw=0x000D4201 ; 1.5
+0326 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0327 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0328 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0329 [line None] LOADK      A=5   B=0   C=29  Bx=29     sBx=-131042 raw=0x00074141 ; 'desc'
+0330 [line None] LOADK      A=6   B=0   C=15  Bx=15     sBx=-131056 raw=0x0003C181 ; 'Minion_pro_cond_24pt'
+0331 [line None] LOADK      A=7   B=0   C=53  Bx=53     sBx=-131018 raw=0x000D41C1 ; 1.5
+0332 [line None] LOADK      A=8   B=0   C=53  Bx=53     sBx=-131018 raw=0x000D4201 ; 1.5
+0333 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0334 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0335 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0336 [line None] LOADK      A=5   B=0   C=30  Bx=30     sBx=-131041 raw=0x00078141 ; 'desc_sm'
+0337 [line None] LOADK      A=6   B=0   C=15  Bx=15     sBx=-131056 raw=0x0003C181 ; 'Minion_pro_cond_24pt'
+0338 [line None] LOADK      A=7   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC1C1 ; 1.0
+0339 [line None] LOADK      A=8   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC201 ; 1.0
+0340 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0341 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0342 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0343 [line None] LOADK      A=5   B=0   C=32  Bx=32     sBx=-131039 raw=0x00080141 ; 'desc_big'
+0344 [line None] LOADK      A=6   B=0   C=15  Bx=15     sBx=-131056 raw=0x0003C181 ; 'Minion_pro_cond_24pt'
+0345 [line None] LOADK      A=7   B=0   C=58  Bx=58     sBx=-131013 raw=0x000E81C1 ; 2.0
+0346 [line None] LOADK      A=8   B=0   C=58  Bx=58     sBx=-131013 raw=0x000E8201 ; 2.0
+0347 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0348 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0349 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0350 [line None] LOADK      A=5   B=0   C=34  Bx=34     sBx=-131037 raw=0x00088141 ; 'desc_sm2'
+0351 [line None] LOADK      A=6   B=0   C=15  Bx=15     sBx=-131056 raw=0x0003C181 ; 'Minion_pro_cond_24pt'
+0352 [line None] LOADK      A=7   B=0   C=16  Bx=16     sBx=-131055 raw=0x000401C1 ; 1.25
+0353 [line None] LOADK      A=8   B=0   C=16  Bx=16     sBx=-131055 raw=0x00040201 ; 1.25
+0354 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0355 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0356 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0357 [line None] LOADK      A=5   B=0   C=35  Bx=35     sBx=-131036 raw=0x0008C141 ; 'tooltips'
+0358 [line None] LOADK      A=6   B=0   C=15  Bx=15     sBx=-131056 raw=0x0003C181 ; 'Minion_pro_cond_24pt'
+0359 [line None] LOADK      A=7   B=0   C=53  Bx=53     sBx=-131018 raw=0x000D41C1 ; 1.5
+0360 [line None] LOADK      A=8   B=0   C=53  Bx=53     sBx=-131018 raw=0x000D4201 ; 1.5
+0361 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0362 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0363 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0364 [line None] LOADK      A=5   B=0   C=39  Bx=39     sBx=-131032 raw=0x0009C141 ; 'bios_title'
+0365 [line None] LOADK      A=6   B=0   C=15  Bx=15     sBx=-131056 raw=0x0003C181 ; 'Minion_pro_cond_24pt'
+0366 [line None] LOADK      A=7   B=0   C=53  Bx=53     sBx=-131018 raw=0x000D41C1 ; 1.5
+0367 [line None] LOADK      A=8   B=0   C=53  Bx=53     sBx=-131018 raw=0x000D4201 ; 1.5
+0368 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0369 [line None] JMP        A=0   B=256 C=69  Bx=131141 sBx=70      raw=0x80114016 ; target=440
+0370 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0371 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0372 [line None] LOADK      A=5   B=0   C=23  Bx=23     sBx=-131048 raw=0x0005C141 ; 'general'
+0373 [line None] LOADK      A=6   B=0   C=15  Bx=15     sBx=-131056 raw=0x0003C181 ; 'Minion_pro_cond_24pt'
+0374 [line None] LOADK      A=7   B=0   C=58  Bx=58     sBx=-131013 raw=0x000E81C1 ; 2.0
+0375 [line None] LOADK      A=8   B=0   C=58  Bx=58     sBx=-131013 raw=0x000E8201 ; 2.0
+0376 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0377 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0378 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0379 [line None] LOADK      A=5   B=0   C=25  Bx=25     sBx=-131046 raw=0x00064141 ; 'general1'
+0380 [line None] LOADK      A=6   B=0   C=15  Bx=15     sBx=-131056 raw=0x0003C181 ; 'Minion_pro_cond_24pt'
+0381 [line None] LOADK      A=7   B=0   C=53  Bx=53     sBx=-131018 raw=0x000D41C1 ; 1.5
+0382 [line None] LOADK      A=8   B=0   C=53  Bx=53     sBx=-131018 raw=0x000D4201 ; 1.5
+0383 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0384 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0385 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0386 [line None] LOADK      A=5   B=0   C=27  Bx=27     sBx=-131044 raw=0x0006C141 ; 'general2'
+0387 [line None] LOADK      A=6   B=0   C=15  Bx=15     sBx=-131056 raw=0x0003C181 ; 'Minion_pro_cond_24pt'
+0388 [line None] LOADK      A=7   B=0   C=16  Bx=16     sBx=-131055 raw=0x000401C1 ; 1.25
+0389 [line None] LOADK      A=8   B=0   C=16  Bx=16     sBx=-131055 raw=0x00040201 ; 1.25
+0390 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0391 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0392 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0393 [line None] LOADK      A=5   B=0   C=28  Bx=28     sBx=-131043 raw=0x00070141 ; 'general_advert'
+0394 [line None] LOADK      A=6   B=0   C=15  Bx=15     sBx=-131056 raw=0x0003C181 ; 'Minion_pro_cond_24pt'
+0395 [line None] LOADK      A=7   B=0   C=53  Bx=53     sBx=-131018 raw=0x000D41C1 ; 1.5
+0396 [line None] LOADK      A=8   B=0   C=53  Bx=53     sBx=-131018 raw=0x000D4201 ; 1.5
+0397 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0398 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0399 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0400 [line None] LOADK      A=5   B=0   C=29  Bx=29     sBx=-131042 raw=0x00074141 ; 'desc'
+0401 [line None] LOADK      A=6   B=0   C=59  Bx=59     sBx=-131012 raw=0x000EC181 ; 'Minion_pro_cond_ital_24pt'
+0402 [line None] LOADK      A=7   B=0   C=53  Bx=53     sBx=-131018 raw=0x000D41C1 ; 1.5
+0403 [line None] LOADK      A=8   B=0   C=53  Bx=53     sBx=-131018 raw=0x000D4201 ; 1.5
+0404 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0405 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0406 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0407 [line None] LOADK      A=5   B=0   C=30  Bx=30     sBx=-131041 raw=0x00078141 ; 'desc_sm'
+0408 [line None] LOADK      A=6   B=0   C=59  Bx=59     sBx=-131012 raw=0x000EC181 ; 'Minion_pro_cond_ital_24pt'
+0409 [line None] LOADK      A=7   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC1C1 ; 1.0
+0410 [line None] LOADK      A=8   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC201 ; 1.0
+0411 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0412 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0413 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0414 [line None] LOADK      A=5   B=0   C=32  Bx=32     sBx=-131039 raw=0x00080141 ; 'desc_big'
+0415 [line None] LOADK      A=6   B=0   C=59  Bx=59     sBx=-131012 raw=0x000EC181 ; 'Minion_pro_cond_ital_24pt'
+0416 [line None] LOADK      A=7   B=0   C=58  Bx=58     sBx=-131013 raw=0x000E81C1 ; 2.0
+0417 [line None] LOADK      A=8   B=0   C=58  Bx=58     sBx=-131013 raw=0x000E8201 ; 2.0
+0418 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0419 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0420 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0421 [line None] LOADK      A=5   B=0   C=34  Bx=34     sBx=-131037 raw=0x00088141 ; 'desc_sm2'
+0422 [line None] LOADK      A=6   B=0   C=59  Bx=59     sBx=-131012 raw=0x000EC181 ; 'Minion_pro_cond_ital_24pt'
+0423 [line None] LOADK      A=7   B=0   C=16  Bx=16     sBx=-131055 raw=0x000401C1 ; 1.25
+0424 [line None] LOADK      A=8   B=0   C=16  Bx=16     sBx=-131055 raw=0x00040201 ; 1.25
+0425 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0426 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0427 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0428 [line None] LOADK      A=5   B=0   C=35  Bx=35     sBx=-131036 raw=0x0008C141 ; 'tooltips'
+0429 [line None] LOADK      A=6   B=0   C=59  Bx=59     sBx=-131012 raw=0x000EC181 ; 'Minion_pro_cond_ital_24pt'
+0430 [line None] LOADK      A=7   B=0   C=53  Bx=53     sBx=-131018 raw=0x000D41C1 ; 1.5
+0431 [line None] LOADK      A=8   B=0   C=53  Bx=53     sBx=-131018 raw=0x000D4201 ; 1.5
+0432 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0433 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0434 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0435 [line None] LOADK      A=5   B=0   C=39  Bx=39     sBx=-131032 raw=0x0009C141 ; 'bios_title'
+0436 [line None] LOADK      A=6   B=0   C=59  Bx=59     sBx=-131012 raw=0x000EC181 ; 'Minion_pro_cond_ital_24pt'
+0437 [line None] LOADK      A=7   B=0   C=53  Bx=53     sBx=-131018 raw=0x000D41C1 ; 1.5
+0438 [line None] LOADK      A=8   B=0   C=53  Bx=53     sBx=-131018 raw=0x000D4201 ; 1.5
+0439 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0440 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0441 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0442 [line None] LOADK      A=5   B=0   C=36  Bx=36     sBx=-131035 raw=0x00090141 ; 'title'
+0443 [line None] LOADK      A=6   B=0   C=60  Bx=60     sBx=-131011 raw=0x000F0181 ; 'Minion_pro_cond_48pt'
+0444 [line None] LOADK      A=7   B=0   C=53  Bx=53     sBx=-131018 raw=0x000D41C1 ; 1.5
+0445 [line None] LOADK      A=8   B=0   C=53  Bx=53     sBx=-131018 raw=0x000D4201 ; 1.5
+0446 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0447 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0448 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0449 [line None] LOADK      A=5   B=0   C=38  Bx=38     sBx=-131033 raw=0x00098141 ; 'title_sm'
+0450 [line None] LOADK      A=6   B=0   C=60  Bx=60     sBx=-131011 raw=0x000F0181 ; 'Minion_pro_cond_48pt'
+0451 [line None] LOADK      A=7   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC1C1 ; 1.0
+0452 [line None] LOADK      A=8   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC201 ; 1.0
+0453 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0454 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0455 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0456 [line None] LOADK      A=5   B=0   C=41  Bx=41     sBx=-131030 raw=0x000A4141 ; 'symbols'
+0457 [line None] LOADK      A=6   B=0   C=42  Bx=42     sBx=-131029 raw=0x000A8181 ; 'Symbols_FE'
+0458 [line None] LOADK      A=7   B=0   C=43  Bx=43     sBx=-131028 raw=0x000AC1C1 ; 0.5
+0459 [line None] LOADK      A=8   B=0   C=43  Bx=43     sBx=-131028 raw=0x000AC201 ; 0.5
+0460 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0461 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0462 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0463 [line None] LOADK      A=5   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0141 ; 'symbols_sm'
+0464 [line None] LOADK      A=6   B=0   C=42  Bx=42     sBx=-131029 raw=0x000A8181 ; 'Symbols_FE'
+0465 [line None] LOADK      A=7   B=0   C=43  Bx=43     sBx=-131028 raw=0x000AC1C1 ; 0.5
+0466 [line None] LOADK      A=8   B=0   C=43  Bx=43     sBx=-131028 raw=0x000AC201 ; 0.5
+0467 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0468 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0469 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0470 [line None] LOADK      A=5   B=0   C=45  Bx=45     sBx=-131026 raw=0x000B4141 ; 'tab_active_font'
+0471 [line None] LOADK      A=6   B=0   C=60  Bx=60     sBx=-131011 raw=0x000F0181 ; 'Minion_pro_cond_48pt'
+0472 [line None] LOADK      A=7   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC1C1 ; 1.0
+0473 [line None] LOADK      A=8   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC201 ; 1.0
+0474 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0475 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0476 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0477 [line None] LOADK      A=5   B=0   C=46  Bx=46     sBx=-131025 raw=0x000B8141 ; 'tab_background_font'
+0478 [line None] LOADK      A=6   B=0   C=60  Bx=60     sBx=-131011 raw=0x000F0181 ; 'Minion_pro_cond_48pt'
+0479 [line None] LOADK      A=7   B=0   C=54  Bx=54     sBx=-131017 raw=0x000D81C1 ; 0.75
+0480 [line None] LOADK      A=8   B=0   C=54  Bx=54     sBx=-131017 raw=0x000D8201 ; 0.75
+0481 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0482 [line None] JMP        A=0   B=256 C=425 Bx=131497 sBx=426     raw=0x806A4016 ; target=909
+0483 [line None] GETGLOBAL  A=3   B=0   C=21  Bx=21     sBx=-131050 raw=0x000540C5 ; 'languageDefines'
+0484 [line None] GETTABLE   A=3   B=3   C=317 Bx=1853   sBx=-129218 raw=0x01CF40C6 ; R3, K[61]='BZ_LANGUAGE_ZH_CS'
+0485 [line None] EQ         A=0   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C017 ; R2, R3
+0486 [line None] JMP        A=0   B=256 C=120 Bx=131192 sBx=121     raw=0x801E0016 ; target=608
+0487 [line None] GETGLOBAL  A=3   B=0   C=62  Bx=62     sBx=-131009 raw=0x000F80C5 ; 'dprint'
+0488 [line None] LOADK      A=4   B=0   C=61  Bx=61     sBx=-131010 raw=0x000F4101 ; 'BZ_LANGUAGE_ZH_CS'
+0489 [line None] CALL       A=3   B=2   C=1   Bx=1025   sBx=-130046 raw=0x010040DC ; func=R3 args=2 rets=1
+0490 [line None] LOADK      A=3   B=0   C=58  Bx=58     sBx=-131013 raw=0x000E80C1 ; 2.0
+0491 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0492 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0493 [line None] LOADK      A=6   B=0   C=23  Bx=23     sBx=-131048 raw=0x0005C181 ; 'general'
+0494 [line None] LOADK      A=7   B=0   C=63  Bx=63     sBx=-131008 raw=0x000FC1C1 ; 'MHeiPRC_ime'
+0495 [line None] LOADK      A=8   B=0   C=64  Bx=64     sBx=-131007 raw=0x00100201 ; 1.9
+0496 [line None] LOADK      A=9   B=0   C=64  Bx=64     sBx=-131007 raw=0x00100241 ; 1.9
+0497 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0498 [line None] LOADK      A=3   B=0   C=53  Bx=53     sBx=-131018 raw=0x000D40C1 ; 1.5
+0499 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0500 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0501 [line None] LOADK      A=6   B=0   C=25  Bx=25     sBx=-131046 raw=0x00064181 ; 'general1'
+0502 [line None] LOADK      A=7   B=0   C=63  Bx=63     sBx=-131008 raw=0x000FC1C1 ; 'MHeiPRC_ime'
+0503 [line None] MUL        A=8   B=310 C=3   Bx=158723 sBx=27652   raw=0x9B00C20E ; K[54]=0.75, R3
+0504 [line None] MUL        A=9   B=310 C=3   Bx=158723 sBx=27652   raw=0x9B00C24E ; K[54]=0.75, R3
+0505 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0506 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0507 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0508 [line None] LOADK      A=6   B=0   C=27  Bx=27     sBx=-131044 raw=0x0006C181 ; 'general2'
+0509 [line None] LOADK      A=7   B=0   C=63  Bx=63     sBx=-131008 raw=0x000FC1C1 ; 'MHeiPRC_ime'
+0510 [line None] MUL        A=8   B=275 C=3   Bx=140803 sBx=9732    raw=0x8980C20E ; K[19]=0.625, R3
+0511 [line None] MUL        A=9   B=275 C=3   Bx=140803 sBx=9732    raw=0x8980C24E ; K[19]=0.625, R3
+0512 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0513 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0514 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0515 [line None] LOADK      A=6   B=0   C=28  Bx=28     sBx=-131043 raw=0x00070181 ; 'general_advert'
+0516 [line None] LOADK      A=7   B=0   C=63  Bx=63     sBx=-131008 raw=0x000FC1C1 ; 'MHeiPRC_ime'
+0517 [line None] MUL        A=8   B=310 C=3   Bx=158723 sBx=27652   raw=0x9B00C20E ; K[54]=0.75, R3
+0518 [line None] MUL        A=9   B=310 C=3   Bx=158723 sBx=27652   raw=0x9B00C24E ; K[54]=0.75, R3
+0519 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0520 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0521 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0522 [line None] LOADK      A=6   B=0   C=29  Bx=29     sBx=-131042 raw=0x00074181 ; 'desc'
+0523 [line None] LOADK      A=7   B=0   C=63  Bx=63     sBx=-131008 raw=0x000FC1C1 ; 'MHeiPRC_ime'
+0524 [line None] MUL        A=8   B=310 C=3   Bx=158723 sBx=27652   raw=0x9B00C20E ; K[54]=0.75, R3
+0525 [line None] MUL        A=9   B=310 C=3   Bx=158723 sBx=27652   raw=0x9B00C24E ; K[54]=0.75, R3
+0526 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0527 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0528 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0529 [line None] LOADK      A=6   B=0   C=30  Bx=30     sBx=-131041 raw=0x00078181 ; 'desc_sm'
+0530 [line None] LOADK      A=7   B=0   C=63  Bx=63     sBx=-131008 raw=0x000FC1C1 ; 'MHeiPRC_ime'
+0531 [line None] LOADK      A=8   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C201 ; 0.875
+0532 [line None] LOADK      A=9   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C241 ; 0.875
+0533 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0534 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0535 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0536 [line None] LOADK      A=6   B=0   C=32  Bx=32     sBx=-131039 raw=0x00080181 ; 'desc_big'
+0537 [line None] LOADK      A=7   B=0   C=63  Bx=63     sBx=-131008 raw=0x000FC1C1 ; 'MHeiPRC_ime'
+0538 [line None] LOADK      A=8   B=0   C=33  Bx=33     sBx=-131038 raw=0x00084201 ; 1.75
+0539 [line None] LOADK      A=9   B=0   C=33  Bx=33     sBx=-131038 raw=0x00084241 ; 1.75
+0540 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0541 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0542 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0543 [line None] LOADK      A=6   B=0   C=34  Bx=34     sBx=-131037 raw=0x00088181 ; 'desc_sm2'
+0544 [line None] LOADK      A=7   B=0   C=63  Bx=63     sBx=-131008 raw=0x000FC1C1 ; 'MHeiPRC_ime'
+0545 [line None] LOADK      A=8   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028201 ; 1.09375
+0546 [line None] LOADK      A=9   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028241 ; 1.09375
+0547 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0548 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0549 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0550 [line None] LOADK      A=6   B=0   C=35  Bx=35     sBx=-131036 raw=0x0008C181 ; 'tooltips'
+0551 [line None] LOADK      A=7   B=0   C=63  Bx=63     sBx=-131008 raw=0x000FC1C1 ; 'MHeiPRC_ime'
+0552 [line None] MUL        A=8   B=310 C=3   Bx=158723 sBx=27652   raw=0x9B00C20E ; K[54]=0.75, R3
+0553 [line None] MUL        A=9   B=310 C=3   Bx=158723 sBx=27652   raw=0x9B00C24E ; K[54]=0.75, R3
+0554 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0555 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0556 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0557 [line None] LOADK      A=6   B=0   C=39  Bx=39     sBx=-131032 raw=0x0009C181 ; 'bios_title'
+0558 [line None] LOADK      A=7   B=0   C=63  Bx=63     sBx=-131008 raw=0x000FC1C1 ; 'MHeiPRC_ime'
+0559 [line None] MUL        A=8   B=310 C=3   Bx=158723 sBx=27652   raw=0x9B00C20E ; K[54]=0.75, R3
+0560 [line None] MUL        A=9   B=310 C=3   Bx=158723 sBx=27652   raw=0x9B00C24E ; K[54]=0.75, R3
+0561 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0562 [line None] LOADK      A=3   B=0   C=58  Bx=58     sBx=-131013 raw=0x000E80C1 ; 2.0
+0563 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0564 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0565 [line None] LOADK      A=6   B=0   C=36  Bx=36     sBx=-131035 raw=0x00090181 ; 'title'
+0566 [line None] LOADK      A=7   B=0   C=63  Bx=63     sBx=-131008 raw=0x000FC1C1 ; 'MHeiPRC_ime'
+0567 [line None] MUL        A=8   B=310 C=3   Bx=158723 sBx=27652   raw=0x9B00C20E ; K[54]=0.75, R3
+0568 [line None] MUL        A=9   B=310 C=3   Bx=158723 sBx=27652   raw=0x9B00C24E ; K[54]=0.75, R3
+0569 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0570 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0571 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0572 [line None] LOADK      A=6   B=0   C=38  Bx=38     sBx=-131033 raw=0x00098181 ; 'title_sm'
+0573 [line None] LOADK      A=7   B=0   C=63  Bx=63     sBx=-131008 raw=0x000FC1C1 ; 'MHeiPRC_ime'
+0574 [line None] MUL        A=8   B=299 C=3   Bx=153091 sBx=22020   raw=0x9580C20E ; K[43]=0.5, R3
+0575 [line None] MUL        A=8   B=8   C=321 Bx=4417   sBx=-126654 raw=0x0450420E ; R8, K[65]=0.8
+0576 [line None] MUL        A=9   B=299 C=3   Bx=153091 sBx=22020   raw=0x9580C24E ; K[43]=0.5, R3
+0577 [line None] MUL        A=9   B=9   C=321 Bx=4929   sBx=-126142 raw=0x04D0424E ; R9, K[65]=0.8
+0578 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0579 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0580 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0581 [line None] LOADK      A=6   B=0   C=41  Bx=41     sBx=-131030 raw=0x000A4181 ; 'symbols'
+0582 [line None] LOADK      A=7   B=0   C=42  Bx=42     sBx=-131029 raw=0x000A81C1 ; 'Symbols_FE'
+0583 [line None] LOADK      A=8   B=0   C=43  Bx=43     sBx=-131028 raw=0x000AC201 ; 0.5
+0584 [line None] LOADK      A=9   B=0   C=43  Bx=43     sBx=-131028 raw=0x000AC241 ; 0.5
+0585 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0586 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0587 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0588 [line None] LOADK      A=6   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0181 ; 'symbols_sm'
+0589 [line None] LOADK      A=7   B=0   C=42  Bx=42     sBx=-131029 raw=0x000A81C1 ; 'Symbols_FE'
+0590 [line None] LOADK      A=8   B=0   C=43  Bx=43     sBx=-131028 raw=0x000AC201 ; 0.5
+0591 [line None] LOADK      A=9   B=0   C=43  Bx=43     sBx=-131028 raw=0x000AC241 ; 0.5
+0592 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0593 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0594 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0595 [line None] LOADK      A=6   B=0   C=45  Bx=45     sBx=-131026 raw=0x000B4181 ; 'tab_active_font'
+0596 [line None] LOADK      A=7   B=0   C=63  Bx=63     sBx=-131008 raw=0x000FC1C1 ; 'MHeiPRC_ime'
+0597 [line None] MUL        A=8   B=299 C=3   Bx=153091 sBx=22020   raw=0x9580C20E ; K[43]=0.5, R3
+0598 [line None] MUL        A=9   B=299 C=3   Bx=153091 sBx=22020   raw=0x9580C24E ; K[43]=0.5, R3
+0599 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0600 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0601 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0602 [line None] LOADK      A=6   B=0   C=46  Bx=46     sBx=-131025 raw=0x000B8181 ; 'tab_background_font'
+0603 [line None] LOADK      A=7   B=0   C=63  Bx=63     sBx=-131008 raw=0x000FC1C1 ; 'MHeiPRC_ime'
+0604 [line None] MUL        A=8   B=322 C=3   Bx=164867 sBx=33796   raw=0xA100C20E ; K[66]=0.375, R3
+0605 [line None] MUL        A=9   B=322 C=3   Bx=164867 sBx=33796   raw=0xA100C24E ; K[66]=0.375, R3
+0606 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0607 [line None] JMP        A=0   B=256 C=300 Bx=131372 sBx=301     raw=0x804B0016 ; target=909
+0608 [line None] GETGLOBAL  A=3   B=0   C=21  Bx=21     sBx=-131050 raw=0x000540C5 ; 'languageDefines'
+0609 [line None] GETTABLE   A=3   B=3   C=323 Bx=1859   sBx=-129212 raw=0x01D0C0C6 ; R3, K[67]='BZ_LANGUAGE_ZH_CT'
+0610 [line None] EQ         A=0   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C017 ; R2, R3
+0611 [line None] JMP        A=0   B=256 C=118 Bx=131190 sBx=119     raw=0x801D8016 ; target=731
+0612 [line None] GETGLOBAL  A=3   B=0   C=62  Bx=62     sBx=-131009 raw=0x000F80C5 ; 'dprint'
+0613 [line None] LOADK      A=4   B=0   C=67  Bx=67     sBx=-131004 raw=0x0010C101 ; 'BZ_LANGUAGE_ZH_CT'
+0614 [line None] CALL       A=3   B=2   C=1   Bx=1025   sBx=-130046 raw=0x010040DC ; func=R3 args=2 rets=1
+0615 [line None] LOADK      A=3   B=0   C=58  Bx=58     sBx=-131013 raw=0x000E80C1 ; 2.0
+0616 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0617 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0618 [line None] LOADK      A=6   B=0   C=23  Bx=23     sBx=-131048 raw=0x0005C181 ; 'general'
+0619 [line None] LOADK      A=7   B=0   C=68  Bx=68     sBx=-131003 raw=0x001101C1 ; 'DFKai-SB_ime'
+0620 [line None] LOADK      A=8   B=0   C=64  Bx=64     sBx=-131007 raw=0x00100201 ; 1.9
+0621 [line None] LOADK      A=9   B=0   C=64  Bx=64     sBx=-131007 raw=0x00100241 ; 1.9
+0622 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0623 [line None] LOADK      A=3   B=0   C=53  Bx=53     sBx=-131018 raw=0x000D40C1 ; 1.5
+0624 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0625 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0626 [line None] LOADK      A=6   B=0   C=25  Bx=25     sBx=-131046 raw=0x00064181 ; 'general1'
+0627 [line None] LOADK      A=7   B=0   C=68  Bx=68     sBx=-131003 raw=0x001101C1 ; 'DFKai-SB_ime'
+0628 [line None] MUL        A=8   B=310 C=3   Bx=158723 sBx=27652   raw=0x9B00C20E ; K[54]=0.75, R3
+0629 [line None] MUL        A=9   B=310 C=3   Bx=158723 sBx=27652   raw=0x9B00C24E ; K[54]=0.75, R3
+0630 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0631 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0632 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0633 [line None] LOADK      A=6   B=0   C=27  Bx=27     sBx=-131044 raw=0x0006C181 ; 'general2'
+0634 [line None] LOADK      A=7   B=0   C=68  Bx=68     sBx=-131003 raw=0x001101C1 ; 'DFKai-SB_ime'
+0635 [line None] MUL        A=8   B=275 C=3   Bx=140803 sBx=9732    raw=0x8980C20E ; K[19]=0.625, R3
+0636 [line None] MUL        A=9   B=275 C=3   Bx=140803 sBx=9732    raw=0x8980C24E ; K[19]=0.625, R3
+0637 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0638 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0639 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0640 [line None] LOADK      A=6   B=0   C=28  Bx=28     sBx=-131043 raw=0x00070181 ; 'general_advert'
+0641 [line None] LOADK      A=7   B=0   C=68  Bx=68     sBx=-131003 raw=0x001101C1 ; 'DFKai-SB_ime'
+0642 [line None] MUL        A=8   B=310 C=3   Bx=158723 sBx=27652   raw=0x9B00C20E ; K[54]=0.75, R3
+0643 [line None] MUL        A=9   B=310 C=3   Bx=158723 sBx=27652   raw=0x9B00C24E ; K[54]=0.75, R3
+0644 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0645 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0646 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0647 [line None] LOADK      A=6   B=0   C=29  Bx=29     sBx=-131042 raw=0x00074181 ; 'desc'
+0648 [line None] LOADK      A=7   B=0   C=68  Bx=68     sBx=-131003 raw=0x001101C1 ; 'DFKai-SB_ime'
+0649 [line None] MUL        A=8   B=310 C=3   Bx=158723 sBx=27652   raw=0x9B00C20E ; K[54]=0.75, R3
+0650 [line None] MUL        A=9   B=310 C=3   Bx=158723 sBx=27652   raw=0x9B00C24E ; K[54]=0.75, R3
+0651 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0652 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0653 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0654 [line None] LOADK      A=6   B=0   C=30  Bx=30     sBx=-131041 raw=0x00078181 ; 'desc_sm'
+0655 [line None] LOADK      A=7   B=0   C=68  Bx=68     sBx=-131003 raw=0x001101C1 ; 'DFKai-SB_ime'
+0656 [line None] LOADK      A=8   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C201 ; 0.875
+0657 [line None] LOADK      A=9   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C241 ; 0.875
+0658 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0659 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0660 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0661 [line None] LOADK      A=6   B=0   C=32  Bx=32     sBx=-131039 raw=0x00080181 ; 'desc_big'
+0662 [line None] LOADK      A=7   B=0   C=68  Bx=68     sBx=-131003 raw=0x001101C1 ; 'DFKai-SB_ime'
+0663 [line None] LOADK      A=8   B=0   C=33  Bx=33     sBx=-131038 raw=0x00084201 ; 1.75
+0664 [line None] LOADK      A=9   B=0   C=33  Bx=33     sBx=-131038 raw=0x00084241 ; 1.75
+0665 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0666 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0667 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0668 [line None] LOADK      A=6   B=0   C=34  Bx=34     sBx=-131037 raw=0x00088181 ; 'desc_sm2'
+0669 [line None] LOADK      A=7   B=0   C=68  Bx=68     sBx=-131003 raw=0x001101C1 ; 'DFKai-SB_ime'
+0670 [line None] LOADK      A=8   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028201 ; 1.09375
+0671 [line None] LOADK      A=9   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028241 ; 1.09375
+0672 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0673 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0674 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0675 [line None] LOADK      A=6   B=0   C=35  Bx=35     sBx=-131036 raw=0x0008C181 ; 'tooltips'
+0676 [line None] LOADK      A=7   B=0   C=68  Bx=68     sBx=-131003 raw=0x001101C1 ; 'DFKai-SB_ime'
+0677 [line None] MUL        A=8   B=310 C=3   Bx=158723 sBx=27652   raw=0x9B00C20E ; K[54]=0.75, R3
+0678 [line None] MUL        A=9   B=310 C=3   Bx=158723 sBx=27652   raw=0x9B00C24E ; K[54]=0.75, R3
+0679 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0680 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0681 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0682 [line None] LOADK      A=6   B=0   C=39  Bx=39     sBx=-131032 raw=0x0009C181 ; 'bios_title'
+0683 [line None] LOADK      A=7   B=0   C=68  Bx=68     sBx=-131003 raw=0x001101C1 ; 'DFKai-SB_ime'
+0684 [line None] MUL        A=8   B=310 C=3   Bx=158723 sBx=27652   raw=0x9B00C20E ; K[54]=0.75, R3
+0685 [line None] MUL        A=9   B=310 C=3   Bx=158723 sBx=27652   raw=0x9B00C24E ; K[54]=0.75, R3
+0686 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0687 [line None] LOADK      A=3   B=0   C=58  Bx=58     sBx=-131013 raw=0x000E80C1 ; 2.0
+0688 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0689 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0690 [line None] LOADK      A=6   B=0   C=36  Bx=36     sBx=-131035 raw=0x00090181 ; 'title'
+0691 [line None] LOADK      A=7   B=0   C=68  Bx=68     sBx=-131003 raw=0x001101C1 ; 'DFKai-SB_ime'
+0692 [line None] MUL        A=8   B=310 C=3   Bx=158723 sBx=27652   raw=0x9B00C20E ; K[54]=0.75, R3
+0693 [line None] MUL        A=9   B=310 C=3   Bx=158723 sBx=27652   raw=0x9B00C24E ; K[54]=0.75, R3
+0694 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0695 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0696 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0697 [line None] LOADK      A=6   B=0   C=38  Bx=38     sBx=-131033 raw=0x00098181 ; 'title_sm'
+0698 [line None] LOADK      A=7   B=0   C=68  Bx=68     sBx=-131003 raw=0x001101C1 ; 'DFKai-SB_ime'
+0699 [line None] MUL        A=8   B=299 C=3   Bx=153091 sBx=22020   raw=0x9580C20E ; K[43]=0.5, R3
+0700 [line None] MUL        A=9   B=299 C=3   Bx=153091 sBx=22020   raw=0x9580C24E ; K[43]=0.5, R3
+0701 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0702 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0703 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0704 [line None] LOADK      A=6   B=0   C=41  Bx=41     sBx=-131030 raw=0x000A4181 ; 'symbols'
+0705 [line None] LOADK      A=7   B=0   C=42  Bx=42     sBx=-131029 raw=0x000A81C1 ; 'Symbols_FE'
+0706 [line None] LOADK      A=8   B=0   C=43  Bx=43     sBx=-131028 raw=0x000AC201 ; 0.5
+0707 [line None] LOADK      A=9   B=0   C=43  Bx=43     sBx=-131028 raw=0x000AC241 ; 0.5
+0708 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0709 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0710 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0711 [line None] LOADK      A=6   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0181 ; 'symbols_sm'
+0712 [line None] LOADK      A=7   B=0   C=42  Bx=42     sBx=-131029 raw=0x000A81C1 ; 'Symbols_FE'
+0713 [line None] LOADK      A=8   B=0   C=43  Bx=43     sBx=-131028 raw=0x000AC201 ; 0.5
+0714 [line None] LOADK      A=9   B=0   C=43  Bx=43     sBx=-131028 raw=0x000AC241 ; 0.5
+0715 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0716 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0717 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0718 [line None] LOADK      A=6   B=0   C=45  Bx=45     sBx=-131026 raw=0x000B4181 ; 'tab_active_font'
+0719 [line None] LOADK      A=7   B=0   C=68  Bx=68     sBx=-131003 raw=0x001101C1 ; 'DFKai-SB_ime'
+0720 [line None] MUL        A=8   B=299 C=3   Bx=153091 sBx=22020   raw=0x9580C20E ; K[43]=0.5, R3
+0721 [line None] MUL        A=9   B=299 C=3   Bx=153091 sBx=22020   raw=0x9580C24E ; K[43]=0.5, R3
+0722 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0723 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'ui'
+0724 [line None] SELF       A=4   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C10B ; R4, K[7]='add_font'
+0725 [line None] LOADK      A=6   B=0   C=46  Bx=46     sBx=-131025 raw=0x000B8181 ; 'tab_background_font'
+0726 [line None] LOADK      A=7   B=0   C=68  Bx=68     sBx=-131003 raw=0x001101C1 ; 'DFKai-SB_ime'
+0727 [line None] MUL        A=8   B=322 C=3   Bx=164867 sBx=33796   raw=0xA100C20E ; K[66]=0.375, R3
+0728 [line None] MUL        A=9   B=322 C=3   Bx=164867 sBx=33796   raw=0xA100C24E ; K[66]=0.375, R3
+0729 [line None] CALL       A=4   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300411C ; func=R4 args=6 rets=1
+0730 [line None] JMP        A=0   B=256 C=177 Bx=131249 sBx=178     raw=0x802C4016 ; target=909
+0731 [line None] LE         A=0   B=1   C=313 Bx=825    sBx=-130246 raw=0x00CE4019 ; R1, K[57]=576.0
+0732 [line None] JMP        A=0   B=256 C=63  Bx=131135 sBx=64      raw=0x800FC016 ; target=797
+0733 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0734 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0735 [line None] LOADK      A=5   B=0   C=23  Bx=23     sBx=-131048 raw=0x0005C141 ; 'general'
+0736 [line None] LOADK      A=6   B=0   C=69  Bx=69     sBx=-131002 raw=0x00114181 ; 'museo_sans_700_16pt'
+0737 [line None] LOADK      A=7   B=0   C=70  Bx=70     sBx=-131001 raw=0x001181C1 ; 1.2
+0738 [line None] LOADK      A=8   B=0   C=70  Bx=70     sBx=-131001 raw=0x00118201 ; 1.2
+0739 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0740 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0741 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0742 [line None] LOADK      A=5   B=0   C=25  Bx=25     sBx=-131046 raw=0x00064141 ; 'general1'
+0743 [line None] LOADK      A=6   B=0   C=69  Bx=69     sBx=-131002 raw=0x00114181 ; 'museo_sans_700_16pt'
+0744 [line None] LOADK      A=7   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC1C1 ; 1.0
+0745 [line None] LOADK      A=8   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC201 ; 1.0
+0746 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0747 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0748 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0749 [line None] LOADK      A=5   B=0   C=27  Bx=27     sBx=-131044 raw=0x0006C141 ; 'general2'
+0750 [line None] LOADK      A=6   B=0   C=69  Bx=69     sBx=-131002 raw=0x00114181 ; 'museo_sans_700_16pt'
+0751 [line None] LOADK      A=7   B=0   C=71  Bx=71     sBx=-131000 raw=0x0011C1C1 ; 0.9
+0752 [line None] LOADK      A=8   B=0   C=71  Bx=71     sBx=-131000 raw=0x0011C201 ; 0.9
+0753 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0754 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0755 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0756 [line None] LOADK      A=5   B=0   C=28  Bx=28     sBx=-131043 raw=0x00070141 ; 'general_advert'
+0757 [line None] LOADK      A=6   B=0   C=69  Bx=69     sBx=-131002 raw=0x00114181 ; 'museo_sans_700_16pt'
+0758 [line None] LOADK      A=7   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC1C1 ; 1.0
+0759 [line None] LOADK      A=8   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC201 ; 1.0
+0760 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0761 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0762 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0763 [line None] LOADK      A=5   B=0   C=29  Bx=29     sBx=-131042 raw=0x00074141 ; 'desc'
+0764 [line None] LOADK      A=6   B=0   C=72  Bx=72     sBx=-130999 raw=0x00120181 ; 'museo_sans_700_12pt'
+0765 [line None] LOADK      A=7   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC1C1 ; 1.0
+0766 [line None] LOADK      A=8   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC201 ; 1.0
+0767 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0768 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0769 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0770 [line None] LOADK      A=5   B=0   C=30  Bx=30     sBx=-131041 raw=0x00078141 ; 'desc_sm'
+0771 [line None] LOADK      A=6   B=0   C=72  Bx=72     sBx=-130999 raw=0x00120181 ; 'museo_sans_700_12pt'
+0772 [line None] LOADK      A=7   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC1C1 ; 1.0
+0773 [line None] LOADK      A=8   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC201 ; 1.0
+0774 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0775 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0776 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0777 [line None] LOADK      A=5   B=0   C=32  Bx=32     sBx=-131039 raw=0x00080141 ; 'desc_big'
+0778 [line None] LOADK      A=6   B=0   C=72  Bx=72     sBx=-130999 raw=0x00120181 ; 'museo_sans_700_12pt'
+0779 [line None] LOADK      A=7   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC1C1 ; 1.0
+0780 [line None] LOADK      A=8   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC201 ; 1.0
+0781 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0782 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0783 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0784 [line None] LOADK      A=5   B=0   C=34  Bx=34     sBx=-131037 raw=0x00088141 ; 'desc_sm2'
+0785 [line None] LOADK      A=6   B=0   C=72  Bx=72     sBx=-130999 raw=0x00120181 ; 'museo_sans_700_12pt'
+0786 [line None] LOADK      A=7   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC1C1 ; 1.0
+0787 [line None] LOADK      A=8   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC201 ; 1.0
+0788 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0789 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0790 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0791 [line None] LOADK      A=5   B=0   C=35  Bx=35     sBx=-131036 raw=0x0008C141 ; 'tooltips'
+0792 [line None] LOADK      A=6   B=0   C=73  Bx=73     sBx=-130998 raw=0x00124181 ; 'museo_sans_500_italic_16pt'
+0793 [line None] LOADK      A=7   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC1C1 ; 1.0
+0794 [line None] LOADK      A=8   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC201 ; 1.0
+0795 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0796 [line None] JMP        A=0   B=256 C=62  Bx=131134 sBx=63      raw=0x800F8016 ; target=860
+0797 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0798 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0799 [line None] LOADK      A=5   B=0   C=23  Bx=23     sBx=-131048 raw=0x0005C141 ; 'general'
+0800 [line None] LOADK      A=6   B=0   C=69  Bx=69     sBx=-131002 raw=0x00114181 ; 'museo_sans_700_16pt'
+0801 [line None] LOADK      A=7   B=0   C=70  Bx=70     sBx=-131001 raw=0x001181C1 ; 1.2
+0802 [line None] LOADK      A=8   B=0   C=70  Bx=70     sBx=-131001 raw=0x00118201 ; 1.2
+0803 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0804 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0805 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0806 [line None] LOADK      A=5   B=0   C=25  Bx=25     sBx=-131046 raw=0x00064141 ; 'general1'
+0807 [line None] LOADK      A=6   B=0   C=69  Bx=69     sBx=-131002 raw=0x00114181 ; 'museo_sans_700_16pt'
+0808 [line None] LOADK      A=7   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC1C1 ; 1.0
+0809 [line None] LOADK      A=8   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC201 ; 1.0
+0810 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0811 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0812 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0813 [line None] LOADK      A=5   B=0   C=27  Bx=27     sBx=-131044 raw=0x0006C141 ; 'general2'
+0814 [line None] LOADK      A=6   B=0   C=69  Bx=69     sBx=-131002 raw=0x00114181 ; 'museo_sans_700_16pt'
+0815 [line None] LOADK      A=7   B=0   C=71  Bx=71     sBx=-131000 raw=0x0011C1C1 ; 0.9
+0816 [line None] LOADK      A=8   B=0   C=71  Bx=71     sBx=-131000 raw=0x0011C201 ; 0.9
+0817 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0818 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0819 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0820 [line None] LOADK      A=5   B=0   C=28  Bx=28     sBx=-131043 raw=0x00070141 ; 'general_advert'
+0821 [line None] LOADK      A=6   B=0   C=69  Bx=69     sBx=-131002 raw=0x00114181 ; 'museo_sans_700_16pt'
+0822 [line None] LOADK      A=7   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC1C1 ; 1.0
+0823 [line None] LOADK      A=8   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC201 ; 1.0
+0824 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0825 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0826 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0827 [line None] LOADK      A=5   B=0   C=29  Bx=29     sBx=-131042 raw=0x00074141 ; 'desc'
+0828 [line None] LOADK      A=6   B=0   C=72  Bx=72     sBx=-130999 raw=0x00120181 ; 'museo_sans_700_12pt'
+0829 [line None] LOADK      A=7   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC1C1 ; 1.0
+0830 [line None] LOADK      A=8   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC201 ; 1.0
+0831 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0832 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0833 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0834 [line None] LOADK      A=5   B=0   C=30  Bx=30     sBx=-131041 raw=0x00078141 ; 'desc_sm'
+0835 [line None] LOADK      A=6   B=0   C=72  Bx=72     sBx=-130999 raw=0x00120181 ; 'museo_sans_700_12pt'
+0836 [line None] LOADK      A=7   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC1C1 ; 1.0
+0837 [line None] LOADK      A=8   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC201 ; 1.0
+0838 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0839 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0840 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0841 [line None] LOADK      A=5   B=0   C=32  Bx=32     sBx=-131039 raw=0x00080141 ; 'desc_big'
+0842 [line None] LOADK      A=6   B=0   C=72  Bx=72     sBx=-130999 raw=0x00120181 ; 'museo_sans_700_12pt'
+0843 [line None] LOADK      A=7   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC1C1 ; 1.0
+0844 [line None] LOADK      A=8   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC201 ; 1.0
+0845 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0846 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0847 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0848 [line None] LOADK      A=5   B=0   C=34  Bx=34     sBx=-131037 raw=0x00088141 ; 'desc_sm2'
+0849 [line None] LOADK      A=6   B=0   C=72  Bx=72     sBx=-130999 raw=0x00120181 ; 'museo_sans_700_12pt'
+0850 [line None] LOADK      A=7   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC1C1 ; 1.0
+0851 [line None] LOADK      A=8   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC201 ; 1.0
+0852 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0853 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0854 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0855 [line None] LOADK      A=5   B=0   C=35  Bx=35     sBx=-131036 raw=0x0008C141 ; 'tooltips'
+0856 [line None] LOADK      A=6   B=0   C=73  Bx=73     sBx=-130998 raw=0x00124181 ; 'museo_sans_500_italic_16pt'
+0857 [line None] LOADK      A=7   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC1C1 ; 1.0
+0858 [line None] LOADK      A=8   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC201 ; 1.0
+0859 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0860 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0861 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0862 [line None] LOADK      A=5   B=0   C=36  Bx=36     sBx=-131035 raw=0x00090141 ; 'title'
+0863 [line None] LOADK      A=6   B=0   C=74  Bx=74     sBx=-130997 raw=0x00128181 ; 'Trajan_bold_26pt'
+0864 [line None] LOADK      A=7   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC1C1 ; 1.0
+0865 [line None] LOADK      A=8   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC201 ; 1.0
+0866 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0867 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0868 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0869 [line None] LOADK      A=5   B=0   C=38  Bx=38     sBx=-131033 raw=0x00098141 ; 'title_sm'
+0870 [line None] LOADK      A=6   B=0   C=75  Bx=75     sBx=-130996 raw=0x0012C181 ; 'Trajan_pro_regular_18pt'
+0871 [line None] LOADK      A=7   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC1C1 ; 1.0
+0872 [line None] LOADK      A=8   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC201 ; 1.0
+0873 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0874 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0875 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0876 [line None] LOADK      A=5   B=0   C=39  Bx=39     sBx=-131032 raw=0x0009C141 ; 'bios_title'
+0877 [line None] LOADK      A=6   B=0   C=75  Bx=75     sBx=-130996 raw=0x0012C181 ; 'Trajan_pro_regular_18pt'
+0878 [line None] LOADK      A=7   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC1C1 ; 1.0
+0879 [line None] LOADK      A=8   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC201 ; 1.0
+0880 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0881 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0882 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0883 [line None] LOADK      A=5   B=0   C=41  Bx=41     sBx=-131030 raw=0x000A4141 ; 'symbols'
+0884 [line None] LOADK      A=6   B=0   C=42  Bx=42     sBx=-131029 raw=0x000A8181 ; 'Symbols_FE'
+0885 [line None] LOADK      A=7   B=0   C=43  Bx=43     sBx=-131028 raw=0x000AC1C1 ; 0.5
+0886 [line None] LOADK      A=8   B=0   C=43  Bx=43     sBx=-131028 raw=0x000AC201 ; 0.5
+0887 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0888 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0889 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0890 [line None] LOADK      A=5   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0141 ; 'symbols_sm'
+0891 [line None] LOADK      A=6   B=0   C=42  Bx=42     sBx=-131029 raw=0x000A8181 ; 'Symbols_FE'
+0892 [line None] LOADK      A=7   B=0   C=43  Bx=43     sBx=-131028 raw=0x000AC1C1 ; 0.5
+0893 [line None] LOADK      A=8   B=0   C=43  Bx=43     sBx=-131028 raw=0x000AC201 ; 0.5
+0894 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0895 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0896 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0897 [line None] LOADK      A=5   B=0   C=45  Bx=45     sBx=-131026 raw=0x000B4141 ; 'tab_active_font'
+0898 [line None] LOADK      A=6   B=0   C=76  Bx=76     sBx=-130995 raw=0x00130181 ; 'Trajan_bold_16pt'
+0899 [line None] LOADK      A=7   B=0   C=43  Bx=43     sBx=-131028 raw=0x000AC1C1 ; 0.5
+0900 [line None] LOADK      A=8   B=0   C=43  Bx=43     sBx=-131028 raw=0x000AC201 ; 0.5
+0901 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0902 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'ui'
+0903 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='add_font'
+0904 [line None] LOADK      A=5   B=0   C=46  Bx=46     sBx=-131025 raw=0x000B8141 ; 'tab_background_font'
+0905 [line None] LOADK      A=6   B=0   C=76  Bx=76     sBx=-130995 raw=0x00130181 ; 'Trajan_bold_16pt'
+0906 [line None] LOADK      A=7   B=0   C=66  Bx=66     sBx=-131005 raw=0x001081C1 ; 0.375
+0907 [line None] LOADK      A=8   B=0   C=66  Bx=66     sBx=-131005 raw=0x00108201 ; 0.375
+0908 [line None] CALL       A=3   B=6   C=1   Bx=3073   sBx=-127998 raw=0x030040DC ; func=R3 args=6 rets=1
+0909 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0

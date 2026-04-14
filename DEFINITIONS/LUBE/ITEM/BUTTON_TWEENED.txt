@@ -1,0 +1,348 @@
+; file=DEFINITIONS/LUBE/ITEM/BUTTON_TWEENED.LOL
+; lua_signature=\x1bLua
+; version=0x51
+; format=0x5F
+; endianness=little
+; int_size=4
+; size_t_size=4
+; instruction_size=4
+; number_size=8
+; integral_flag=0
+
+; ============================================================
+; PROTO DEFINITIONS/LUBE/ITEM/BUTTON_TWEENED.LOL
+; source=None
+; linedefined=0 lastlinedefined=0
+; numparams=0 is_vararg=2 nups=0 maxstack=3
+; code=28 consts=14 protos=11 lineinfo=0 locvars=0 upvalues=0
+; constants:
+;   K[0] = 'module'
+;   K[1] = 'lube'
+;   K[2] = 'seeall'
+;   K[3] = 'defaults'
+;   K[4] = 'initialise'
+;   K[5] = 'on_push'
+;   K[6] = 'on_pop'
+;   K[7] = 'on_activate'
+;   K[8] = 'on_event'
+;   K[9] = 'on_select'
+;   K[10] = 'on_deselect'
+;   K[11] = 'on_enable'
+;   K[12] = 'on_disable'
+;   K[13] = 'on_mouse_over'
+; instructions:
+0001 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'module'
+0002 [line None] VARARG     A=1   B=2   C=0   Bx=1024   sBx=-130047 raw=0x01000065 ; A=1 B=2 C=0
+0003 [line None] GETGLOBAL  A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004085 ; 'lube'
+0004 [line None] GETTABLE   A=2   B=2   C=258 Bx=1282   sBx=-129789 raw=0x01408086 ; R2, K[2]='seeall'
+0005 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0006 [line None] CLOSURE    A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000024 ; proto[0]
+0007 [line None] SETGLOBAL  A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C007 ; 'defaults'
+0008 [line None] CLOSURE    A=0   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004024 ; proto[1]
+0009 [line None] SETGLOBAL  A=0   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010007 ; 'initialise'
+0010 [line None] CLOSURE    A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008024 ; proto[2]
+0011 [line None] SETGLOBAL  A=0   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014007 ; 'on_push'
+0012 [line None] CLOSURE    A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C024 ; proto[3]
+0013 [line None] SETGLOBAL  A=0   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018007 ; 'on_pop'
+0014 [line None] CLOSURE    A=0   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010024 ; proto[4]
+0015 [line None] SETGLOBAL  A=0   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C007 ; 'on_activate'
+0016 [line None] CLOSURE    A=0   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014024 ; proto[5]
+0017 [line None] SETGLOBAL  A=0   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020007 ; 'on_event'
+0018 [line None] CLOSURE    A=0   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018024 ; proto[6]
+0019 [line None] SETGLOBAL  A=0   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024007 ; 'on_select'
+0020 [line None] CLOSURE    A=0   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C024 ; proto[7]
+0021 [line None] SETGLOBAL  A=0   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028007 ; 'on_deselect'
+0022 [line None] CLOSURE    A=0   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020024 ; proto[8]
+0023 [line None] SETGLOBAL  A=0   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C007 ; 'on_enable'
+0024 [line None] CLOSURE    A=0   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024024 ; proto[9]
+0025 [line None] SETGLOBAL  A=0   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030007 ; 'on_disable'
+0026 [line None] CLOSURE    A=0   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028024 ; proto[10]
+0027 [line None] SETGLOBAL  A=0   B=0   C=13  Bx=13     sBx=-131058 raw=0x00034007 ; 'on_mouse_over'
+0028 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/BUTTON_TWEENED.LOL.0
+  ; source=None
+  ; linedefined=3 lastlinedefined=9
+  ; numparams=1 is_vararg=0 nups=0 maxstack=2
+  ; code=8 consts=11 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'is_selectable'
+  ;   K[1] = True
+  ;   K[2] = 'w'
+  ;   K[3] = 400.0
+  ;   K[4] = 'h'
+  ;   K[5] = 64.0
+  ;   K[6] = 'skin'
+  ;   K[7] = ''
+  ;   K[8] = 'registration'
+  ;   K[9] = 'anchor'
+  ;   K[10] = 'centre'
+  ; instructions:
+  0001 [line None] SETTABLE   A=0   B=256 C=257 Bx=131329 sBx=258     raw=0x80404009 ; K[0]='is_selectable', K[1]=True
+  0002 [line None] SETTABLE   A=0   B=258 C=259 Bx=132355 sBx=1284    raw=0x8140C009 ; K[2]='w', K[3]=400.0
+  0003 [line None] SETTABLE   A=0   B=260 C=261 Bx=133381 sBx=2310    raw=0x82414009 ; K[4]='h', K[5]=64.0
+  0004 [line None] SETTABLE   A=0   B=262 C=263 Bx=134407 sBx=3336    raw=0x8341C009 ; K[6]='skin', K[7]=''
+  0005 [line None] GETGLOBAL  A=1   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024045 ; 'anchor'
+  0006 [line None] GETTABLE   A=1   B=1   C=266 Bx=778    sBx=-130293 raw=0x00C28046 ; R1, K[10]='centre'
+  0007 [line None] SETTABLE   A=0   B=264 C=1   Bx=135169 sBx=4098    raw=0x84004009 ; K[8]='registration', R1
+  0008 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/BUTTON_TWEENED.LOL.1
+  ; source=None
+  ; linedefined=11 lastlinedefined=19
+  ; numparams=3 is_vararg=0 nups=0 maxstack=10
+  ; code=17 consts=8 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'create_lube_animation_tweener'
+  ;   K[1] = 'player'
+  ;   K[2] = 'load'
+  ;   K[3] = 'skin'
+  ;   K[4] = 'get_authored_size'
+  ;   K[5] = 'set_size'
+  ;   K[6] = 'set_position'
+  ;   K[7] = 2.0
+  ; instructions:
+  0001 [line None] SELF       A=3   B=0   C=256 Bx=256    sBx=-130815 raw=0x004000CB ; R0, K[0]='create_lube_animation_tweener'
+  0002 [line None] CALL       A=3   B=2   C=2   Bx=1026   sBx=-130045 raw=0x010080DC ; func=R3 args=2 rets=2
+  0003 [line None] SETTABLE   A=0   B=257 C=3   Bx=131587 sBx=516     raw=0x8080C009 ; K[1]='player', R3
+  0004 [line None] SELF       A=4   B=3   C=258 Bx=1794   sBx=-129277 raw=0x01C0810B ; R3, K[2]='load'
+  0005 [line None] GETTABLE   A=6   B=2   C=259 Bx=1283   sBx=-129788 raw=0x0140C186 ; R2, K[3]='skin'
+  0006 [line None] CALL       A=4   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180411C ; func=R4 args=3 rets=1
+  0007 [line None] SELF       A=4   B=3   C=260 Bx=1796   sBx=-129275 raw=0x01C1010B ; R3, K[4]='get_authored_size'
+  0008 [line None] CALL       A=4   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C11C ; func=R4 args=2 rets=3
+  0009 [line None] SELF       A=6   B=0   C=261 Bx=261    sBx=-130810 raw=0x0041418B ; R0, K[5]='set_size'
+  0010 [line None] MOVE       A=8   B=4   C=0   Bx=2048   sBx=-129023 raw=0x02000200 ; A=8 B=4 C=0
+  0011 [line None] MOVE       A=9   B=5   C=0   Bx=2560   sBx=-128511 raw=0x02800240 ; A=9 B=5 C=0
+  0012 [line None] CALL       A=6   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200419C ; func=R6 args=4 rets=1
+  0013 [line None] SELF       A=6   B=3   C=262 Bx=1798   sBx=-129273 raw=0x01C1818B ; R3, K[6]='set_position'
+  0014 [line None] DIV        A=8   B=4   C=263 Bx=2311   sBx=-128760 raw=0x0241C20F ; R4, K[7]=2.0
+  0015 [line None] DIV        A=9   B=5   C=263 Bx=2823   sBx=-128248 raw=0x02C1C24F ; R5, K[7]=2.0
+  0016 [line None] CALL       A=6   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200419C ; func=R6 args=4 rets=1
+  0017 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/BUTTON_TWEENED.LOL.2
+  ; source=None
+  ; linedefined=21 lastlinedefined=23
+  ; numparams=2 is_vararg=0 nups=0 maxstack=5
+  ; code=5 consts=3 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'player'
+  ;   K[1] = 'play'
+  ;   K[2] = 'on_push'
+  ; instructions:
+  0001 [line None] GETTABLE   A=2   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400086 ; R0, K[0]='player'
+  0002 [line None] SELF       A=2   B=2   C=257 Bx=1281   sBx=-129790 raw=0x0140408B ; R2, K[1]='play'
+  0003 [line None] LOADK      A=4   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008101 ; 'on_push'
+  0004 [line None] CALL       A=2   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180409C ; func=R2 args=3 rets=1
+  0005 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/BUTTON_TWEENED.LOL.3
+  ; source=None
+  ; linedefined=25 lastlinedefined=27
+  ; numparams=2 is_vararg=0 nups=0 maxstack=5
+  ; code=5 consts=3 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'player'
+  ;   K[1] = 'play'
+  ;   K[2] = 'on_pop'
+  ; instructions:
+  0001 [line None] GETTABLE   A=2   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400086 ; R0, K[0]='player'
+  0002 [line None] SELF       A=2   B=2   C=257 Bx=1281   sBx=-129790 raw=0x0140408B ; R2, K[1]='play'
+  0003 [line None] LOADK      A=4   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008101 ; 'on_pop'
+  0004 [line None] CALL       A=2   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180409C ; func=R2 args=3 rets=1
+  0005 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/BUTTON_TWEENED.LOL.4
+  ; source=None
+  ; linedefined=29 lastlinedefined=32
+  ; numparams=2 is_vararg=0 nups=0 maxstack=6
+  ; code=10 consts=6 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'player'
+  ;   K[1] = 'play'
+  ;   K[2] = 'release'
+  ;   K[3] = 'wait_for_item_event'
+  ;   K[4] = 'event'
+  ;   K[5] = 'click'
+  ; instructions:
+  0001 [line None] GETTABLE   A=2   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400086 ; R0, K[0]='player'
+  0002 [line None] SELF       A=2   B=2   C=257 Bx=1281   sBx=-129790 raw=0x0140408B ; R2, K[1]='play'
+  0003 [line None] LOADK      A=4   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008101 ; 'release'
+  0004 [line None] CALL       A=2   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180409C ; func=R2 args=3 rets=1
+  0005 [line None] SELF       A=2   B=1   C=259 Bx=771    sBx=-130300 raw=0x00C0C08B ; R1, K[3]='wait_for_item_event'
+  0006 [line None] MOVE       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000100 ; A=4 B=0 C=0
+  0007 [line None] GETGLOBAL  A=5   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010145 ; 'event'
+  0008 [line None] GETTABLE   A=5   B=5   C=261 Bx=2821   sBx=-128250 raw=0x02C14146 ; R5, K[5]='click'
+  0009 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0010 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/BUTTON_TWEENED.LOL.5
+  ; source=None
+  ; linedefined=34 lastlinedefined=38
+  ; numparams=5 is_vararg=0 nups=0 maxstack=9
+  ; code=10 consts=5 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'animation_stop'
+  ;   K[1] = 'release'
+  ;   K[2] = 'item_event'
+  ;   K[3] = 'event'
+  ;   K[4] = 'click'
+  ; instructions:
+  0001 [line None] EQ         A=0   B=3   C=256 Bx=1792   sBx=-129279 raw=0x01C00017 ; R3, K[0]='animation_stop'
+  0002 [line None] JMP        A=0   B=256 C=6   Bx=131078 sBx=7       raw=0x80018016 ; target=10
+  0003 [line None] EQ         A=0   B=4   C=257 Bx=2305   sBx=-128766 raw=0x02404017 ; R4, K[1]='release'
+  0004 [line None] JMP        A=0   B=256 C=4   Bx=131076 sBx=5       raw=0x80010016 ; target=10
+  0005 [line None] SELF       A=5   B=1   C=258 Bx=770    sBx=-130301 raw=0x00C0814B ; R1, K[2]='item_event'
+  0006 [line None] MOVE       A=7   B=0   C=0   Bx=0      sBx=-131071 raw=0x000001C0 ; A=7 B=0 C=0
+  0007 [line None] GETGLOBAL  A=8   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C205 ; 'event'
+  0008 [line None] GETTABLE   A=8   B=8   C=260 Bx=4356   sBx=-126715 raw=0x04410206 ; R8, K[4]='click'
+  0009 [line None] CALL       A=5   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200415C ; func=R5 args=4 rets=1
+  0010 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/BUTTON_TWEENED.LOL.6
+  ; source=None
+  ; linedefined=40 lastlinedefined=43
+  ; numparams=2 is_vararg=0 nups=0 maxstack=6
+  ; code=10 consts=6 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'player'
+  ;   K[1] = 'play'
+  ;   K[2] = 'rollOver'
+  ;   K[3] = 'item_event'
+  ;   K[4] = 'event'
+  ;   K[5] = 'select'
+  ; instructions:
+  0001 [line None] GETTABLE   A=2   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400086 ; R0, K[0]='player'
+  0002 [line None] SELF       A=2   B=2   C=257 Bx=1281   sBx=-129790 raw=0x0140408B ; R2, K[1]='play'
+  0003 [line None] LOADK      A=4   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008101 ; 'rollOver'
+  0004 [line None] CALL       A=2   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180409C ; func=R2 args=3 rets=1
+  0005 [line None] SELF       A=2   B=1   C=259 Bx=771    sBx=-130300 raw=0x00C0C08B ; R1, K[3]='item_event'
+  0006 [line None] MOVE       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000100 ; A=4 B=0 C=0
+  0007 [line None] GETGLOBAL  A=5   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010145 ; 'event'
+  0008 [line None] GETTABLE   A=5   B=5   C=261 Bx=2821   sBx=-128250 raw=0x02C14146 ; R5, K[5]='select'
+  0009 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0010 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/BUTTON_TWEENED.LOL.7
+  ; source=None
+  ; linedefined=45 lastlinedefined=52
+  ; numparams=2 is_vararg=0 nups=0 maxstack=6
+  ; code=20 consts=9 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'player'
+  ;   K[1] = 'get_section'
+  ;   K[2] = 'dragOut'
+  ;   K[3] = 'play'
+  ;   K[4] = 'releaseOutside'
+  ;   K[5] = 'rollOut'
+  ;   K[6] = 'item_event'
+  ;   K[7] = 'event'
+  ;   K[8] = 'deselect'
+  ; instructions:
+  0001 [line None] GETTABLE   A=2   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400086 ; R0, K[0]='player'
+  0002 [line None] SELF       A=2   B=2   C=257 Bx=1281   sBx=-129790 raw=0x0140408B ; R2, K[1]='get_section'
+  0003 [line None] CALL       A=2   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100809C ; func=R2 args=2 rets=2
+  0004 [line None] EQ         A=0   B=2   C=258 Bx=1282   sBx=-129789 raw=0x01408017 ; R2, K[2]='dragOut'
+  0005 [line None] JMP        A=0   B=256 C=4   Bx=131076 sBx=5       raw=0x80010016 ; target=11
+  0006 [line None] GETTABLE   A=2   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400086 ; R0, K[0]='player'
+  0007 [line None] SELF       A=2   B=2   C=259 Bx=1283   sBx=-129788 raw=0x0140C08B ; R2, K[3]='play'
+  0008 [line None] LOADK      A=4   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010101 ; 'releaseOutside'
+  0009 [line None] CALL       A=2   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180409C ; func=R2 args=3 rets=1
+  0010 [line None] JMP        A=0   B=256 C=3   Bx=131075 sBx=4       raw=0x8000C016 ; target=15
+  0011 [line None] GETTABLE   A=2   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400086 ; R0, K[0]='player'
+  0012 [line None] SELF       A=2   B=2   C=259 Bx=1283   sBx=-129788 raw=0x0140C08B ; R2, K[3]='play'
+  0013 [line None] LOADK      A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014101 ; 'rollOut'
+  0014 [line None] CALL       A=2   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180409C ; func=R2 args=3 rets=1
+  0015 [line None] SELF       A=2   B=1   C=262 Bx=774    sBx=-130297 raw=0x00C1808B ; R1, K[6]='item_event'
+  0016 [line None] MOVE       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000100 ; A=4 B=0 C=0
+  0017 [line None] GETGLOBAL  A=5   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C145 ; 'event'
+  0018 [line None] GETTABLE   A=5   B=5   C=264 Bx=2824   sBx=-128247 raw=0x02C20146 ; R5, K[8]='deselect'
+  0019 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0020 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/BUTTON_TWEENED.LOL.8
+  ; source=None
+  ; linedefined=54 lastlinedefined=56
+  ; numparams=2 is_vararg=0 nups=0 maxstack=5
+  ; code=5 consts=3 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'player'
+  ;   K[1] = 'play'
+  ;   K[2] = 'default'
+  ; instructions:
+  0001 [line None] GETTABLE   A=2   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400086 ; R0, K[0]='player'
+  0002 [line None] SELF       A=2   B=2   C=257 Bx=1281   sBx=-129790 raw=0x0140408B ; R2, K[1]='play'
+  0003 [line None] LOADK      A=4   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008101 ; 'default'
+  0004 [line None] CALL       A=2   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180409C ; func=R2 args=3 rets=1
+  0005 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/BUTTON_TWEENED.LOL.9
+  ; source=None
+  ; linedefined=58 lastlinedefined=60
+  ; numparams=2 is_vararg=0 nups=0 maxstack=5
+  ; code=5 consts=3 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'player'
+  ;   K[1] = 'play'
+  ;   K[2] = 'disabled'
+  ; instructions:
+  0001 [line None] GETTABLE   A=2   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400086 ; R0, K[0]='player'
+  0002 [line None] SELF       A=2   B=2   C=257 Bx=1281   sBx=-129790 raw=0x0140408B ; R2, K[1]='play'
+  0003 [line None] LOADK      A=4   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008101 ; 'disabled'
+  0004 [line None] CALL       A=2   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180409C ; func=R2 args=3 rets=1
+  0005 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/BUTTON_TWEENED.LOL.10
+  ; source=None
+  ; linedefined=62 lastlinedefined=74
+  ; numparams=4 is_vararg=0 nups=0 maxstack=7
+  ; code=28 consts=8 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'is_selected'
+  ;   K[1] = 'input'
+  ;   K[2] = 'is_mouse_click'
+  ;   K[3] = 'player'
+  ;   K[4] = 'play'
+  ;   K[5] = 'press'
+  ;   K[6] = 'dragOver'
+  ;   K[7] = 'dragOut'
+  ; instructions:
+  0001 [line None] SELF       A=4   B=0   C=256 Bx=256    sBx=-130815 raw=0x0040010B ; R0, K[0]='is_selected'
+  0002 [line None] CALL       A=4   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100811C ; func=R4 args=2 rets=2
+  0003 [line None] TEST       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000011A ; A=4 B=0 C=0
+  0004 [line None] JMP        A=0   B=256 C=22  Bx=131094 sBx=23      raw=0x80058016 ; target=28
+  0005 [line None] TEST       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000DA ; A=3 B=0 C=0
+  0006 [line None] JMP        A=0   B=256 C=20  Bx=131092 sBx=21      raw=0x80050016 ; target=28
+  0007 [line None] TEST       A=2   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000009A ; A=2 B=0 C=0
+  0008 [line None] JMP        A=0   B=256 C=14  Bx=131086 sBx=15      raw=0x80038016 ; target=24
+  0009 [line None] GETGLOBAL  A=4   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004105 ; 'input'
+  0010 [line None] SELF       A=4   B=4   C=258 Bx=2306   sBx=-128765 raw=0x0240810B ; R4, K[2]='is_mouse_click'
+  0011 [line None] CALL       A=4   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100811C ; func=R4 args=2 rets=2
+  0012 [line None] TEST       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000011A ; A=4 B=0 C=0
+  0013 [line None] JMP        A=0   B=256 C=4   Bx=131076 sBx=5       raw=0x80010016 ; target=19
+  0014 [line None] GETTABLE   A=4   B=0   C=259 Bx=259    sBx=-130812 raw=0x0040C106 ; R0, K[3]='player'
+  0015 [line None] SELF       A=4   B=4   C=260 Bx=2308   sBx=-128763 raw=0x0241010B ; R4, K[4]='play'
+  0016 [line None] LOADK      A=6   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014181 ; 'press'
+  0017 [line None] CALL       A=4   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180411C ; func=R4 args=3 rets=1
+  0018 [line None] JMP        A=0   B=256 C=8   Bx=131080 sBx=9       raw=0x80020016 ; target=28
+  0019 [line None] GETTABLE   A=4   B=0   C=259 Bx=259    sBx=-130812 raw=0x0040C106 ; R0, K[3]='player'
+  0020 [line None] SELF       A=4   B=4   C=260 Bx=2308   sBx=-128763 raw=0x0241010B ; R4, K[4]='play'
+  0021 [line None] LOADK      A=6   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018181 ; 'dragOver'
+  0022 [line None] CALL       A=4   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180411C ; func=R4 args=3 rets=1
+  0023 [line None] JMP        A=0   B=256 C=3   Bx=131075 sBx=4       raw=0x8000C016 ; target=28
+  0024 [line None] GETTABLE   A=4   B=0   C=259 Bx=259    sBx=-130812 raw=0x0040C106 ; R0, K[3]='player'
+  0025 [line None] SELF       A=4   B=4   C=260 Bx=2308   sBx=-128763 raw=0x0241010B ; R4, K[4]='play'
+  0026 [line None] LOADK      A=6   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C181 ; 'dragOut'
+  0027 [line None] CALL       A=4   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180411C ; func=R4 args=3 rets=1
+  0028 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0

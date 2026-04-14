@@ -1,0 +1,134 @@
+; file=LOGIC/MENUS/UTIL/FOREGROUND_CONTROLLER.LOL
+; lua_signature=\x1bLua
+; version=0x51
+; format=0x5F
+; endianness=little
+; int_size=4
+; size_t_size=4
+; instruction_size=4
+; number_size=8
+; integral_flag=0
+
+; ============================================================
+; PROTO LOGIC/MENUS/UTIL/FOREGROUND_CONTROLLER.LOL
+; source=None
+; linedefined=0 lastlinedefined=0
+; numparams=0 is_vararg=2 nups=0 maxstack=3
+; code=9 consts=5 protos=1 lineinfo=0 locvars=0 upvalues=0
+; constants:
+;   K[0] = 'module'
+;   K[1] = 'lube'
+;   K[2] = 'menu_logic'
+;   K[3] = 7.0
+;   K[4] = 'on_message'
+; instructions:
+0001 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'module'
+0002 [line None] VARARG     A=1   B=2   C=0   Bx=1024   sBx=-130047 raw=0x01000065 ; A=1 B=2 C=0
+0003 [line None] GETGLOBAL  A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004085 ; 'lube'
+0004 [line None] GETTABLE   A=2   B=2   C=258 Bx=1282   sBx=-129789 raw=0x01408086 ; R2, K[2]='menu_logic'
+0005 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0006 [line None] LOADK      A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C001 ; 7.0
+0007 [line None] CLOSURE    A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000064 ; proto[0]
+0008 [line None] SETGLOBAL  A=1   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010047 ; 'on_message'
+0009 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/UTIL/FOREGROUND_CONTROLLER.LOL.0
+  ; source=None
+  ; linedefined=5 lastlinedefined=55
+  ; numparams=3 is_vararg=0 nups=0 maxstack=8
+  ; code=71 consts=21 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'message'
+  ;   K[1] = 'set_values'
+  ;   K[2] = 'show_foreground'
+  ;   K[3] = 'enable_group'
+  ;   K[4] = 'id'
+  ;   K[5] = 'foreground_group'
+  ;   K[6] = 'send_group_message'
+  ;   K[7] = 'button_bar_group'
+  ;   K[8] = 'allow_update'
+  ;   K[9] = True
+  ;   K[10] = 'ember_sound_instance'
+  ;   K[11] = 'sound'
+  ;   K[12] = 'loop'
+  ;   K[13] = 'sounds'
+  ;   K[14] = 'embers'
+  ;   K[15] = False
+  ;   K[16] = 'disable_group'
+  ;   K[17] = 'stop'
+  ;   K[18] = None
+  ;   K[19] = 'hide_button_bar'
+  ;   K[20] = 'hide_group'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'message'
+  0002 [line None] GETTABLE   A=3   B=3   C=257 Bx=1793   sBx=-129278 raw=0x01C040C6 ; R3, K[1]='set_values'
+  0003 [line None] EQ         A=0   B=1   C=3   Bx=515    sBx=-130556 raw=0x0080C017 ; R1, R3
+  0004 [line None] JMP        A=0   B=256 C=65  Bx=131137 sBx=66      raw=0x80104016 ; target=71
+  0005 [line None] GETTABLE   A=3   B=2   C=258 Bx=1282   sBx=-129789 raw=0x014080C6 ; R2, K[2]='show_foreground'
+  0006 [line None] TEST       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000DA ; A=3 B=0 C=0
+  0007 [line None] JMP        A=0   B=256 C=20  Bx=131092 sBx=21      raw=0x80050016 ; target=29
+  0008 [line None] SELF       A=3   B=0   C=259 Bx=259    sBx=-130812 raw=0x0040C0CB ; R0, K[3]='enable_group'
+  0009 [line None] GETGLOBAL  A=5   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010145 ; 'id'
+  0010 [line None] GETTABLE   A=5   B=5   C=261 Bx=2821   sBx=-128250 raw=0x02C14146 ; R5, K[5]='foreground_group'
+  0011 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0012 [line None] SELF       A=3   B=0   C=262 Bx=262    sBx=-130809 raw=0x004180CB ; R0, K[6]='send_group_message'
+  0013 [line None] GETGLOBAL  A=5   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010145 ; 'id'
+  0014 [line None] GETTABLE   A=5   B=5   C=263 Bx=2823   sBx=-128248 raw=0x02C1C146 ; R5, K[7]='button_bar_group'
+  0015 [line None] GETGLOBAL  A=6   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000185 ; 'message'
+  0016 [line None] GETTABLE   A=6   B=6   C=257 Bx=3329   sBx=-127742 raw=0x03404186 ; R6, K[1]='set_values'
+  0017 [line None] NEWTABLE   A=7   B=0   C=1   Bx=1      sBx=-131070 raw=0x000041CA
+  0018 [line None] SETTABLE   A=7   B=264 C=265 Bx=135433 sBx=4362    raw=0x844241C9 ; K[8]='allow_update', K[9]=True
+  0019 [line None] CALL       A=3   B=5   C=1   Bx=2561   sBx=-128510 raw=0x028040DC ; func=R3 args=5 rets=1
+  0020 [line None] GETTABLE   A=3   B=0   C=266 Bx=266    sBx=-130805 raw=0x004280C6 ; R0, K[10]='ember_sound_instance'
+  0021 [line None] TEST       A=3   B=0   C=1   Bx=1      sBx=-131070 raw=0x000040DA ; A=3 B=0 C=1
+  0022 [line None] JMP        A=0   B=256 C=5   Bx=131077 sBx=6       raw=0x80014016 ; target=29
+  0023 [line None] GETGLOBAL  A=3   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C0C5 ; 'sound'
+  0024 [line None] SELF       A=3   B=3   C=268 Bx=1804   sBx=-129267 raw=0x01C300CB ; R3, K[12]='loop'
+  0025 [line None] GETGLOBAL  A=5   B=0   C=13  Bx=13     sBx=-131058 raw=0x00034145 ; 'sounds'
+  0026 [line None] GETTABLE   A=5   B=5   C=270 Bx=2830   sBx=-128241 raw=0x02C38146 ; R5, K[14]='embers'
+  0027 [line None] CALL       A=3   B=3   C=2   Bx=1538   sBx=-129533 raw=0x018080DC ; func=R3 args=3 rets=2
+  0028 [line None] SETTABLE   A=0   B=266 C=3   Bx=136195 sBx=5124    raw=0x8500C009 ; K[10]='ember_sound_instance', R3
+  0029 [line None] GETTABLE   A=3   B=2   C=258 Bx=1282   sBx=-129789 raw=0x014080C6 ; R2, K[2]='show_foreground'
+  0030 [line None] EQ         A=0   B=3   C=271 Bx=1807   sBx=-129264 raw=0x01C3C017 ; R3, K[15]=False
+  0031 [line None] JMP        A=0   B=256 C=19  Bx=131091 sBx=20      raw=0x8004C016 ; target=52
+  0032 [line None] SELF       A=3   B=0   C=272 Bx=272    sBx=-130799 raw=0x004400CB ; R0, K[16]='disable_group'
+  0033 [line None] GETGLOBAL  A=5   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010145 ; 'id'
+  0034 [line None] GETTABLE   A=5   B=5   C=261 Bx=2821   sBx=-128250 raw=0x02C14146 ; R5, K[5]='foreground_group'
+  0035 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0036 [line None] SELF       A=3   B=0   C=262 Bx=262    sBx=-130809 raw=0x004180CB ; R0, K[6]='send_group_message'
+  0037 [line None] GETGLOBAL  A=5   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010145 ; 'id'
+  0038 [line None] GETTABLE   A=5   B=5   C=263 Bx=2823   sBx=-128248 raw=0x02C1C146 ; R5, K[7]='button_bar_group'
+  0039 [line None] GETGLOBAL  A=6   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000185 ; 'message'
+  0040 [line None] GETTABLE   A=6   B=6   C=257 Bx=3329   sBx=-127742 raw=0x03404186 ; R6, K[1]='set_values'
+  0041 [line None] NEWTABLE   A=7   B=0   C=1   Bx=1      sBx=-131070 raw=0x000041CA
+  0042 [line None] SETTABLE   A=7   B=264 C=265 Bx=135433 sBx=4362    raw=0x844241C9 ; K[8]='allow_update', K[9]=True
+  0043 [line None] CALL       A=3   B=5   C=1   Bx=2561   sBx=-128510 raw=0x028040DC ; func=R3 args=5 rets=1
+  0044 [line None] GETTABLE   A=3   B=0   C=266 Bx=266    sBx=-130805 raw=0x004280C6 ; R0, K[10]='ember_sound_instance'
+  0045 [line None] TEST       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000DA ; A=3 B=0 C=0
+  0046 [line None] JMP        A=0   B=256 C=4   Bx=131076 sBx=5       raw=0x80010016 ; target=52
+  0047 [line None] GETGLOBAL  A=3   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C0C5 ; 'sound'
+  0048 [line None] SELF       A=3   B=3   C=273 Bx=1809   sBx=-129262 raw=0x01C440CB ; R3, K[17]='stop'
+  0049 [line None] GETTABLE   A=5   B=0   C=266 Bx=266    sBx=-130805 raw=0x00428146 ; R0, K[10]='ember_sound_instance'
+  0050 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0051 [line None] SETTABLE   A=0   B=266 C=274 Bx=136466 sBx=5395    raw=0x85448009 ; K[10]='ember_sound_instance', K[18]=None
+  0052 [line None] GETTABLE   A=3   B=2   C=275 Bx=1299   sBx=-129772 raw=0x0144C0C6 ; R2, K[19]='hide_button_bar'
+  0053 [line None] TEST       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000DA ; A=3 B=0 C=0
+  0054 [line None] JMP        A=0   B=256 C=15  Bx=131087 sBx=16      raw=0x8003C016 ; target=71
+  0055 [line None] SELF       A=3   B=0   C=262 Bx=262    sBx=-130809 raw=0x004180CB ; R0, K[6]='send_group_message'
+  0056 [line None] GETGLOBAL  A=5   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010145 ; 'id'
+  0057 [line None] GETTABLE   A=5   B=5   C=263 Bx=2823   sBx=-128248 raw=0x02C1C146 ; R5, K[7]='button_bar_group'
+  0058 [line None] GETGLOBAL  A=6   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000185 ; 'message'
+  0059 [line None] GETTABLE   A=6   B=6   C=257 Bx=3329   sBx=-127742 raw=0x03404186 ; R6, K[1]='set_values'
+  0060 [line None] NEWTABLE   A=7   B=0   C=1   Bx=1      sBx=-131070 raw=0x000041CA
+  0061 [line None] SETTABLE   A=7   B=264 C=271 Bx=135439 sBx=4368    raw=0x8443C1C9 ; K[8]='allow_update', K[15]=False
+  0062 [line None] CALL       A=3   B=5   C=1   Bx=2561   sBx=-128510 raw=0x028040DC ; func=R3 args=5 rets=1
+  0063 [line None] SELF       A=3   B=0   C=272 Bx=272    sBx=-130799 raw=0x004400CB ; R0, K[16]='disable_group'
+  0064 [line None] GETGLOBAL  A=5   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010145 ; 'id'
+  0065 [line None] GETTABLE   A=5   B=5   C=263 Bx=2823   sBx=-128248 raw=0x02C1C146 ; R5, K[7]='button_bar_group'
+  0066 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0067 [line None] SELF       A=3   B=0   C=276 Bx=276    sBx=-130795 raw=0x004500CB ; R0, K[20]='hide_group'
+  0068 [line None] GETGLOBAL  A=5   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010145 ; 'id'
+  0069 [line None] GETTABLE   A=5   B=5   C=263 Bx=2823   sBx=-128248 raw=0x02C1C146 ; R5, K[7]='button_bar_group'
+  0070 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0071 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0

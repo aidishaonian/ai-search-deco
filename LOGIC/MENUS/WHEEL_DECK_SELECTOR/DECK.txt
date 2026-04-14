@@ -1,0 +1,63 @@
+; file=LOGIC/MENUS/WHEEL_DECK_SELECTOR/DECK.LOL
+; lua_signature=\x1bLua
+; version=0x51
+; format=0x5F
+; endianness=little
+; int_size=4
+; size_t_size=4
+; instruction_size=4
+; number_size=8
+; integral_flag=0
+
+; ============================================================
+; PROTO LOGIC/MENUS/WHEEL_DECK_SELECTOR/DECK.LOL
+; source=None
+; linedefined=0 lastlinedefined=0
+; numparams=0 is_vararg=2 nups=0 maxstack=7
+; code=31 consts=13 protos=0 lineinfo=0 locvars=0 upvalues=0
+; constants:
+;   K[0] = 'module'
+;   K[1] = 'lube'
+;   K[2] = 'using_layout'
+;   K[3] = 'menus.wheel_deck_selector.deck_layout'
+;   K[4] = 'menu_logic'
+;   K[5] = 'require'
+;   K[6] = 'menus.wheel_deck_selector.deck_logic'
+;   K[7] = 'on_push'
+;   K[8] = 'on_pop'
+;   K[9] = 'on_update'
+;   K[10] = 'on_message'
+;   K[11] = 'on_event'
+;   K[12] = 'pairs'
+; instructions:
+0001 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'module'
+0002 [line None] VARARG     A=1   B=2   C=0   Bx=1024   sBx=-130047 raw=0x01000065 ; A=1 B=2 C=0
+0003 [line None] GETGLOBAL  A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004085 ; 'lube'
+0004 [line None] GETTABLE   A=2   B=2   C=258 Bx=1282   sBx=-129789 raw=0x01408086 ; R2, K[2]='using_layout'
+0005 [line None] LOADK      A=3   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C0C1 ; 'menus.wheel_deck_selector.deck_layout'
+0006 [line None] CALL       A=2   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100809C ; func=R2 args=2 rets=2
+0007 [line None] GETGLOBAL  A=3   B=0   C=1   Bx=1      sBx=-131070 raw=0x000040C5 ; 'lube'
+0008 [line None] GETTABLE   A=3   B=3   C=260 Bx=1796   sBx=-129275 raw=0x01C100C6 ; R3, K[4]='menu_logic'
+0009 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0010 [line None] GETGLOBAL  A=0   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014005 ; 'require'
+0011 [line None] LOADK      A=1   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018041 ; 'menus.wheel_deck_selector.deck_logic'
+0012 [line None] CALL       A=0   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100801C ; func=R0 args=2 rets=2
+0013 [line None] GETTABLE   A=1   B=0   C=263 Bx=263    sBx=-130808 raw=0x0041C046 ; R0, K[7]='on_push'
+0014 [line None] SETGLOBAL  A=1   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C047 ; 'on_push'
+0015 [line None] GETTABLE   A=1   B=0   C=264 Bx=264    sBx=-130807 raw=0x00420046 ; R0, K[8]='on_pop'
+0016 [line None] SETGLOBAL  A=1   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020047 ; 'on_pop'
+0017 [line None] GETTABLE   A=1   B=0   C=265 Bx=265    sBx=-130806 raw=0x00424046 ; R0, K[9]='on_update'
+0018 [line None] SETGLOBAL  A=1   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024047 ; 'on_update'
+0019 [line None] GETTABLE   A=1   B=0   C=266 Bx=266    sBx=-130805 raw=0x00428046 ; R0, K[10]='on_message'
+0020 [line None] SETGLOBAL  A=1   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028047 ; 'on_message'
+0021 [line None] NEWTABLE   A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000004A
+0022 [line None] SETGLOBAL  A=1   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C047 ; 'on_event'
+0023 [line None] GETGLOBAL  A=1   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030045 ; 'pairs'
+0024 [line None] GETTABLE   A=2   B=0   C=267 Bx=267    sBx=-130804 raw=0x0042C086 ; R0, K[11]='on_event'
+0025 [line None] CALL       A=1   B=2   C=4   Bx=1028   sBx=-130043 raw=0x0101005C ; func=R1 args=2 rets=4
+0026 [line None] JMP        A=0   B=256 C=1   Bx=131073 sBx=2       raw=0x80004016 ; target=29
+0027 [line None] GETGLOBAL  A=6   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C185 ; 'on_event'
+0028 [line None] SETTABLE   A=6   B=4   C=5   Bx=2053   sBx=-129018 raw=0x02014189 ; R4, R5
+0029 [line None] TFORLOOP   A=1   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008061 ; A=1 B=0 C=2
+0030 [line None] JMP        A=0   B=255 C=507 Bx=131067 sBx=-4      raw=0x7FFEC016 ; target=27
+0031 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0

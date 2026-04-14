@@ -1,0 +1,239 @@
+; file=DEFINITIONS/LUBE/ITEM/SELECTION_BOX.LOL
+; lua_signature=\x1bLua
+; version=0x51
+; format=0x5F
+; endianness=little
+; int_size=4
+; size_t_size=4
+; instruction_size=4
+; number_size=8
+; integral_flag=0
+
+; ============================================================
+; PROTO DEFINITIONS/LUBE/ITEM/SELECTION_BOX.LOL
+; source=None
+; linedefined=0 lastlinedefined=0
+; numparams=0 is_vararg=2 nups=0 maxstack=3
+; code=20 consts=10 protos=7 lineinfo=0 locvars=0 upvalues=0
+; constants:
+;   K[0] = 'module'
+;   K[1] = 'lube'
+;   K[2] = 'seeall'
+;   K[3] = 'defaults'
+;   K[4] = 'initialise'
+;   K[5] = 'on_refresh'
+;   K[6] = 'on_pop'
+;   K[7] = 'on_push'
+;   K[8] = 'on_subpanemenu_item_event'
+;   K[9] = 'on_message'
+; instructions:
+0001 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'module'
+0002 [line None] VARARG     A=1   B=2   C=0   Bx=1024   sBx=-130047 raw=0x01000065 ; A=1 B=2 C=0
+0003 [line None] GETGLOBAL  A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004085 ; 'lube'
+0004 [line None] GETTABLE   A=2   B=2   C=258 Bx=1282   sBx=-129789 raw=0x01408086 ; R2, K[2]='seeall'
+0005 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0006 [line None] CLOSURE    A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000024 ; proto[0]
+0007 [line None] SETGLOBAL  A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C007 ; 'defaults'
+0008 [line None] CLOSURE    A=0   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004024 ; proto[1]
+0009 [line None] SETGLOBAL  A=0   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010007 ; 'initialise'
+0010 [line None] CLOSURE    A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008024 ; proto[2]
+0011 [line None] SETGLOBAL  A=0   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014007 ; 'on_refresh'
+0012 [line None] CLOSURE    A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C024 ; proto[3]
+0013 [line None] SETGLOBAL  A=0   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018007 ; 'on_pop'
+0014 [line None] CLOSURE    A=0   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010024 ; proto[4]
+0015 [line None] SETGLOBAL  A=0   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C007 ; 'on_push'
+0016 [line None] CLOSURE    A=0   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014024 ; proto[5]
+0017 [line None] SETGLOBAL  A=0   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020007 ; 'on_subpanemenu_item_event'
+0018 [line None] CLOSURE    A=0   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018024 ; proto[6]
+0019 [line None] SETGLOBAL  A=0   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024007 ; 'on_message'
+0020 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/SELECTION_BOX.LOL.0
+  ; source=None
+  ; linedefined=3 lastlinedefined=11
+  ; numparams=1 is_vararg=0 nups=0 maxstack=3
+  ; code=12 consts=10 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'w'
+  ;   K[1] = 400.0
+  ;   K[2] = 'h'
+  ;   K[3] = 'is_selectable'
+  ;   K[4] = True
+  ;   K[5] = 'selection_style'
+  ;   K[6] = 'lube.menu.list'
+  ;   K[7] = 'registration'
+  ;   K[8] = 'anchor'
+  ;   K[9] = 'centre'
+  ; instructions:
+  0001 [line None] TESTSET    A=1   B=0   C=1   Bx=1      sBx=-131070 raw=0x0000405B ; A=1 B=0 C=1
+  0002 [line None] JMP        A=0   B=256 C=0   Bx=131072 sBx=1       raw=0x80000016 ; target=4
+  0003 [line None] NEWTABLE   A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000004A
+  0004 [line None] SETTABLE   A=1   B=256 C=257 Bx=131329 sBx=258     raw=0x80404049 ; K[0]='w', K[1]=400.0
+  0005 [line None] SETTABLE   A=1   B=258 C=257 Bx=132353 sBx=1282    raw=0x81404049 ; K[2]='h', K[1]=400.0
+  0006 [line None] SETTABLE   A=1   B=259 C=260 Bx=132868 sBx=1797    raw=0x81C10049 ; K[3]='is_selectable', K[4]=True
+  0007 [line None] SETTABLE   A=1   B=261 C=262 Bx=133894 sBx=2823    raw=0x82C18049 ; K[5]='selection_style', K[6]='lube.menu.list'
+  0008 [line None] GETGLOBAL  A=2   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020085 ; 'anchor'
+  0009 [line None] GETTABLE   A=2   B=2   C=265 Bx=1289   sBx=-129782 raw=0x01424086 ; R2, K[9]='centre'
+  0010 [line None] SETTABLE   A=1   B=263 C=2   Bx=134658 sBx=3587    raw=0x83808049 ; K[7]='registration', R2
+  0011 [line None] RETURN     A=1   B=2   C=0   Bx=1024   sBx=-130047 raw=0x0100005E ; A=1 B=2 C=0
+  0012 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/SELECTION_BOX.LOL.1
+  ; source=None
+  ; linedefined=13 lastlinedefined=29
+  ; numparams=3 is_vararg=0 nups=0 maxstack=11
+  ; code=48 consts=20 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'get_size'
+  ;   K[1] = 'pane'
+  ;   K[2] = 'create_menu_pane'
+  ;   K[3] = 'set_size'
+  ;   K[4] = 'set_parent_input_notify'
+  ;   K[5] = 'set_origin'
+  ;   K[6] = 2.0
+  ;   K[7] = 'require'
+  ;   K[8] = 'selection_style'
+  ;   K[9] = 'defaults'
+  ;   K[10] = 'lube'
+  ;   K[11] = 'parmcopy'
+  ;   K[12] = 'layout'
+  ;   K[13] = 'on_item_event'
+  ;   K[14] = 'on_subpanemenu_item_event'
+  ;   K[15] = 'sub_menu'
+  ;   K[16] = 'ui'
+  ;   K[17] = 'create_anonymous_menu'
+  ;   K[18] = 'set_menu'
+  ;   K[19] = 'set_parent'
+  ; instructions:
+  0001 [line None] SELF       A=3   B=0   C=256 Bx=256    sBx=-130815 raw=0x004000CB ; R0, K[0]='get_size'
+  0002 [line None] CALL       A=3   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C0DC ; func=R3 args=2 rets=3
+  0003 [line None] SELF       A=5   B=0   C=258 Bx=258    sBx=-130813 raw=0x0040814B ; R0, K[2]='create_menu_pane'
+  0004 [line None] CALL       A=5   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100815C ; func=R5 args=2 rets=2
+  0005 [line None] SETTABLE   A=0   B=257 C=5   Bx=131589 sBx=518     raw=0x80814009 ; K[1]='pane', R5
+  0006 [line None] GETTABLE   A=5   B=0   C=257 Bx=257    sBx=-130814 raw=0x00404146 ; R0, K[1]='pane'
+  0007 [line None] SELF       A=5   B=5   C=259 Bx=2819   sBx=-128252 raw=0x02C0C14B ; R5, K[3]='set_size'
+  0008 [line None] MOVE       A=7   B=3   C=0   Bx=1536   sBx=-129535 raw=0x018001C0 ; A=7 B=3 C=0
+  0009 [line None] MOVE       A=8   B=4   C=0   Bx=2048   sBx=-129023 raw=0x02000200 ; A=8 B=4 C=0
+  0010 [line None] CALL       A=5   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200415C ; func=R5 args=4 rets=1
+  0011 [line None] GETTABLE   A=5   B=0   C=257 Bx=257    sBx=-130814 raw=0x00404146 ; R0, K[1]='pane'
+  0012 [line None] SELF       A=5   B=5   C=260 Bx=2820   sBx=-128251 raw=0x02C1014B ; R5, K[4]='set_parent_input_notify'
+  0013 [line None] LOADBOOL   A=7   B=1   C=0   Bx=512    sBx=-130559 raw=0x008001C2 ; set R7=True skip_next=0
+  0014 [line None] CALL       A=5   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180415C ; func=R5 args=3 rets=1
+  0015 [line None] GETTABLE   A=5   B=0   C=257 Bx=257    sBx=-130814 raw=0x00404146 ; R0, K[1]='pane'
+  0016 [line None] SELF       A=5   B=5   C=261 Bx=2821   sBx=-128250 raw=0x02C1414B ; R5, K[5]='set_origin'
+  0017 [line None] UNM        A=7   B=3   C=0   Bx=1536   sBx=-129535 raw=0x018001D2 ; A=7 B=3 C=0
+  0018 [line None] DIV        A=7   B=7   C=262 Bx=3846   sBx=-127225 raw=0x03C181CF ; R7, K[6]=2.0
+  0019 [line None] UNM        A=8   B=4   C=0   Bx=2048   sBx=-129023 raw=0x02000212 ; A=8 B=4 C=0
+  0020 [line None] DIV        A=8   B=8   C=262 Bx=4358   sBx=-126713 raw=0x0441820F ; R8, K[6]=2.0
+  0021 [line None] CALL       A=5   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200415C ; func=R5 args=4 rets=1
+  0022 [line None] GETGLOBAL  A=5   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C145 ; 'require'
+  0023 [line None] GETTABLE   A=6   B=2   C=264 Bx=1288   sBx=-129783 raw=0x01420186 ; R2, K[8]='selection_style'
+  0024 [line None] CALL       A=5   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100815C ; func=R5 args=2 rets=2
+  0025 [line None] GETTABLE   A=6   B=5   C=265 Bx=2825   sBx=-128246 raw=0x02C24186 ; R5, K[9]='defaults'
+  0026 [line None] CALL       A=6   B=1   C=2   Bx=514    sBx=-130557 raw=0x0080819C ; func=R6 args=1 rets=2
+  0027 [line None] GETGLOBAL  A=7   B=0   C=10  Bx=10     sBx=-131061 raw=0x000281C5 ; 'lube'
+  0028 [line None] GETTABLE   A=7   B=7   C=267 Bx=3851   sBx=-127220 raw=0x03C2C1C6 ; R7, K[11]='parmcopy'
+  0029 [line None] GETTABLE   A=8   B=2   C=268 Bx=1292   sBx=-129779 raw=0x01430206 ; R2, K[12]='layout'
+  0030 [line None] MOVE       A=9   B=6   C=0   Bx=3072   sBx=-127999 raw=0x03000240 ; A=9 B=6 C=0
+  0031 [line None] CALL       A=7   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018041DC ; func=R7 args=3 rets=1
+  0032 [line None] GETGLOBAL  A=7   B=0   C=14  Bx=14     sBx=-131057 raw=0x000381C5 ; 'on_subpanemenu_item_event'
+  0033 [line None] SETTABLE   A=6   B=269 C=7   Bx=137735 sBx=6664    raw=0x8681C189 ; K[13]='on_item_event', R7
+  0034 [line None] GETGLOBAL  A=7   B=0   C=16  Bx=16     sBx=-131055 raw=0x000401C5 ; 'ui'
+  0035 [line None] SELF       A=7   B=7   C=273 Bx=3857   sBx=-127214 raw=0x03C441CB ; R7, K[17]='create_anonymous_menu'
+  0036 [line None] GETTABLE   A=9   B=2   C=264 Bx=1288   sBx=-129783 raw=0x01420246 ; R2, K[8]='selection_style'
+  0037 [line None] MOVE       A=10  B=6   C=0   Bx=3072   sBx=-127999 raw=0x03000280 ; A=10 B=6 C=0
+  0038 [line None] CALL       A=7   B=4   C=2   Bx=2050   sBx=-129021 raw=0x020081DC ; func=R7 args=4 rets=2
+  0039 [line None] SETTABLE   A=0   B=271 C=7   Bx=138759 sBx=7688    raw=0x8781C009 ; K[15]='sub_menu', R7
+  0040 [line None] GETTABLE   A=7   B=0   C=257 Bx=257    sBx=-130814 raw=0x004041C6 ; R0, K[1]='pane'
+  0041 [line None] SELF       A=7   B=7   C=274 Bx=3858   sBx=-127213 raw=0x03C481CB ; R7, K[18]='set_menu'
+  0042 [line None] GETTABLE   A=9   B=0   C=271 Bx=271    sBx=-130800 raw=0x0043C246 ; R0, K[15]='sub_menu'
+  0043 [line None] CALL       A=7   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018041DC ; func=R7 args=3 rets=1
+  0044 [line None] GETTABLE   A=7   B=0   C=271 Bx=271    sBx=-130800 raw=0x0043C1C6 ; R0, K[15]='sub_menu'
+  0045 [line None] SELF       A=7   B=7   C=275 Bx=3859   sBx=-127212 raw=0x03C4C1CB ; R7, K[19]='set_parent'
+  0046 [line None] MOVE       A=9   B=1   C=0   Bx=512    sBx=-130559 raw=0x00800240 ; A=9 B=1 C=0
+  0047 [line None] CALL       A=7   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018041DC ; func=R7 args=3 rets=1
+  0048 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/SELECTION_BOX.LOL.2
+  ; source=None
+  ; linedefined=31 lastlinedefined=33
+  ; numparams=2 is_vararg=0 nups=0 maxstack=4
+  ; code=4 consts=2 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'sub_menu'
+  ;   K[1] = 'refresh'
+  ; instructions:
+  0001 [line None] GETTABLE   A=2   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400086 ; R0, K[0]='sub_menu'
+  0002 [line None] SELF       A=2   B=2   C=257 Bx=1281   sBx=-129790 raw=0x0140408B ; R2, K[1]='refresh'
+  0003 [line None] CALL       A=2   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100409C ; func=R2 args=2 rets=1
+  0004 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/SELECTION_BOX.LOL.3
+  ; source=None
+  ; linedefined=35 lastlinedefined=37
+  ; numparams=2 is_vararg=0 nups=0 maxstack=4
+  ; code=4 consts=2 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'pane'
+  ;   K[1] = 'do_pop'
+  ; instructions:
+  0001 [line None] GETTABLE   A=2   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400086 ; R0, K[0]='pane'
+  0002 [line None] SELF       A=2   B=2   C=257 Bx=1281   sBx=-129790 raw=0x0140408B ; R2, K[1]='do_pop'
+  0003 [line None] CALL       A=2   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100409C ; func=R2 args=2 rets=1
+  0004 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/SELECTION_BOX.LOL.4
+  ; source=None
+  ; linedefined=39 lastlinedefined=41
+  ; numparams=2 is_vararg=0 nups=0 maxstack=4
+  ; code=4 consts=2 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'pane'
+  ;   K[1] = 'do_push'
+  ; instructions:
+  0001 [line None] GETTABLE   A=2   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400086 ; R0, K[0]='pane'
+  0002 [line None] SELF       A=2   B=2   C=257 Bx=1281   sBx=-129790 raw=0x0140408B ; R2, K[1]='do_push'
+  0003 [line None] CALL       A=2   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100409C ; func=R2 args=2 rets=1
+  0004 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/SELECTION_BOX.LOL.5
+  ; source=None
+  ; linedefined=43 lastlinedefined=48
+  ; numparams=3 is_vararg=0 nups=0 maxstack=8
+  ; code=9 consts=2 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'get_parent'
+  ;   K[1] = 'item_event'
+  ; instructions:
+  0001 [line None] SELF       A=3   B=0   C=256 Bx=256    sBx=-130815 raw=0x004000CB ; R0, K[0]='get_parent'
+  0002 [line None] CALL       A=3   B=2   C=2   Bx=1026   sBx=-130045 raw=0x010080DC ; func=R3 args=2 rets=2
+  0003 [line None] TEST       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000DA ; A=3 B=0 C=0
+  0004 [line None] JMP        A=0   B=256 C=3   Bx=131075 sBx=4       raw=0x8000C016 ; target=9
+  0005 [line None] SELF       A=4   B=3   C=257 Bx=1793   sBx=-129278 raw=0x01C0410B ; R3, K[1]='item_event'
+  0006 [line None] MOVE       A=6   B=1   C=0   Bx=512    sBx=-130559 raw=0x00800180 ; A=6 B=1 C=0
+  0007 [line None] MOVE       A=7   B=2   C=0   Bx=1024   sBx=-130047 raw=0x010001C0 ; A=7 B=2 C=0
+  0008 [line None] CALL       A=4   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200411C ; func=R4 args=4 rets=1
+  0009 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/SELECTION_BOX.LOL.6
+  ; source=None
+  ; linedefined=50 lastlinedefined=52
+  ; numparams=4 is_vararg=0 nups=0 maxstack=8
+  ; code=6 consts=2 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'sub_menu'
+  ;   K[1] = 'send_message'
+  ; instructions:
+  0001 [line None] GETTABLE   A=4   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400106 ; R0, K[0]='sub_menu'
+  0002 [line None] SELF       A=4   B=4   C=257 Bx=2305   sBx=-128766 raw=0x0240410B ; R4, K[1]='send_message'
+  0003 [line None] MOVE       A=6   B=2   C=0   Bx=1024   sBx=-130047 raw=0x01000180 ; A=6 B=2 C=0
+  0004 [line None] MOVE       A=7   B=3   C=0   Bx=1536   sBx=-129535 raw=0x018001C0 ; A=7 B=3 C=0
+  0005 [line None] CALL       A=4   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200411C ; func=R4 args=4 rets=1
+  0006 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
