@@ -1,0 +1,211 @@
+; file=DEFINITIONS/LUBE/SYSTEM/CONTROL_LAYER.LOL
+; lua_signature=\x1bLua
+; version=0x51
+; format=0x5F
+; endianness=little
+; int_size=4
+; size_t_size=4
+; instruction_size=4
+; number_size=8
+; integral_flag=0
+
+; ============================================================
+; PROTO DEFINITIONS/LUBE/SYSTEM/CONTROL_LAYER.LOL
+; source=None
+; linedefined=0 lastlinedefined=0
+; numparams=0 is_vararg=2 nups=0 maxstack=3
+; code=16 consts=8 protos=5 lineinfo=0 locvars=0 upvalues=0
+; constants:
+;   K[0] = 'module'
+;   K[1] = 'package'
+;   K[2] = 'seeall'
+;   K[3] = 'defaults'
+;   K[4] = 'initialise'
+;   K[5] = 'on_update'
+;   K[6] = 'on_pop'
+;   K[7] = 'on_message'
+; instructions:
+0001 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'module'
+0002 [line None] VARARG     A=1   B=2   C=0   Bx=1024   sBx=-130047 raw=0x01000065 ; A=1 B=2 C=0
+0003 [line None] GETGLOBAL  A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004085 ; 'package'
+0004 [line None] GETTABLE   A=2   B=2   C=258 Bx=1282   sBx=-129789 raw=0x01408086 ; R2, K[2]='seeall'
+0005 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0006 [line None] CLOSURE    A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000024 ; proto[0]
+0007 [line None] SETGLOBAL  A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C007 ; 'defaults'
+0008 [line None] CLOSURE    A=0   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004024 ; proto[1]
+0009 [line None] SETGLOBAL  A=0   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010007 ; 'initialise'
+0010 [line None] CLOSURE    A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008024 ; proto[2]
+0011 [line None] SETGLOBAL  A=0   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014007 ; 'on_update'
+0012 [line None] CLOSURE    A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C024 ; proto[3]
+0013 [line None] SETGLOBAL  A=0   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018007 ; 'on_pop'
+0014 [line None] CLOSURE    A=0   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010024 ; proto[4]
+0015 [line None] SETGLOBAL  A=0   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C007 ; 'on_message'
+0016 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/SYSTEM/CONTROL_LAYER.LOL.0
+  ; source=None
+  ; linedefined=3 lastlinedefined=4
+  ; numparams=1 is_vararg=0 nups=0 maxstack=2
+  ; code=1 consts=0 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; instructions:
+  0001 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/SYSTEM/CONTROL_LAYER.LOL.1
+  ; source=None
+  ; linedefined=6 lastlinedefined=20
+  ; numparams=3 is_vararg=0 nups=0 maxstack=7
+  ; code=20 consts=10 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'timeline'
+  ;   K[1] = 'raise_error'
+  ;   K[2] = "Control layer 'timeline' not set."
+  ;   K[3] = 'hide'
+  ;   K[4] = 'timeline_fn'
+  ;   K[5] = 'co'
+  ;   K[6] = None
+  ;   K[7] = 'set_size'
+  ;   K[8] = 0.0
+  ;   K[9] = 'set_position'
+  ; instructions:
+  0001 [line None] GETTABLE   A=3   B=2   C=256 Bx=1280   sBx=-129791 raw=0x014000C6 ; R2, K[0]='timeline'
+  0002 [line None] TEST       A=3   B=0   C=1   Bx=1      sBx=-131070 raw=0x000040DA ; A=3 B=0 C=1
+  0003 [line None] JMP        A=0   B=256 C=2   Bx=131074 sBx=3       raw=0x80008016 ; target=7
+  0004 [line None] GETGLOBAL  A=3   B=0   C=1   Bx=1      sBx=-131070 raw=0x000040C5 ; 'raise_error'
+  0005 [line None] LOADK      A=4   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008101 ; "Control layer 'timeline' not set."
+  0006 [line None] CALL       A=3   B=2   C=1   Bx=1025   sBx=-130046 raw=0x010040DC ; func=R3 args=2 rets=1
+  0007 [line None] SELF       A=3   B=0   C=259 Bx=259    sBx=-130812 raw=0x0040C0CB ; R0, K[3]='hide'
+  0008 [line None] CALL       A=3   B=2   C=1   Bx=1025   sBx=-130046 raw=0x010040DC ; func=R3 args=2 rets=1
+  0009 [line None] GETTABLE   A=3   B=2   C=256 Bx=1280   sBx=-129791 raw=0x014000C6 ; R2, K[0]='timeline'
+  0010 [line None] SETTABLE   A=0   B=260 C=3   Bx=133123 sBx=2052    raw=0x8200C009 ; K[4]='timeline_fn', R3
+  0011 [line None] SETTABLE   A=0   B=261 C=262 Bx=133894 sBx=2823    raw=0x82C18009 ; K[5]='co', K[6]=None
+  0012 [line None] SELF       A=3   B=0   C=263 Bx=263    sBx=-130808 raw=0x0041C0CB ; R0, K[7]='set_size'
+  0013 [line None] LOADK      A=5   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020141 ; 0.0
+  0014 [line None] LOADK      A=6   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020181 ; 0.0
+  0015 [line None] CALL       A=3   B=4   C=1   Bx=2049   sBx=-129022 raw=0x020040DC ; func=R3 args=4 rets=1
+  0016 [line None] SELF       A=3   B=0   C=265 Bx=265    sBx=-130806 raw=0x004240CB ; R0, K[9]='set_position'
+  0017 [line None] LOADK      A=5   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020141 ; 0.0
+  0018 [line None] LOADK      A=6   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020181 ; 0.0
+  0019 [line None] CALL       A=3   B=4   C=1   Bx=2049   sBx=-129022 raw=0x020040DC ; func=R3 args=4 rets=1
+  0020 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/SYSTEM/CONTROL_LAYER.LOL.2
+  ; source=None
+  ; linedefined=22 lastlinedefined=36
+  ; numparams=2 is_vararg=0 nups=0 maxstack=8
+  ; code=23 consts=8 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'co'
+  ;   K[1] = 'coroutine'
+  ;   K[2] = 'resume'
+  ;   K[3] = True
+  ;   K[4] = None
+  ;   K[5] = False
+  ;   K[6] = 'raise_error'
+  ;   K[7] = 'Animation Layer Coroutine '
+  ; instructions:
+  0001 [line None] GETTABLE   A=2   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400086 ; R0, K[0]='co'
+  0002 [line None] GETTABLE   A=3   B=0   C=256 Bx=256    sBx=-130815 raw=0x004000C6 ; R0, K[0]='co'
+  0003 [line None] TEST       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000DA ; A=3 B=0 C=0
+  0004 [line None] JMP        A=0   B=256 C=17  Bx=131089 sBx=18      raw=0x80044016 ; target=23
+  0005 [line None] GETGLOBAL  A=3   B=0   C=1   Bx=1      sBx=-131070 raw=0x000040C5 ; 'coroutine'
+  0006 [line None] GETTABLE   A=3   B=3   C=258 Bx=1794   sBx=-129277 raw=0x01C080C6 ; R3, K[2]='resume'
+  0007 [line None] GETTABLE   A=4   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400106 ; R0, K[0]='co'
+  0008 [line None] CALL       A=3   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C0DC ; func=R3 args=2 rets=3
+  0009 [line None] EQ         A=0   B=4   C=259 Bx=2307   sBx=-128764 raw=0x0240C017 ; R4, K[3]=True
+  0010 [line None] JMP        A=0   B=256 C=1   Bx=131073 sBx=2       raw=0x80004016 ; target=13
+  0011 [line None] SETTABLE   A=0   B=256 C=260 Bx=131332 sBx=261     raw=0x80410009 ; K[0]='co', K[4]=None
+  0012 [line None] JMP        A=0   B=256 C=9   Bx=131081 sBx=10      raw=0x80024016 ; target=23
+  0013 [line None] EQ         A=0   B=3   C=261 Bx=1797   sBx=-129274 raw=0x01C14017 ; R3, K[5]=False
+  0014 [line None] JMP        A=0   B=256 C=7   Bx=131079 sBx=8       raw=0x8001C016 ; target=23
+  0015 [line None] SETTABLE   A=0   B=256 C=260 Bx=131332 sBx=261     raw=0x80410009 ; K[0]='co', K[4]=None
+  0016 [line None] EQ         A=1   B=4   C=259 Bx=2307   sBx=-128764 raw=0x0240C057 ; R4, K[3]=True
+  0017 [line None] JMP        A=0   B=256 C=4   Bx=131076 sBx=5       raw=0x80010016 ; target=23
+  0018 [line None] GETGLOBAL  A=5   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018145 ; 'raise_error'
+  0019 [line None] LOADK      A=6   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C181 ; 'Animation Layer Coroutine '
+  0020 [line None] MOVE       A=7   B=4   C=0   Bx=2048   sBx=-129023 raw=0x020001C0 ; A=7 B=4 C=0
+  0021 [line None] CONCAT     A=6   B=6   C=7   Bx=3079   sBx=-127992 raw=0x0301C195
+  0022 [line None] CALL       A=5   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100415C ; func=R5 args=2 rets=1
+  0023 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/SYSTEM/CONTROL_LAYER.LOL.3
+  ; source=None
+  ; linedefined=38 lastlinedefined=42
+  ; numparams=2 is_vararg=0 nups=0 maxstack=2
+  ; code=2 consts=2 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'co'
+  ;   K[1] = None
+  ; instructions:
+  0001 [line None] SETTABLE   A=0   B=256 C=257 Bx=131329 sBx=258     raw=0x80404009 ; K[0]='co', K[1]=None
+  0002 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/SYSTEM/CONTROL_LAYER.LOL.4
+  ; source=None
+  ; linedefined=44 lastlinedefined=63
+  ; numparams=4 is_vararg=0 nups=0 maxstack=6
+  ; code=28 consts=8 protos=1 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'message'
+  ;   K[1] = 'start'
+  ;   K[2] = 'co'
+  ;   K[3] = 'coroutine'
+  ;   K[4] = 'create'
+  ;   K[5] = 'status'
+  ;   K[6] = 'stop'
+  ;   K[7] = None
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000105 ; 'message'
+  0002 [line None] GETTABLE   A=4   B=4   C=257 Bx=2305   sBx=-128766 raw=0x02404106 ; R4, K[1]='start'
+  0003 [line None] EQ         A=0   B=2   C=4   Bx=1028   sBx=-130043 raw=0x01010017 ; R2, R4
+  0004 [line None] JMP        A=0   B=256 C=8   Bx=131080 sBx=9       raw=0x80020016 ; target=14
+  0005 [line None] GETGLOBAL  A=4   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C105 ; 'coroutine'
+  0006 [line None] GETTABLE   A=4   B=4   C=260 Bx=2308   sBx=-128763 raw=0x02410106 ; R4, K[4]='create'
+  0007 [line None] CLOSURE    A=5   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000164 ; proto[0]
+  0008 [line None] MOVE       A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000000 ; A=0 B=0 C=0
+  0009 [line None] MOVE       A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x00800000 ; A=0 B=1 C=0
+  0010 [line None] MOVE       A=0   B=3   C=0   Bx=1536   sBx=-129535 raw=0x01800000 ; A=0 B=3 C=0
+  0011 [line None] CALL       A=4   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100811C ; func=R4 args=2 rets=2
+  0012 [line None] SETTABLE   A=0   B=258 C=4   Bx=132100 sBx=1029    raw=0x81010009 ; K[2]='co', R4
+  0013 [line None] JMP        A=0   B=256 C=8   Bx=131080 sBx=9       raw=0x80020016 ; target=23
+  0014 [line None] GETGLOBAL  A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000105 ; 'message'
+  0015 [line None] GETTABLE   A=4   B=4   C=261 Bx=2309   sBx=-128762 raw=0x02414106 ; R4, K[5]='status'
+  0016 [line None] EQ         A=0   B=2   C=4   Bx=1028   sBx=-130043 raw=0x01010017 ; R2, R4
+  0017 [line None] JMP        A=0   B=256 C=4   Bx=131076 sBx=5       raw=0x80010016 ; target=23
+  0018 [line None] GETGLOBAL  A=4   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C105 ; 'coroutine'
+  0019 [line None] GETTABLE   A=4   B=4   C=261 Bx=2309   sBx=-128762 raw=0x02414106 ; R4, K[5]='status'
+  0020 [line None] GETTABLE   A=5   B=0   C=258 Bx=258    sBx=-130813 raw=0x00408146 ; R0, K[2]='co'
+  0021 [line None] CALL       A=4   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100811C ; func=R4 args=2 rets=2
+  0022 [line None] RETURN     A=4   B=2   C=0   Bx=1024   sBx=-130047 raw=0x0100011E ; A=4 B=2 C=0
+  0023 [line None] GETGLOBAL  A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000105 ; 'message'
+  0024 [line None] GETTABLE   A=4   B=4   C=262 Bx=2310   sBx=-128761 raw=0x02418106 ; R4, K[6]='stop'
+  0025 [line None] EQ         A=0   B=2   C=4   Bx=1028   sBx=-130043 raw=0x01010017 ; R2, R4
+  0026 [line None] JMP        A=0   B=256 C=0   Bx=131072 sBx=1       raw=0x80000016 ; target=28
+  0027 [line None] SETTABLE   A=0   B=258 C=263 Bx=132359 sBx=1288    raw=0x8141C009 ; K[2]='co', K[7]=None
+  0028 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+    ; ============================================================
+    ; PROTO DEFINITIONS/LUBE/SYSTEM/CONTROL_LAYER.LOL.4.0
+    ; source=None
+    ; linedefined=48 lastlinedefined=53
+    ; numparams=0 is_vararg=0 nups=3 maxstack=3
+    ; code=12 consts=1 protos=0 lineinfo=0 locvars=0 upvalues=0
+    ; constants:
+    ;   K[0] = 'timeline_fn'
+    ; instructions:
+    0001 [line None] GETUPVAL   A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000004 ; A=0 B=0 C=0
+    0002 [line None] GETTABLE   A=0   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400006 ; R0, K[0]='timeline_fn'
+    0003 [line None] TEST       A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000001A ; A=0 B=0 C=0
+    0004 [line None] JMP        A=0   B=256 C=4   Bx=131076 sBx=5       raw=0x80010016 ; target=10
+    0005 [line None] GETUPVAL   A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000004 ; A=0 B=0 C=0
+    0006 [line None] GETTABLE   A=0   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400006 ; R0, K[0]='timeline_fn'
+    0007 [line None] GETUPVAL   A=1   B=1   C=0   Bx=512    sBx=-130559 raw=0x00800044 ; A=1 B=1 C=0
+    0008 [line None] GETUPVAL   A=2   B=2   C=0   Bx=1024   sBx=-130047 raw=0x01000084 ; A=2 B=2 C=0
+    0009 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+    0010 [line None] LOADBOOL   A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x00800002 ; set R0=True skip_next=0
+    0011 [line None] RETURN     A=0   B=2   C=0   Bx=1024   sBx=-130047 raw=0x0100001E ; A=0 B=2 C=0
+    0012 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0

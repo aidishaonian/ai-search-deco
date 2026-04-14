@@ -1,0 +1,393 @@
+; file=DEFINITIONS/LUBE/ITEM/MICROPHONE_ICON.LOL
+; lua_signature=\x1bLua
+; version=0x51
+; format=0x5F
+; endianness=little
+; int_size=4
+; size_t_size=4
+; instruction_size=4
+; number_size=8
+; integral_flag=0
+
+; ============================================================
+; PROTO DEFINITIONS/LUBE/ITEM/MICROPHONE_ICON.LOL
+; source=None
+; linedefined=0 lastlinedefined=0
+; numparams=0 is_vararg=2 nups=0 maxstack=3
+; code=22 consts=11 protos=8 lineinfo=0 locvars=0 upvalues=0
+; constants:
+;   K[0] = 'module'
+;   K[1] = 'lube'
+;   K[2] = 'seeall'
+;   K[3] = 'defaults'
+;   K[4] = 'initialise'
+;   K[5] = 'on_enable'
+;   K[6] = 'on_disable'
+;   K[7] = 'on_message'
+;   K[8] = 'update_microphone_status'
+;   K[9] = 'on_activate'
+;   K[10] = 'on_update'
+; instructions:
+0001 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'module'
+0002 [line None] VARARG     A=1   B=2   C=0   Bx=1024   sBx=-130047 raw=0x01000065 ; A=1 B=2 C=0
+0003 [line None] GETGLOBAL  A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004085 ; 'lube'
+0004 [line None] GETTABLE   A=2   B=2   C=258 Bx=1282   sBx=-129789 raw=0x01408086 ; R2, K[2]='seeall'
+0005 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0006 [line None] CLOSURE    A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000024 ; proto[0]
+0007 [line None] SETGLOBAL  A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C007 ; 'defaults'
+0008 [line None] CLOSURE    A=0   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004024 ; proto[1]
+0009 [line None] SETGLOBAL  A=0   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010007 ; 'initialise'
+0010 [line None] CLOSURE    A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008024 ; proto[2]
+0011 [line None] SETGLOBAL  A=0   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014007 ; 'on_enable'
+0012 [line None] CLOSURE    A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C024 ; proto[3]
+0013 [line None] SETGLOBAL  A=0   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018007 ; 'on_disable'
+0014 [line None] CLOSURE    A=0   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010024 ; proto[4]
+0015 [line None] SETGLOBAL  A=0   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C007 ; 'on_message'
+0016 [line None] CLOSURE    A=0   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014024 ; proto[5]
+0017 [line None] SETGLOBAL  A=0   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020007 ; 'update_microphone_status'
+0018 [line None] CLOSURE    A=0   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018024 ; proto[6]
+0019 [line None] SETGLOBAL  A=0   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024007 ; 'on_activate'
+0020 [line None] CLOSURE    A=0   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C024 ; proto[7]
+0021 [line None] SETGLOBAL  A=0   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028007 ; 'on_update'
+0022 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/MICROPHONE_ICON.LOL.0
+  ; source=None
+  ; linedefined=3 lastlinedefined=10
+  ; numparams=1 is_vararg=0 nups=0 maxstack=6
+  ; code=17 consts=12 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'is_selectable'
+  ;   K[1] = False
+  ;   K[2] = 'fit_xy'
+  ;   K[3] = True
+  ;   K[4] = 'uv'
+  ;   K[5] = 0.0
+  ;   K[6] = 1.0
+  ;   K[7] = 'alpha'
+  ;   K[8] = 255.0
+  ;   K[9] = 'origin'
+  ;   K[10] = 'swing'
+  ;   K[11] = 0.3
+  ; instructions:
+  0001 [line None] SETTABLE   A=0   B=256 C=257 Bx=131329 sBx=258     raw=0x80404009 ; K[0]='is_selectable', K[1]=False
+  0002 [line None] SETTABLE   A=0   B=258 C=259 Bx=132355 sBx=1284    raw=0x8140C009 ; K[2]='fit_xy', K[3]=True
+  0003 [line None] NEWTABLE   A=1   B=4   C=0   Bx=2048   sBx=-129023 raw=0x0200004A
+  0004 [line None] LOADK      A=2   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014081 ; 0.0
+  0005 [line None] LOADK      A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C1 ; 0.0
+  0006 [line None] LOADK      A=4   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018101 ; 1.0
+  0007 [line None] LOADK      A=5   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018141 ; 1.0
+  0008 [line None] SETLIST    A=1   B=4   C=1   Bx=2049   sBx=-129022 raw=0x02004062 ; base=R1 count=4 block=1
+  0009 [line None] SETTABLE   A=0   B=260 C=1   Bx=133121 sBx=2050    raw=0x82004009 ; K[4]='uv', R1
+  0010 [line None] SETTABLE   A=0   B=263 C=264 Bx=134920 sBx=3849    raw=0x83C20009 ; K[7]='alpha', K[8]=255.0
+  0011 [line None] NEWTABLE   A=1   B=2   C=0   Bx=1024   sBx=-130047 raw=0x0100004A
+  0012 [line None] LOADK      A=2   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014081 ; 0.0
+  0013 [line None] LOADK      A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C1 ; 0.0
+  0014 [line None] SETLIST    A=1   B=2   C=1   Bx=1025   sBx=-130046 raw=0x01004062 ; base=R1 count=2 block=1
+  0015 [line None] SETTABLE   A=0   B=265 C=1   Bx=135681 sBx=4610    raw=0x84804009 ; K[9]='origin', R1
+  0016 [line None] SETTABLE   A=0   B=266 C=267 Bx=136459 sBx=5388    raw=0x8542C009 ; K[10]='swing', K[11]=0.3
+  0017 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/MICROPHONE_ICON.LOL.1
+  ; source=None
+  ; linedefined=12 lastlinedefined=40
+  ; numparams=3 is_vararg=0 nups=0 maxstack=11
+  ; code=76 consts=22 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'uv'
+  ;   K[1] = 'alpha'
+  ;   K[2] = 'origin'
+  ;   K[3] = 'slot'
+  ;   K[4] = 'i_img'
+  ;   K[5] = 'create_graphic'
+  ;   K[6] = 'set_image'
+  ;   K[7] = 'image'
+  ;   K[8] = 'icons_off'
+  ;   K[9] = 'get_size'
+  ;   K[10] = 'w'
+  ;   K[11] = 'h'
+  ;   K[12] = 'set_size'
+  ;   K[13] = 'set_alpha'
+  ;   K[14] = 'set_uv'
+  ;   K[15] = 1.0
+  ;   K[16] = 2.0
+  ;   K[17] = 3.0
+  ;   K[18] = 4.0
+  ;   K[19] = 'set_origin'
+  ;   K[20] = 'swing'
+  ;   K[21] = 0.0
+  ; instructions:
+  0001 [line None] GETTABLE   A=3   B=2   C=256 Bx=1280   sBx=-129791 raw=0x014000C6 ; R2, K[0]='uv'
+  0002 [line None] SETTABLE   A=0   B=256 C=3   Bx=131075 sBx=4       raw=0x8000C009 ; K[0]='uv', R3
+  0003 [line None] GETTABLE   A=3   B=2   C=257 Bx=1281   sBx=-129790 raw=0x014040C6 ; R2, K[1]='alpha'
+  0004 [line None] SETTABLE   A=0   B=257 C=3   Bx=131587 sBx=516     raw=0x8080C009 ; K[1]='alpha', R3
+  0005 [line None] GETTABLE   A=3   B=2   C=258 Bx=1282   sBx=-129789 raw=0x014080C6 ; R2, K[2]='origin'
+  0006 [line None] SETTABLE   A=0   B=258 C=3   Bx=132099 sBx=1028    raw=0x8100C009 ; K[2]='origin', R3
+  0007 [line None] GETTABLE   A=3   B=2   C=259 Bx=1283   sBx=-129788 raw=0x0140C0C6 ; R2, K[3]='slot'
+  0008 [line None] SETTABLE   A=0   B=259 C=3   Bx=132611 sBx=1540    raw=0x8180C009 ; K[3]='slot', R3
+  0009 [line None] SELF       A=3   B=0   C=261 Bx=261    sBx=-130810 raw=0x004140CB ; R0, K[5]='create_graphic'
+  0010 [line None] CALL       A=3   B=2   C=2   Bx=1026   sBx=-130045 raw=0x010080DC ; func=R3 args=2 rets=2
+  0011 [line None] SETTABLE   A=0   B=260 C=3   Bx=133123 sBx=2052    raw=0x8200C009 ; K[4]='i_img', R3
+  0012 [line None] LOADNIL    A=3   B=4   C=0   Bx=2048   sBx=-129023 raw=0x020000C3 ; R3..R4=nil
+  0013 [line None] GETTABLE   A=5   B=0   C=260 Bx=260    sBx=-130811 raw=0x00410146 ; R0, K[4]='i_img'
+  0014 [line None] SELF       A=5   B=5   C=262 Bx=2822   sBx=-128249 raw=0x02C1814B ; R5, K[6]='set_image'
+  0015 [line None] GETGLOBAL  A=7   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C1C5 ; 'image'
+  0016 [line None] GETTABLE   A=7   B=7   C=264 Bx=3848   sBx=-127223 raw=0x03C201C6 ; R7, K[8]='icons_off'
+  0017 [line None] CALL       A=5   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180415C ; func=R5 args=3 rets=1
+  0018 [line None] GETTABLE   A=5   B=0   C=260 Bx=260    sBx=-130811 raw=0x00410146 ; R0, K[4]='i_img'
+  0019 [line None] SELF       A=5   B=5   C=265 Bx=2825   sBx=-128246 raw=0x02C2414B ; R5, K[9]='get_size'
+  0020 [line None] CALL       A=5   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C15C ; func=R5 args=2 rets=3
+  0021 [line None] MOVE       A=3   B=6   C=0   Bx=3072   sBx=-127999 raw=0x030000C0 ; A=3 B=6 C=0
+  0022 [line None] MOVE       A=4   B=5   C=0   Bx=2560   sBx=-128511 raw=0x02800100 ; A=4 B=5 C=0
+  0023 [line None] GETTABLE   A=5   B=2   C=266 Bx=1290   sBx=-129781 raw=0x01428146 ; R2, K[10]='w'
+  0024 [line None] TEST       A=5   B=0   C=1   Bx=1      sBx=-131070 raw=0x0000415A ; A=5 B=0 C=1
+  0025 [line None] JMP        A=0   B=256 C=0   Bx=131072 sBx=1       raw=0x80000016 ; target=27
+  0026 [line None] MOVE       A=5   B=4   C=0   Bx=2048   sBx=-129023 raw=0x02000140 ; A=5 B=4 C=0
+  0027 [line None] SETTABLE   A=0   B=266 C=5   Bx=136197 sBx=5126    raw=0x85014009 ; K[10]='w', R5
+  0028 [line None] GETTABLE   A=5   B=2   C=267 Bx=1291   sBx=-129780 raw=0x0142C146 ; R2, K[11]='h'
+  0029 [line None] TEST       A=5   B=0   C=1   Bx=1      sBx=-131070 raw=0x0000415A ; A=5 B=0 C=1
+  0030 [line None] JMP        A=0   B=256 C=0   Bx=131072 sBx=1       raw=0x80000016 ; target=32
+  0031 [line None] MOVE       A=5   B=3   C=0   Bx=1536   sBx=-129535 raw=0x01800140 ; A=5 B=3 C=0
+  0032 [line None] SETTABLE   A=0   B=267 C=5   Bx=136709 sBx=5638    raw=0x85814009 ; K[11]='h', R5
+  0033 [line None] GETTABLE   A=5   B=0   C=260 Bx=260    sBx=-130811 raw=0x00410146 ; R0, K[4]='i_img'
+  0034 [line None] SELF       A=5   B=5   C=268 Bx=2828   sBx=-128243 raw=0x02C3014B ; R5, K[12]='set_size'
+  0035 [line None] GETTABLE   A=7   B=0   C=266 Bx=266    sBx=-130805 raw=0x004281C6 ; R0, K[10]='w'
+  0036 [line None] GETTABLE   A=8   B=0   C=267 Bx=267    sBx=-130804 raw=0x0042C206 ; R0, K[11]='h'
+  0037 [line None] CALL       A=5   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200415C ; func=R5 args=4 rets=1
+  0038 [line None] GETTABLE   A=5   B=0   C=260 Bx=260    sBx=-130811 raw=0x00410146 ; R0, K[4]='i_img'
+  0039 [line None] SELF       A=5   B=5   C=269 Bx=2829   sBx=-128242 raw=0x02C3414B ; R5, K[13]='set_alpha'
+  0040 [line None] GETTABLE   A=7   B=0   C=257 Bx=257    sBx=-130814 raw=0x004041C6 ; R0, K[1]='alpha'
+  0041 [line None] CALL       A=5   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180415C ; func=R5 args=3 rets=1
+  0042 [line None] GETTABLE   A=5   B=0   C=260 Bx=260    sBx=-130811 raw=0x00410146 ; R0, K[4]='i_img'
+  0043 [line None] SELF       A=5   B=5   C=270 Bx=2830   sBx=-128241 raw=0x02C3814B ; R5, K[14]='set_uv'
+  0044 [line None] GETTABLE   A=7   B=0   C=256 Bx=256    sBx=-130815 raw=0x004001C6 ; R0, K[0]='uv'
+  0045 [line None] GETTABLE   A=7   B=7   C=271 Bx=3855   sBx=-127216 raw=0x03C3C1C6 ; R7, K[15]=1.0
+  0046 [line None] GETTABLE   A=8   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400206 ; R0, K[0]='uv'
+  0047 [line None] GETTABLE   A=8   B=8   C=272 Bx=4368   sBx=-126703 raw=0x04440206 ; R8, K[16]=2.0
+  0048 [line None] GETTABLE   A=9   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400246 ; R0, K[0]='uv'
+  0049 [line None] GETTABLE   A=9   B=9   C=273 Bx=4881   sBx=-126190 raw=0x04C44246 ; R9, K[17]=3.0
+  0050 [line None] GETTABLE   A=10  B=0   C=256 Bx=256    sBx=-130815 raw=0x00400286 ; R0, K[0]='uv'
+  0051 [line None] GETTABLE   A=10  B=10  C=274 Bx=5394   sBx=-125677 raw=0x05448286 ; R10, K[18]=4.0
+  0052 [line None] CALL       A=5   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300415C ; func=R5 args=6 rets=1
+  0053 [line None] GETTABLE   A=5   B=0   C=260 Bx=260    sBx=-130811 raw=0x00410146 ; R0, K[4]='i_img'
+  0054 [line None] SELF       A=5   B=5   C=275 Bx=2835   sBx=-128236 raw=0x02C4C14B ; R5, K[19]='set_origin'
+  0055 [line None] GETTABLE   A=7   B=0   C=258 Bx=258    sBx=-130813 raw=0x004081C6 ; R0, K[2]='origin'
+  0056 [line None] GETTABLE   A=7   B=7   C=271 Bx=3855   sBx=-127216 raw=0x03C3C1C6 ; R7, K[15]=1.0
+  0057 [line None] GETTABLE   A=8   B=0   C=258 Bx=258    sBx=-130813 raw=0x00408206 ; R0, K[2]='origin'
+  0058 [line None] GETTABLE   A=8   B=8   C=272 Bx=4368   sBx=-126703 raw=0x04440206 ; R8, K[16]=2.0
+  0059 [line None] CALL       A=5   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200415C ; func=R5 args=4 rets=1
+  0060 [line None] SELF       A=5   B=0   C=268 Bx=268    sBx=-130803 raw=0x0043014B ; R0, K[12]='set_size'
+  0061 [line None] GETTABLE   A=7   B=0   C=266 Bx=266    sBx=-130805 raw=0x004281C6 ; R0, K[10]='w'
+  0062 [line None] GETTABLE   A=8   B=0   C=267 Bx=267    sBx=-130804 raw=0x0042C206 ; R0, K[11]='h'
+  0063 [line None] CALL       A=5   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200415C ; func=R5 args=4 rets=1
+  0064 [line None] SELF       A=5   B=0   C=275 Bx=275    sBx=-130796 raw=0x0044C14B ; R0, K[19]='set_origin'
+  0065 [line None] GETTABLE   A=7   B=0   C=266 Bx=266    sBx=-130805 raw=0x004281C6 ; R0, K[10]='w'
+  0066 [line None] DIV        A=7   B=7   C=272 Bx=3856   sBx=-127215 raw=0x03C401CF ; R7, K[16]=2.0
+  0067 [line None] GETTABLE   A=8   B=0   C=267 Bx=267    sBx=-130804 raw=0x0042C206 ; R0, K[11]='h'
+  0068 [line None] DIV        A=8   B=8   C=272 Bx=4368   sBx=-126703 raw=0x0444020F ; R8, K[16]=2.0
+  0069 [line None] CALL       A=5   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200415C ; func=R5 args=4 rets=1
+  0070 [line None] GETTABLE   A=5   B=2   C=276 Bx=1300   sBx=-129771 raw=0x01450146 ; R2, K[20]='swing'
+  0071 [line None] SETTABLE   A=0   B=276 C=5   Bx=141317 sBx=10246   raw=0x8A014009 ; K[20]='swing', R5
+  0072 [line None] GETTABLE   A=5   B=0   C=260 Bx=260    sBx=-130811 raw=0x00410146 ; R0, K[4]='i_img'
+  0073 [line None] SELF       A=5   B=5   C=269 Bx=2829   sBx=-128242 raw=0x02C3414B ; R5, K[13]='set_alpha'
+  0074 [line None] LOADK      A=7   B=0   C=21  Bx=21     sBx=-131050 raw=0x000541C1 ; 0.0
+  0075 [line None] CALL       A=5   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180415C ; func=R5 args=3 rets=1
+  0076 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/MICROPHONE_ICON.LOL.2
+  ; source=None
+  ; linedefined=43 lastlinedefined=45
+  ; numparams=2 is_vararg=0 nups=0 maxstack=4
+  ; code=3 consts=1 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'show'
+  ; instructions:
+  0001 [line None] SELF       A=2   B=0   C=256 Bx=256    sBx=-130815 raw=0x0040008B ; R0, K[0]='show'
+  0002 [line None] CALL       A=2   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100409C ; func=R2 args=2 rets=1
+  0003 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/MICROPHONE_ICON.LOL.3
+  ; source=None
+  ; linedefined=47 lastlinedefined=49
+  ; numparams=2 is_vararg=0 nups=0 maxstack=4
+  ; code=3 consts=1 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'hide'
+  ; instructions:
+  0001 [line None] SELF       A=2   B=0   C=256 Bx=256    sBx=-130815 raw=0x0040008B ; R0, K[0]='hide'
+  0002 [line None] CALL       A=2   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100409C ; func=R2 args=2 rets=1
+  0003 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/MICROPHONE_ICON.LOL.4
+  ; source=None
+  ; linedefined=51 lastlinedefined=62
+  ; numparams=4 is_vararg=0 nups=0 maxstack=7
+  ; code=21 consts=7 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'message'
+  ;   K[1] = 'set_slot_id'
+  ;   K[2] = 'slot_id'
+  ;   K[3] = 'slot'
+  ;   K[4] = 'set_values'
+  ;   K[5] = 'force_update'
+  ;   K[6] = 'update_microphone_status'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000105 ; 'message'
+  0002 [line None] GETTABLE   A=4   B=4   C=257 Bx=2305   sBx=-128766 raw=0x02404106 ; R4, K[1]='set_slot_id'
+  0003 [line None] EQ         A=0   B=2   C=4   Bx=1028   sBx=-130043 raw=0x01010017 ; R2, R4
+  0004 [line None] JMP        A=0   B=256 C=4   Bx=131076 sBx=5       raw=0x80010016 ; target=10
+  0005 [line None] GETTABLE   A=4   B=3   C=258 Bx=1794   sBx=-129277 raw=0x01C08106 ; R3, K[2]='slot_id'
+  0006 [line None] TEST       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000011A ; A=4 B=0 C=0
+  0007 [line None] JMP        A=0   B=256 C=1   Bx=131073 sBx=2       raw=0x80004016 ; target=10
+  0008 [line None] GETTABLE   A=4   B=3   C=258 Bx=1794   sBx=-129277 raw=0x01C08106 ; R3, K[2]='slot_id'
+  0009 [line None] SETTABLE   A=0   B=259 C=4   Bx=132612 sBx=1541    raw=0x81810009 ; K[3]='slot', R4
+  0010 [line None] GETGLOBAL  A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000105 ; 'message'
+  0011 [line None] GETTABLE   A=4   B=4   C=260 Bx=2308   sBx=-128763 raw=0x02410106 ; R4, K[4]='set_values'
+  0012 [line None] EQ         A=0   B=2   C=4   Bx=1028   sBx=-130043 raw=0x01010017 ; R2, R4
+  0013 [line None] JMP        A=0   B=256 C=6   Bx=131078 sBx=7       raw=0x80018016 ; target=21
+  0014 [line None] GETTABLE   A=4   B=3   C=261 Bx=1797   sBx=-129274 raw=0x01C14106 ; R3, K[5]='force_update'
+  0015 [line None] TEST       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000011A ; A=4 B=0 C=0
+  0016 [line None] JMP        A=0   B=256 C=3   Bx=131075 sBx=4       raw=0x8000C016 ; target=21
+  0017 [line None] GETGLOBAL  A=4   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018105 ; 'update_microphone_status'
+  0018 [line None] MOVE       A=5   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000140 ; A=5 B=0 C=0
+  0019 [line None] MOVE       A=6   B=1   C=0   Bx=512    sBx=-130559 raw=0x00800180 ; A=6 B=1 C=0
+  0020 [line None] CALL       A=4   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180411C ; func=R4 args=3 rets=1
+  0021 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/MICROPHONE_ICON.LOL.5
+  ; source=None
+  ; linedefined=64 lastlinedefined=88
+  ; numparams=2 is_vararg=0 nups=0 maxstack=7
+  ; code=69 consts=22 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'NetSlot'
+  ;   K[1] = 'GetMicrophoneStatus'
+  ;   K[2] = 'slot'
+  ;   K[3] = 'old_state'
+  ;   K[4] = 0.0
+  ;   K[5] = 'i_img'
+  ;   K[6] = 'set_alpha'
+  ;   K[7] = 255.0
+  ;   K[8] = 0.25
+  ;   K[9] = 'set_image'
+  ;   K[10] = 'image'
+  ;   K[11] = 'icons_off'
+  ;   K[12] = 1.0
+  ;   K[13] = 'icons_mic_on'
+  ;   K[14] = 2.0
+  ;   K[15] = 'icons_mic_active'
+  ;   K[16] = 3.0
+  ;   K[17] = 'icons_mic_mute'
+  ;   K[18] = 4.0
+  ;   K[19] = 'icons_text_on'
+  ;   K[20] = 5.0
+  ;   K[21] = 'icons_text_mute'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=2   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000085 ; 'NetSlot'
+  0002 [line None] SELF       A=2   B=2   C=257 Bx=1281   sBx=-129790 raw=0x0140408B ; R2, K[1]='GetMicrophoneStatus'
+  0003 [line None] GETTABLE   A=4   B=0   C=258 Bx=258    sBx=-130813 raw=0x00408106 ; R0, K[2]='slot'
+  0004 [line None] CALL       A=2   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180809C ; func=R2 args=3 rets=2
+  0005 [line None] GETTABLE   A=3   B=0   C=259 Bx=259    sBx=-130812 raw=0x0040C0C6 ; R0, K[3]='old_state'
+  0006 [line None] EQ         A=1   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C057 ; R2, R3
+  0007 [line None] JMP        A=0   B=256 C=60  Bx=131132 sBx=61      raw=0x800F0016 ; target=69
+  0008 [line None] LE         A=0   B=260 C=2   Bx=133122 sBx=2051    raw=0x82008019 ; K[4]=0.0, R2
+  0009 [line None] JMP        A=0   B=256 C=5   Bx=131077 sBx=6       raw=0x80014016 ; target=16
+  0010 [line None] GETTABLE   A=3   B=0   C=261 Bx=261    sBx=-130810 raw=0x004140C6 ; R0, K[5]='i_img'
+  0011 [line None] SELF       A=3   B=3   C=262 Bx=1798   sBx=-129273 raw=0x01C180CB ; R3, K[6]='set_alpha'
+  0012 [line None] LOADK      A=5   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C141 ; 255.0
+  0013 [line None] LOADK      A=6   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020181 ; 0.25
+  0014 [line None] CALL       A=3   B=4   C=1   Bx=2049   sBx=-129022 raw=0x020040DC ; func=R3 args=4 rets=1
+  0015 [line None] JMP        A=0   B=256 C=4   Bx=131076 sBx=5       raw=0x80010016 ; target=21
+  0016 [line None] GETTABLE   A=3   B=0   C=261 Bx=261    sBx=-130810 raw=0x004140C6 ; R0, K[5]='i_img'
+  0017 [line None] SELF       A=3   B=3   C=262 Bx=1798   sBx=-129273 raw=0x01C180CB ; R3, K[6]='set_alpha'
+  0018 [line None] LOADK      A=5   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010141 ; 0.0
+  0019 [line None] LOADK      A=6   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020181 ; 0.25
+  0020 [line None] CALL       A=3   B=4   C=1   Bx=2049   sBx=-129022 raw=0x020040DC ; func=R3 args=4 rets=1
+  0021 [line None] EQ         A=0   B=2   C=260 Bx=1284   sBx=-129787 raw=0x01410017 ; R2, K[4]=0.0
+  0022 [line None] JMP        A=0   B=256 C=5   Bx=131077 sBx=6       raw=0x80014016 ; target=29
+  0023 [line None] GETTABLE   A=3   B=0   C=261 Bx=261    sBx=-130810 raw=0x004140C6 ; R0, K[5]='i_img'
+  0024 [line None] SELF       A=3   B=3   C=265 Bx=1801   sBx=-129270 raw=0x01C240CB ; R3, K[9]='set_image'
+  0025 [line None] GETGLOBAL  A=5   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028145 ; 'image'
+  0026 [line None] GETTABLE   A=5   B=5   C=267 Bx=2827   sBx=-128244 raw=0x02C2C146 ; R5, K[11]='icons_off'
+  0027 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0028 [line None] JMP        A=0   B=256 C=38  Bx=131110 sBx=39      raw=0x80098016 ; target=68
+  0029 [line None] EQ         A=0   B=2   C=268 Bx=1292   sBx=-129779 raw=0x01430017 ; R2, K[12]=1.0
+  0030 [line None] JMP        A=0   B=256 C=5   Bx=131077 sBx=6       raw=0x80014016 ; target=37
+  0031 [line None] GETTABLE   A=3   B=0   C=261 Bx=261    sBx=-130810 raw=0x004140C6 ; R0, K[5]='i_img'
+  0032 [line None] SELF       A=3   B=3   C=265 Bx=1801   sBx=-129270 raw=0x01C240CB ; R3, K[9]='set_image'
+  0033 [line None] GETGLOBAL  A=5   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028145 ; 'image'
+  0034 [line None] GETTABLE   A=5   B=5   C=269 Bx=2829   sBx=-128242 raw=0x02C34146 ; R5, K[13]='icons_mic_on'
+  0035 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0036 [line None] JMP        A=0   B=256 C=30  Bx=131102 sBx=31      raw=0x80078016 ; target=68
+  0037 [line None] EQ         A=0   B=2   C=270 Bx=1294   sBx=-129777 raw=0x01438017 ; R2, K[14]=2.0
+  0038 [line None] JMP        A=0   B=256 C=5   Bx=131077 sBx=6       raw=0x80014016 ; target=45
+  0039 [line None] GETTABLE   A=3   B=0   C=261 Bx=261    sBx=-130810 raw=0x004140C6 ; R0, K[5]='i_img'
+  0040 [line None] SELF       A=3   B=3   C=265 Bx=1801   sBx=-129270 raw=0x01C240CB ; R3, K[9]='set_image'
+  0041 [line None] GETGLOBAL  A=5   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028145 ; 'image'
+  0042 [line None] GETTABLE   A=5   B=5   C=271 Bx=2831   sBx=-128240 raw=0x02C3C146 ; R5, K[15]='icons_mic_active'
+  0043 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0044 [line None] JMP        A=0   B=256 C=22  Bx=131094 sBx=23      raw=0x80058016 ; target=68
+  0045 [line None] EQ         A=0   B=2   C=272 Bx=1296   sBx=-129775 raw=0x01440017 ; R2, K[16]=3.0
+  0046 [line None] JMP        A=0   B=256 C=5   Bx=131077 sBx=6       raw=0x80014016 ; target=53
+  0047 [line None] GETTABLE   A=3   B=0   C=261 Bx=261    sBx=-130810 raw=0x004140C6 ; R0, K[5]='i_img'
+  0048 [line None] SELF       A=3   B=3   C=265 Bx=1801   sBx=-129270 raw=0x01C240CB ; R3, K[9]='set_image'
+  0049 [line None] GETGLOBAL  A=5   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028145 ; 'image'
+  0050 [line None] GETTABLE   A=5   B=5   C=273 Bx=2833   sBx=-128238 raw=0x02C44146 ; R5, K[17]='icons_mic_mute'
+  0051 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0052 [line None] JMP        A=0   B=256 C=14  Bx=131086 sBx=15      raw=0x80038016 ; target=68
+  0053 [line None] EQ         A=0   B=2   C=274 Bx=1298   sBx=-129773 raw=0x01448017 ; R2, K[18]=4.0
+  0054 [line None] JMP        A=0   B=256 C=5   Bx=131077 sBx=6       raw=0x80014016 ; target=61
+  0055 [line None] GETTABLE   A=3   B=0   C=261 Bx=261    sBx=-130810 raw=0x004140C6 ; R0, K[5]='i_img'
+  0056 [line None] SELF       A=3   B=3   C=265 Bx=1801   sBx=-129270 raw=0x01C240CB ; R3, K[9]='set_image'
+  0057 [line None] GETGLOBAL  A=5   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028145 ; 'image'
+  0058 [line None] GETTABLE   A=5   B=5   C=275 Bx=2835   sBx=-128236 raw=0x02C4C146 ; R5, K[19]='icons_text_on'
+  0059 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0060 [line None] JMP        A=0   B=256 C=6   Bx=131078 sBx=7       raw=0x80018016 ; target=68
+  0061 [line None] EQ         A=0   B=2   C=276 Bx=1300   sBx=-129771 raw=0x01450017 ; R2, K[20]=5.0
+  0062 [line None] JMP        A=0   B=256 C=4   Bx=131076 sBx=5       raw=0x80010016 ; target=68
+  0063 [line None] GETTABLE   A=3   B=0   C=261 Bx=261    sBx=-130810 raw=0x004140C6 ; R0, K[5]='i_img'
+  0064 [line None] SELF       A=3   B=3   C=265 Bx=1801   sBx=-129270 raw=0x01C240CB ; R3, K[9]='set_image'
+  0065 [line None] GETGLOBAL  A=5   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028145 ; 'image'
+  0066 [line None] GETTABLE   A=5   B=5   C=277 Bx=2837   sBx=-128234 raw=0x02C54146 ; R5, K[21]='icons_text_mute'
+  0067 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0068 [line None] SETTABLE   A=0   B=259 C=2   Bx=132610 sBx=1539    raw=0x81808009 ; K[3]='old_state', R2
+  0069 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/MICROPHONE_ICON.LOL.6
+  ; source=None
+  ; linedefined=90 lastlinedefined=92
+  ; numparams=2 is_vararg=0 nups=0 maxstack=6
+  ; code=6 consts=3 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'item_event'
+  ;   K[1] = 'event'
+  ;   K[2] = 'click'
+  ; instructions:
+  0001 [line None] SELF       A=2   B=1   C=256 Bx=768    sBx=-130303 raw=0x00C0008B ; R1, K[0]='item_event'
+  0002 [line None] MOVE       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000100 ; A=4 B=0 C=0
+  0003 [line None] GETGLOBAL  A=5   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004145 ; 'event'
+  0004 [line None] GETTABLE   A=5   B=5   C=258 Bx=2818   sBx=-128253 raw=0x02C08146 ; R5, K[2]='click'
+  0005 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0006 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/MICROPHONE_ICON.LOL.7
+  ; source=None
+  ; linedefined=94 lastlinedefined=96
+  ; numparams=2 is_vararg=0 nups=0 maxstack=5
+  ; code=5 consts=1 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'update_microphone_status'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=2   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000085 ; 'update_microphone_status'
+  0002 [line None] MOVE       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C0 ; A=3 B=0 C=0
+  0003 [line None] MOVE       A=4   B=1   C=0   Bx=512    sBx=-130559 raw=0x00800100 ; A=4 B=1 C=0
+  0004 [line None] CALL       A=2   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180409C ; func=R2 args=3 rets=1
+  0005 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0

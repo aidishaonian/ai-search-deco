@@ -1,0 +1,358 @@
+; file=DEFINITIONS/LUBE/MENU/HUD.LOL
+; lua_signature=\x1bLua
+; version=0x51
+; format=0x5F
+; endianness=little
+; int_size=4
+; size_t_size=4
+; instruction_size=4
+; number_size=8
+; integral_flag=0
+
+; ============================================================
+; PROTO DEFINITIONS/LUBE/MENU/HUD.LOL
+; source=None
+; linedefined=0 lastlinedefined=0
+; numparams=0 is_vararg=2 nups=0 maxstack=3
+; code=34 consts=17 protos=14 lineinfo=0 locvars=0 upvalues=0
+; constants:
+;   K[0] = 'module'
+;   K[1] = 'lube'
+;   K[2] = 'seeall'
+;   K[3] = 'defaults'
+;   K[4] = 'initialise'
+;   K[5] = 'on_mouse_over_item'
+;   K[6] = 'on_mouse'
+;   K[7] = 'on_push'
+;   K[8] = 'on_pop'
+;   K[9] = 'on_refresh'
+;   K[10] = 'on_focus'
+;   K[11] = 'on_update'
+;   K[12] = 'on_enable'
+;   K[13] = 'on_dialog'
+;   K[14] = 'on_disable'
+;   K[15] = 'on_item_event'
+;   K[16] = 'on_message'
+; instructions:
+0001 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'module'
+0002 [line None] VARARG     A=1   B=2   C=0   Bx=1024   sBx=-130047 raw=0x01000065 ; A=1 B=2 C=0
+0003 [line None] GETGLOBAL  A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004085 ; 'lube'
+0004 [line None] GETTABLE   A=2   B=2   C=258 Bx=1282   sBx=-129789 raw=0x01408086 ; R2, K[2]='seeall'
+0005 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0006 [line None] CLOSURE    A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000024 ; proto[0]
+0007 [line None] SETGLOBAL  A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C007 ; 'defaults'
+0008 [line None] CLOSURE    A=0   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004024 ; proto[1]
+0009 [line None] SETGLOBAL  A=0   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010007 ; 'initialise'
+0010 [line None] CLOSURE    A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008024 ; proto[2]
+0011 [line None] SETGLOBAL  A=0   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014007 ; 'on_mouse_over_item'
+0012 [line None] CLOSURE    A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C024 ; proto[3]
+0013 [line None] SETGLOBAL  A=0   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018007 ; 'on_mouse'
+0014 [line None] CLOSURE    A=0   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010024 ; proto[4]
+0015 [line None] SETGLOBAL  A=0   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C007 ; 'on_push'
+0016 [line None] CLOSURE    A=0   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014024 ; proto[5]
+0017 [line None] SETGLOBAL  A=0   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020007 ; 'on_pop'
+0018 [line None] CLOSURE    A=0   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018024 ; proto[6]
+0019 [line None] SETGLOBAL  A=0   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024007 ; 'on_refresh'
+0020 [line None] CLOSURE    A=0   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C024 ; proto[7]
+0021 [line None] SETGLOBAL  A=0   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028007 ; 'on_focus'
+0022 [line None] CLOSURE    A=0   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020024 ; proto[8]
+0023 [line None] SETGLOBAL  A=0   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C007 ; 'on_update'
+0024 [line None] CLOSURE    A=0   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024024 ; proto[9]
+0025 [line None] SETGLOBAL  A=0   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030007 ; 'on_enable'
+0026 [line None] CLOSURE    A=0   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028024 ; proto[10]
+0027 [line None] SETGLOBAL  A=0   B=0   C=13  Bx=13     sBx=-131058 raw=0x00034007 ; 'on_dialog'
+0028 [line None] CLOSURE    A=0   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C024 ; proto[11]
+0029 [line None] SETGLOBAL  A=0   B=0   C=14  Bx=14     sBx=-131057 raw=0x00038007 ; 'on_disable'
+0030 [line None] CLOSURE    A=0   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030024 ; proto[12]
+0031 [line None] SETGLOBAL  A=0   B=0   C=15  Bx=15     sBx=-131056 raw=0x0003C007 ; 'on_item_event'
+0032 [line None] CLOSURE    A=0   B=0   C=13  Bx=13     sBx=-131058 raw=0x00034024 ; proto[13]
+0033 [line None] SETGLOBAL  A=0   B=0   C=16  Bx=16     sBx=-131055 raw=0x00040007 ; 'on_message'
+0034 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/MENU/HUD.LOL.0
+  ; source=None
+  ; linedefined=3 lastlinedefined=7
+  ; numparams=1 is_vararg=0 nups=0 maxstack=2
+  ; code=4 consts=5 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'x'
+  ;   K[1] = 0.0
+  ;   K[2] = 'y'
+  ;   K[3] = 'is_visible_in_stack'
+  ;   K[4] = False
+  ; instructions:
+  0001 [line None] SETTABLE   A=0   B=256 C=257 Bx=131329 sBx=258     raw=0x80404009 ; K[0]='x', K[1]=0.0
+  0002 [line None] SETTABLE   A=0   B=258 C=257 Bx=132353 sBx=1282    raw=0x81404009 ; K[2]='y', K[1]=0.0
+  0003 [line None] SETTABLE   A=0   B=259 C=260 Bx=132868 sBx=1797    raw=0x81C10009 ; K[3]='is_visible_in_stack', K[4]=False
+  0004 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/MENU/HUD.LOL.1
+  ; source=None
+  ; linedefined=9 lastlinedefined=22
+  ; numparams=2 is_vararg=0 nups=0 maxstack=5
+  ; code=29 consts=13 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'on_push'
+  ;   K[1] = 'on_pop'
+  ;   K[2] = 'on_item_event'
+  ;   K[3] = 'on_update'
+  ;   K[4] = 'on_refresh'
+  ;   K[5] = 'on_message'
+  ;   K[6] = 'on_enable'
+  ;   K[7] = 'on_disable'
+  ;   K[8] = 'on_dialog'
+  ;   K[9] = 'on_focus'
+  ;   K[10] = 'instant_pop'
+  ;   K[11] = 'add_items'
+  ;   K[12] = 'items'
+  ; instructions:
+  0001 [line None] GETTABLE   A=2   B=1   C=256 Bx=768    sBx=-130303 raw=0x00C00086 ; R1, K[0]='on_push'
+  0002 [line None] SETTABLE   A=0   B=256 C=2   Bx=131074 sBx=3       raw=0x80008009 ; K[0]='on_push', R2
+  0003 [line None] GETTABLE   A=2   B=1   C=257 Bx=769    sBx=-130302 raw=0x00C04086 ; R1, K[1]='on_pop'
+  0004 [line None] SETTABLE   A=0   B=257 C=2   Bx=131586 sBx=515     raw=0x80808009 ; K[1]='on_pop', R2
+  0005 [line None] GETTABLE   A=2   B=1   C=258 Bx=770    sBx=-130301 raw=0x00C08086 ; R1, K[2]='on_item_event'
+  0006 [line None] SETTABLE   A=0   B=258 C=2   Bx=132098 sBx=1027    raw=0x81008009 ; K[2]='on_item_event', R2
+  0007 [line None] GETTABLE   A=2   B=1   C=259 Bx=771    sBx=-130300 raw=0x00C0C086 ; R1, K[3]='on_update'
+  0008 [line None] SETTABLE   A=0   B=259 C=2   Bx=132610 sBx=1539    raw=0x81808009 ; K[3]='on_update', R2
+  0009 [line None] GETTABLE   A=2   B=1   C=260 Bx=772    sBx=-130299 raw=0x00C10086 ; R1, K[4]='on_refresh'
+  0010 [line None] SETTABLE   A=0   B=260 C=2   Bx=133122 sBx=2051    raw=0x82008009 ; K[4]='on_refresh', R2
+  0011 [line None] GETTABLE   A=2   B=1   C=261 Bx=773    sBx=-130298 raw=0x00C14086 ; R1, K[5]='on_message'
+  0012 [line None] SETTABLE   A=0   B=261 C=2   Bx=133634 sBx=2563    raw=0x82808009 ; K[5]='on_message', R2
+  0013 [line None] GETTABLE   A=2   B=1   C=262 Bx=774    sBx=-130297 raw=0x00C18086 ; R1, K[6]='on_enable'
+  0014 [line None] SETTABLE   A=0   B=262 C=2   Bx=134146 sBx=3075    raw=0x83008009 ; K[6]='on_enable', R2
+  0015 [line None] GETTABLE   A=2   B=1   C=263 Bx=775    sBx=-130296 raw=0x00C1C086 ; R1, K[7]='on_disable'
+  0016 [line None] SETTABLE   A=0   B=263 C=2   Bx=134658 sBx=3587    raw=0x83808009 ; K[7]='on_disable', R2
+  0017 [line None] GETTABLE   A=2   B=1   C=264 Bx=776    sBx=-130295 raw=0x00C20086 ; R1, K[8]='on_dialog'
+  0018 [line None] SETTABLE   A=0   B=264 C=2   Bx=135170 sBx=4099    raw=0x84008009 ; K[8]='on_dialog', R2
+  0019 [line None] GETTABLE   A=2   B=1   C=265 Bx=777    sBx=-130294 raw=0x00C24086 ; R1, K[9]='on_focus'
+  0020 [line None] SETTABLE   A=0   B=265 C=2   Bx=135682 sBx=4611    raw=0x84808009 ; K[9]='on_focus', R2
+  0021 [line None] GETTABLE   A=2   B=1   C=266 Bx=778    sBx=-130293 raw=0x00C28086 ; R1, K[10]='instant_pop'
+  0022 [line None] TEST       A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x0000409A ; A=2 B=0 C=1
+  0023 [line None] JMP        A=0   B=256 C=0   Bx=131072 sBx=1       raw=0x80000016 ; target=25
+  0024 [line None] LOADBOOL   A=2   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000082 ; set R2=False skip_next=0
+  0025 [line None] SETTABLE   A=0   B=266 C=2   Bx=136194 sBx=5123    raw=0x85008009 ; K[10]='instant_pop', R2
+  0026 [line None] SELF       A=2   B=0   C=267 Bx=267    sBx=-130804 raw=0x0042C08B ; R0, K[11]='add_items'
+  0027 [line None] GETTABLE   A=4   B=1   C=268 Bx=780    sBx=-130291 raw=0x00C30106 ; R1, K[12]='items'
+  0028 [line None] CALL       A=2   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180409C ; func=R2 args=3 rets=1
+  0029 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/MENU/HUD.LOL.2
+  ; source=None
+  ; linedefined=24 lastlinedefined=26
+  ; numparams=2 is_vararg=0 nups=0 maxstack=5
+  ; code=4 consts=1 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'select_item'
+  ; instructions:
+  0001 [line None] SELF       A=2   B=0   C=256 Bx=256    sBx=-130815 raw=0x0040008B ; R0, K[0]='select_item'
+  0002 [line None] MOVE       A=4   B=1   C=0   Bx=512    sBx=-130559 raw=0x00800100 ; A=4 B=1 C=0
+  0003 [line None] CALL       A=2   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180409C ; func=R2 args=3 rets=1
+  0004 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/MENU/HUD.LOL.3
+  ; source=None
+  ; linedefined=28 lastlinedefined=32
+  ; numparams=4 is_vararg=0 nups=0 maxstack=6
+  ; code=7 consts=2 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'is_mouse_release'
+  ;   K[1] = 'activate_selected_item'
+  ; instructions:
+  0001 [line None] SELF       A=4   B=1   C=256 Bx=768    sBx=-130303 raw=0x00C0010B ; R1, K[0]='is_mouse_release'
+  0002 [line None] CALL       A=4   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100811C ; func=R4 args=2 rets=2
+  0003 [line None] TEST       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000011A ; A=4 B=0 C=0
+  0004 [line None] JMP        A=0   B=256 C=1   Bx=131073 sBx=2       raw=0x80004016 ; target=7
+  0005 [line None] SELF       A=4   B=0   C=257 Bx=257    sBx=-130814 raw=0x0040410B ; R0, K[1]='activate_selected_item'
+  0006 [line None] CALL       A=4   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100411C ; func=R4 args=2 rets=1
+  0007 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/MENU/HUD.LOL.4
+  ; source=None
+  ; linedefined=34 lastlinedefined=41
+  ; numparams=1 is_vararg=0 nups=0 maxstack=5
+  ; code=14 consts=5 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'on_push'
+  ;   K[1] = 'set_alpha'
+  ;   K[2] = 0.0
+  ;   K[3] = 255.0
+  ;   K[4] = 0.25
+  ; instructions:
+  0001 [line None] GETTABLE   A=1   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400046 ; R0, K[0]='on_push'
+  0002 [line None] TEST       A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000005A ; A=1 B=0 C=0
+  0003 [line None] JMP        A=0   B=256 C=2   Bx=131074 sBx=3       raw=0x80008016 ; target=7
+  0004 [line None] GETTABLE   A=1   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400046 ; R0, K[0]='on_push'
+  0005 [line None] MOVE       A=2   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000080 ; A=2 B=0 C=0
+  0006 [line None] CALL       A=1   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100405C ; func=R1 args=2 rets=1
+  0007 [line None] SELF       A=1   B=0   C=257 Bx=257    sBx=-130814 raw=0x0040404B ; R0, K[1]='set_alpha'
+  0008 [line None] LOADK      A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C1 ; 0.0
+  0009 [line None] CALL       A=1   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180405C ; func=R1 args=3 rets=1
+  0010 [line None] SELF       A=1   B=0   C=257 Bx=257    sBx=-130814 raw=0x0040404B ; R0, K[1]='set_alpha'
+  0011 [line None] LOADK      A=3   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C0C1 ; 255.0
+  0012 [line None] LOADK      A=4   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010101 ; 0.25
+  0013 [line None] CALL       A=1   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200405C ; func=R1 args=4 rets=1
+  0014 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/MENU/HUD.LOL.5
+  ; source=None
+  ; linedefined=43 lastlinedefined=47
+  ; numparams=1 is_vararg=0 nups=0 maxstack=3
+  ; code=7 consts=1 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'on_pop'
+  ; instructions:
+  0001 [line None] GETTABLE   A=1   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400046 ; R0, K[0]='on_pop'
+  0002 [line None] TEST       A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000005A ; A=1 B=0 C=0
+  0003 [line None] JMP        A=0   B=256 C=2   Bx=131074 sBx=3       raw=0x80008016 ; target=7
+  0004 [line None] GETTABLE   A=1   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400046 ; R0, K[0]='on_pop'
+  0005 [line None] MOVE       A=2   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000080 ; A=2 B=0 C=0
+  0006 [line None] CALL       A=1   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100405C ; func=R1 args=2 rets=1
+  0007 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/MENU/HUD.LOL.6
+  ; source=None
+  ; linedefined=49 lastlinedefined=53
+  ; numparams=1 is_vararg=0 nups=0 maxstack=3
+  ; code=7 consts=1 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'on_refresh'
+  ; instructions:
+  0001 [line None] GETTABLE   A=1   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400046 ; R0, K[0]='on_refresh'
+  0002 [line None] TEST       A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000005A ; A=1 B=0 C=0
+  0003 [line None] JMP        A=0   B=256 C=2   Bx=131074 sBx=3       raw=0x80008016 ; target=7
+  0004 [line None] GETTABLE   A=1   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400046 ; R0, K[0]='on_refresh'
+  0005 [line None] MOVE       A=2   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000080 ; A=2 B=0 C=0
+  0006 [line None] CALL       A=1   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100405C ; func=R1 args=2 rets=1
+  0007 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/MENU/HUD.LOL.7
+  ; source=None
+  ; linedefined=55 lastlinedefined=59
+  ; numparams=2 is_vararg=0 nups=0 maxstack=5
+  ; code=8 consts=1 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'on_focus'
+  ; instructions:
+  0001 [line None] GETTABLE   A=2   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400086 ; R0, K[0]='on_focus'
+  0002 [line None] TEST       A=2   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000009A ; A=2 B=0 C=0
+  0003 [line None] JMP        A=0   B=256 C=3   Bx=131075 sBx=4       raw=0x8000C016 ; target=8
+  0004 [line None] GETTABLE   A=2   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400086 ; R0, K[0]='on_focus'
+  0005 [line None] MOVE       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C0 ; A=3 B=0 C=0
+  0006 [line None] MOVE       A=4   B=1   C=0   Bx=512    sBx=-130559 raw=0x00800100 ; A=4 B=1 C=0
+  0007 [line None] CALL       A=2   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180409C ; func=R2 args=3 rets=1
+  0008 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/MENU/HUD.LOL.8
+  ; source=None
+  ; linedefined=61 lastlinedefined=65
+  ; numparams=1 is_vararg=0 nups=0 maxstack=3
+  ; code=7 consts=1 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'on_update'
+  ; instructions:
+  0001 [line None] GETTABLE   A=1   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400046 ; R0, K[0]='on_update'
+  0002 [line None] TEST       A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000005A ; A=1 B=0 C=0
+  0003 [line None] JMP        A=0   B=256 C=2   Bx=131074 sBx=3       raw=0x80008016 ; target=7
+  0004 [line None] GETTABLE   A=1   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400046 ; R0, K[0]='on_update'
+  0005 [line None] MOVE       A=2   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000080 ; A=2 B=0 C=0
+  0006 [line None] CALL       A=1   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100405C ; func=R1 args=2 rets=1
+  0007 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/MENU/HUD.LOL.9
+  ; source=None
+  ; linedefined=67 lastlinedefined=71
+  ; numparams=1 is_vararg=0 nups=0 maxstack=3
+  ; code=7 consts=1 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'on_enable'
+  ; instructions:
+  0001 [line None] GETTABLE   A=1   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400046 ; R0, K[0]='on_enable'
+  0002 [line None] TEST       A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000005A ; A=1 B=0 C=0
+  0003 [line None] JMP        A=0   B=256 C=2   Bx=131074 sBx=3       raw=0x80008016 ; target=7
+  0004 [line None] GETTABLE   A=1   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400046 ; R0, K[0]='on_enable'
+  0005 [line None] MOVE       A=2   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000080 ; A=2 B=0 C=0
+  0006 [line None] CALL       A=1   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100405C ; func=R1 args=2 rets=1
+  0007 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/MENU/HUD.LOL.10
+  ; source=None
+  ; linedefined=73 lastlinedefined=77
+  ; numparams=1 is_vararg=0 nups=0 maxstack=3
+  ; code=7 consts=1 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'on_dialog'
+  ; instructions:
+  0001 [line None] GETTABLE   A=1   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400046 ; R0, K[0]='on_dialog'
+  0002 [line None] TEST       A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000005A ; A=1 B=0 C=0
+  0003 [line None] JMP        A=0   B=256 C=2   Bx=131074 sBx=3       raw=0x80008016 ; target=7
+  0004 [line None] GETTABLE   A=1   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400046 ; R0, K[0]='on_dialog'
+  0005 [line None] MOVE       A=2   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000080 ; A=2 B=0 C=0
+  0006 [line None] CALL       A=1   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100405C ; func=R1 args=2 rets=1
+  0007 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/MENU/HUD.LOL.11
+  ; source=None
+  ; linedefined=79 lastlinedefined=83
+  ; numparams=1 is_vararg=0 nups=0 maxstack=3
+  ; code=7 consts=1 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'on_disable'
+  ; instructions:
+  0001 [line None] GETTABLE   A=1   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400046 ; R0, K[0]='on_disable'
+  0002 [line None] TEST       A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000005A ; A=1 B=0 C=0
+  0003 [line None] JMP        A=0   B=256 C=2   Bx=131074 sBx=3       raw=0x80008016 ; target=7
+  0004 [line None] GETTABLE   A=1   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400046 ; R0, K[0]='on_disable'
+  0005 [line None] MOVE       A=2   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000080 ; A=2 B=0 C=0
+  0006 [line None] CALL       A=1   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100405C ; func=R1 args=2 rets=1
+  0007 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/MENU/HUD.LOL.12
+  ; source=None
+  ; linedefined=85 lastlinedefined=89
+  ; numparams=3 is_vararg=0 nups=0 maxstack=7
+  ; code=9 consts=1 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'on_item_event'
+  ; instructions:
+  0001 [line None] GETTABLE   A=3   B=0   C=256 Bx=256    sBx=-130815 raw=0x004000C6 ; R0, K[0]='on_item_event'
+  0002 [line None] TEST       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000DA ; A=3 B=0 C=0
+  0003 [line None] JMP        A=0   B=256 C=4   Bx=131076 sBx=5       raw=0x80010016 ; target=9
+  0004 [line None] GETTABLE   A=3   B=0   C=256 Bx=256    sBx=-130815 raw=0x004000C6 ; R0, K[0]='on_item_event'
+  0005 [line None] MOVE       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000100 ; A=4 B=0 C=0
+  0006 [line None] MOVE       A=5   B=1   C=0   Bx=512    sBx=-130559 raw=0x00800140 ; A=5 B=1 C=0
+  0007 [line None] MOVE       A=6   B=2   C=0   Bx=1024   sBx=-130047 raw=0x01000180 ; A=6 B=2 C=0
+  0008 [line None] CALL       A=3   B=4   C=1   Bx=2049   sBx=-129022 raw=0x020040DC ; func=R3 args=4 rets=1
+  0009 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/MENU/HUD.LOL.13
+  ; source=None
+  ; linedefined=91 lastlinedefined=96
+  ; numparams=3 is_vararg=0 nups=0 maxstack=7
+  ; code=10 consts=1 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'on_message'
+  ; instructions:
+  0001 [line None] GETTABLE   A=3   B=0   C=256 Bx=256    sBx=-130815 raw=0x004000C6 ; R0, K[0]='on_message'
+  0002 [line None] TEST       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000DA ; A=3 B=0 C=0
+  0003 [line None] JMP        A=0   B=256 C=5   Bx=131077 sBx=6       raw=0x80014016 ; target=10
+  0004 [line None] GETTABLE   A=3   B=0   C=256 Bx=256    sBx=-130815 raw=0x004000C6 ; R0, K[0]='on_message'
+  0005 [line None] MOVE       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000100 ; A=4 B=0 C=0
+  0006 [line None] MOVE       A=5   B=1   C=0   Bx=512    sBx=-130559 raw=0x00800140 ; A=5 B=1 C=0
+  0007 [line None] MOVE       A=6   B=2   C=0   Bx=1024   sBx=-130047 raw=0x01000180 ; A=6 B=2 C=0
+  0008 [line None] TAILCALL   A=3   B=4   C=0   Bx=2048   sBx=-129023 raw=0x020000DD ; func=R3 args=4 rets=0
+  0009 [line None] RETURN     A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000DE ; A=3 B=0 C=0
+  0010 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0

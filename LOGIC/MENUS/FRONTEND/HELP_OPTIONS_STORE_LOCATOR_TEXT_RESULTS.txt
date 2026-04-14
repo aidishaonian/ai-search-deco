@@ -1,0 +1,99 @@
+; file=LOGIC/MENUS/FRONTEND/HELP_OPTIONS_STORE_LOCATOR_TEXT_RESULTS.LOL
+; lua_signature=\x1bLua
+; version=0x51
+; format=0x5F
+; endianness=little
+; int_size=4
+; size_t_size=4
+; instruction_size=4
+; number_size=8
+; integral_flag=0
+
+; ============================================================
+; PROTO LOGIC/MENUS/FRONTEND/HELP_OPTIONS_STORE_LOCATOR_TEXT_RESULTS.LOL
+; source=None
+; linedefined=0 lastlinedefined=0
+; numparams=0 is_vararg=2 nups=0 maxstack=4
+; code=17 consts=8 protos=1 lineinfo=0 locvars=0 upvalues=0
+; constants:
+;   K[0] = 'module'
+;   K[1] = 'lube'
+;   K[2] = 'menu_instance'
+;   K[3] = 'lube.menu.grid'
+;   K[4] = 0.0
+;   K[5] = 'on_message'
+;   K[6] = 'content'
+;   K[7] = 'items'
+; instructions:
+0001 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'module'
+0002 [line None] VARARG     A=1   B=2   C=0   Bx=1024   sBx=-130047 raw=0x01000065 ; A=1 B=2 C=0
+0003 [line None] GETGLOBAL  A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004085 ; 'lube'
+0004 [line None] GETTABLE   A=2   B=2   C=258 Bx=1282   sBx=-129789 raw=0x01408086 ; R2, K[2]='menu_instance'
+0005 [line None] LOADK      A=3   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C0C1 ; 'lube.menu.grid'
+0006 [line None] CALL       A=2   B=2   C=0   Bx=1024   sBx=-130047 raw=0x0100009C ; func=R2 args=2 rets=0
+0007 [line None] CALL       A=0   B=0   C=1   Bx=1      sBx=-131070 raw=0x0000401C ; func=R0 args=0 rets=1
+0008 [line None] LOADK      A=0   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010001 ; 0.0
+0009 [line None] CLOSURE    A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000064 ; proto[0]
+0010 [line None] MOVE       A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000000 ; A=0 B=0 C=0
+0011 [line None] SETGLOBAL  A=1   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014047 ; 'on_message'
+0012 [line None] GETGLOBAL  A=1   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018045 ; 'content'
+0013 [line None] NEWTABLE   A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x0000408A
+0014 [line None] NEWTABLE   A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000CA
+0015 [line None] SETTABLE   A=2   B=263 C=3   Bx=134659 sBx=3588    raw=0x8380C089 ; K[7]='items', R3
+0016 [line None] CALL       A=1   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100405C ; func=R1 args=2 rets=1
+0017 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/FRONTEND/HELP_OPTIONS_STORE_LOCATOR_TEXT_RESULTS.LOL.0
+  ; source=None
+  ; linedefined=5 lastlinedefined=19
+  ; numparams=3 is_vararg=0 nups=1 maxstack=8
+  ; code=35 consts=11 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'message'
+  ;   K[1] = 'set_values'
+  ;   K[2] = 'addressIndex'
+  ;   K[3] = 'activate'
+  ;   K[4] = 'metrics'
+  ;   K[5] = 'GetNumAddresses'
+  ;   K[6] = 'OpenBrowser'
+  ;   K[7] = 'GetStoreUrl'
+  ;   K[8] = 'ui'
+  ;   K[9] = 'is_ANDROID_version'
+  ;   K[10] = 'pop'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'message'
+  0002 [line None] GETTABLE   A=3   B=3   C=257 Bx=1793   sBx=-129278 raw=0x01C040C6 ; R3, K[1]='set_values'
+  0003 [line None] EQ         A=0   B=1   C=3   Bx=515    sBx=-130556 raw=0x0080C017 ; R1, R3
+  0004 [line None] JMP        A=0   B=256 C=4   Bx=131076 sBx=5       raw=0x80010016 ; target=10
+  0005 [line None] GETTABLE   A=3   B=2   C=258 Bx=1282   sBx=-129789 raw=0x014080C6 ; R2, K[2]='addressIndex'
+  0006 [line None] TEST       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000DA ; A=3 B=0 C=0
+  0007 [line None] JMP        A=0   B=256 C=1   Bx=131073 sBx=2       raw=0x80004016 ; target=10
+  0008 [line None] GETTABLE   A=3   B=2   C=258 Bx=1282   sBx=-129789 raw=0x014080C6 ; R2, K[2]='addressIndex'
+  0009 [line None] SETUPVAL   A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C8 ; A=3 B=0 C=0
+  0010 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'message'
+  0011 [line None] GETTABLE   A=3   B=3   C=259 Bx=1795   sBx=-129276 raw=0x01C0C0C6 ; R3, K[3]='activate'
+  0012 [line None] EQ         A=0   B=1   C=3   Bx=515    sBx=-130556 raw=0x0080C017 ; R1, R3
+  0013 [line None] JMP        A=0   B=256 C=20  Bx=131092 sBx=21      raw=0x80050016 ; target=35
+  0014 [line None] GETUPVAL   A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C4 ; A=3 B=0 C=0
+  0015 [line None] GETGLOBAL  A=4   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010105 ; 'metrics'
+  0016 [line None] SELF       A=4   B=4   C=261 Bx=2309   sBx=-128762 raw=0x0241410B ; R4, K[5]='GetNumAddresses'
+  0017 [line None] CALL       A=4   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100811C ; func=R4 args=2 rets=2
+  0018 [line None] LT         A=0   B=3   C=4   Bx=1540   sBx=-129531 raw=0x01810018 ; R3, R4
+  0019 [line None] JMP        A=0   B=256 C=14  Bx=131086 sBx=15      raw=0x80038016 ; target=35
+  0020 [line None] GETGLOBAL  A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100C5 ; 'metrics'
+  0021 [line None] SELF       A=3   B=3   C=262 Bx=1798   sBx=-129273 raw=0x01C180CB ; R3, K[6]='OpenBrowser'
+  0022 [line None] GETGLOBAL  A=5   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010145 ; 'metrics'
+  0023 [line None] SELF       A=5   B=5   C=263 Bx=2823   sBx=-128248 raw=0x02C1C14B ; R5, K[7]='GetStoreUrl'
+  0024 [line None] GETUPVAL   A=7   B=0   C=0   Bx=0      sBx=-131071 raw=0x000001C4 ; A=7 B=0 C=0
+  0025 [line None] CALL       A=5   B=3   C=0   Bx=1536   sBx=-129535 raw=0x0180015C ; func=R5 args=3 rets=0
+  0026 [line None] CALL       A=3   B=0   C=1   Bx=1      sBx=-131070 raw=0x000040DC ; func=R3 args=0 rets=1
+  0027 [line None] GETGLOBAL  A=3   B=0   C=8   Bx=8      sBx=-131063 raw=0x000200C5 ; 'ui'
+  0028 [line None] SELF       A=3   B=3   C=265 Bx=1801   sBx=-129270 raw=0x01C240CB ; R3, K[9]='is_ANDROID_version'
+  0029 [line None] CALL       A=3   B=2   C=2   Bx=1026   sBx=-130045 raw=0x010080DC ; func=R3 args=2 rets=2
+  0030 [line None] TEST       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000DA ; A=3 B=0 C=0
+  0031 [line None] JMP        A=0   B=256 C=2   Bx=131074 sBx=3       raw=0x80008016 ; target=35
+  0032 [line None] GETGLOBAL  A=3   B=0   C=8   Bx=8      sBx=-131063 raw=0x000200C5 ; 'ui'
+  0033 [line None] SELF       A=3   B=3   C=266 Bx=1802   sBx=-129269 raw=0x01C280CB ; R3, K[10]='pop'
+  0034 [line None] CALL       A=3   B=2   C=1   Bx=1025   sBx=-130046 raw=0x010040DC ; func=R3 args=2 rets=1
+  0035 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0

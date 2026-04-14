@@ -1,0 +1,497 @@
+; file=LAYOUT/H1080_DEFAULT/MENUS/FRONTEND/PLAYER_STATUS_STATS_LAYOUT.LOL
+; lua_signature=\x1bLua
+; version=0x51
+; format=0x5F
+; endianness=little
+; int_size=4
+; size_t_size=4
+; instruction_size=4
+; number_size=8
+; integral_flag=0
+
+; ============================================================
+; PROTO LAYOUT/H1080_DEFAULT/MENUS/FRONTEND/PLAYER_STATUS_STATS_LAYOUT.LOL
+; source=None
+; linedefined=0 lastlinedefined=0
+; numparams=0 is_vararg=2 nups=0 maxstack=30
+; code=375 consts=103 protos=0 lineinfo=0 locvars=0 upvalues=0
+; constants:
+;   K[0] = 'module'
+;   K[1] = 'lube'
+;   K[2] = 'menu_layout'
+;   K[3] = 'content'
+;   K[4] = 'class'
+;   K[5] = 'lube.menu.list_with_button_bar'
+;   K[6] = 'items'
+;   K[7] = 'PWbg'
+;   K[8] = 'x'
+;   K[9] = 0.0
+;   K[10] = 'y'
+;   K[11] = 'w'
+;   K[12] = 1920.0
+;   K[13] = 'h'
+;   K[14] = 1080.0
+;   K[15] = 'header_mov'
+;   K[16] = 'id'
+;   K[17] = 'HEADER'
+;   K[18] = -400.0
+;   K[19] = 65.0
+;   K[20] = 'Faded_Panel'
+;   K[21] = 'STATS_BG'
+;   K[22] = 30.0
+;   K[23] = 1200.0
+;   K[24] = 450.0
+;   K[25] = 'Faded_Panel_left'
+;   K[26] = 'player_name_panel'
+;   K[27] = -294.0
+;   K[28] = -300.0
+;   K[29] = 350.0
+;   K[30] = 50.0
+;   K[31] = 'text'
+;   K[32] = 'PLAYER_NAME'
+;   K[33] = -270.0
+;   K[34] = 300.0
+;   K[35] = 'font'
+;   K[36] = 'title_sm'
+;   K[37] = 'txt'
+;   K[38] = 'UI_PLAYER_TITLE'
+;   K[39] = 'alignment'
+;   K[40] = 'text_alignment'
+;   K[41] = 'left'
+;   K[42] = 'avatar_square'
+;   K[43] = 'avatar'
+;   K[44] = -520.0
+;   K[45] = 256.0
+;   K[46] = 'cam_unlocked_highlight'
+;   K[47] = 250.0
+;   K[48] = 'goldDivider'
+;   K[49] = 'TOP_DIVIDER'
+;   K[50] = -10.0
+;   K[51] = -100.0
+;   K[52] = 1000.0
+;   K[53] = 4.5
+;   K[54] = 'BOTTOM_DIVIDER'
+;   K[55] = 210.0
+;   K[56] = 'TITLE'
+;   K[57] = 384.75
+;   K[58] = 40.45
+;   K[59] = 'title'
+;   K[60] = 'UI_PROFILE_STATS'
+;   K[61] = 'centre'
+;   K[62] = 'GAMESTATS'
+;   K[63] = -145.0
+;   K[64] = 'UI_PLAYER_STATUS_GAME_STATS'
+;   K[65] = 'win_num'
+;   K[66] = -70.0
+;   K[67] = 850.0
+;   K[68] = 35.0
+;   K[69] = 'desc'
+;   K[70] = 'UI_PLAYER_STATUS_WINS_NUM'
+;   K[71] = 'right'
+;   K[72] = 'lifetotal_num'
+;   K[73] = -30.0
+;   K[74] = 'UI_PLAYER_STATUS_HIGHEST_LIFE_TOTAL_NUM'
+;   K[75] = 'damage_num'
+;   K[76] = 10.0
+;   K[77] = 'UI_PLAYER_STATUS_TOTAL_DAMAGE_IN_A_TURN_NUM'
+;   K[78] = 'creatures_num'
+;   K[79] = 'UI_PLAYER_STATUS_TOTAL_CREATURES_IN_PLAY_NUM'
+;   K[80] = 'persona_num'
+;   K[81] = 90.0
+;   K[82] = 'UI_PERSONA_DESC_UNLOCKED_NUM'
+;   K[83] = 'titles_num'
+;   K[84] = 130.0
+;   K[85] = 'UI_TITLES_DESC_UNLOCKED_NUM'
+;   K[86] = 'achievements_num'
+;   K[87] = 170.0
+;   K[88] = 'UI_ACHIEVEMENTS_DESC_UNLOCKED_NUM'
+;   K[89] = 'wins'
+;   K[90] = 'UI_PLAYER_STATUS_WINS'
+;   K[91] = 'highest_total_life'
+;   K[92] = 'UI_PLAYER_STATUS_HIGHEST_LIFE_TOTAL'
+;   K[93] = 'most_damage'
+;   K[94] = 'UI_PLAYER_STATUS_TOTAL_DAMAGE_IN_A_TURN'
+;   K[95] = 'most_creatures'
+;   K[96] = 'UI_PLAYER_STATUS_TOTAL_CREATURES_IN_PLAY'
+;   K[97] = 'personas_unlocked'
+;   K[98] = 'UI_PERSONA_DESC_UNLOCKED'
+;   K[99] = 'titles'
+;   K[100] = 'UI_TITLES_UNLOCKED'
+;   K[101] = 'achievements'
+;   K[102] = 'UI_ACHIEVEMENTS_DESC_UNLOCKED'
+; instructions:
+0001 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'module'
+0002 [line None] VARARG     A=1   B=2   C=0   Bx=1024   sBx=-130047 raw=0x01000065 ; A=1 B=2 C=0
+0003 [line None] GETGLOBAL  A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004085 ; 'lube'
+0004 [line None] GETTABLE   A=2   B=2   C=258 Bx=1282   sBx=-129789 raw=0x01408086 ; R2, K[2]='menu_layout'
+0005 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0006 [line None] GETGLOBAL  A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C005 ; 'content'
+0007 [line None] NEWTABLE   A=1   B=0   C=2   Bx=2      sBx=-131069 raw=0x0000804A
+0008 [line None] SETTABLE   A=1   B=260 C=261 Bx=133381 sBx=2310    raw=0x82414049 ; K[4]='class', K[5]='lube.menu.list_with_button_bar'
+0009 [line None] NEWTABLE   A=2   B=20  C=0   Bx=10240  sBx=-120831 raw=0x0A00008A
+0010 [line None] GETGLOBAL  A=3   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C0C5 ; 'PWbg'
+0011 [line None] NEWTABLE   A=4   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001010A
+0012 [line None] SETTABLE   A=4   B=264 C=265 Bx=135433 sBx=4362    raw=0x84424109 ; K[8]='x', K[9]=0.0
+0013 [line None] SETTABLE   A=4   B=266 C=265 Bx=136457 sBx=5386    raw=0x85424109 ; K[10]='y', K[9]=0.0
+0014 [line None] SETTABLE   A=4   B=267 C=268 Bx=136972 sBx=5901    raw=0x85C30109 ; K[11]='w', K[12]=1920.0
+0015 [line None] SETTABLE   A=4   B=269 C=270 Bx=137998 sBx=6927    raw=0x86C38109 ; K[13]='h', K[14]=1080.0
+0016 [line None] CALL       A=3   B=2   C=2   Bx=1026   sBx=-130045 raw=0x010080DC ; func=R3 args=2 rets=2
+0017 [line None] GETGLOBAL  A=4   B=0   C=15  Bx=15     sBx=-131056 raw=0x0003C105 ; 'header_mov'
+0018 [line None] NEWTABLE   A=5   B=0   C=5   Bx=5      sBx=-131066 raw=0x0001414A
+0019 [line None] GETGLOBAL  A=6   B=0   C=16  Bx=16     sBx=-131055 raw=0x00040185 ; 'id'
+0020 [line None] GETTABLE   A=6   B=6   C=273 Bx=3345   sBx=-127726 raw=0x03444186 ; R6, K[17]='HEADER'
+0021 [line None] SETTABLE   A=5   B=272 C=6   Bx=139270 sBx=8199    raw=0x88018149 ; K[16]='id', R6
+0022 [line None] SETTABLE   A=5   B=264 C=265 Bx=135433 sBx=4362    raw=0x84424149 ; K[8]='x', K[9]=0.0
+0023 [line None] SETTABLE   A=5   B=266 C=274 Bx=136466 sBx=5395    raw=0x85448149 ; K[10]='y', K[18]=-400.0
+0024 [line None] SETTABLE   A=5   B=267 C=268 Bx=136972 sBx=5901    raw=0x85C30149 ; K[11]='w', K[12]=1920.0
+0025 [line None] SETTABLE   A=5   B=269 C=275 Bx=138003 sBx=6932    raw=0x86C4C149 ; K[13]='h', K[19]=65.0
+0026 [line None] CALL       A=4   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100811C ; func=R4 args=2 rets=2
+0027 [line None] GETGLOBAL  A=5   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050145 ; 'Faded_Panel'
+0028 [line None] NEWTABLE   A=6   B=0   C=5   Bx=5      sBx=-131066 raw=0x0001418A
+0029 [line None] GETGLOBAL  A=7   B=0   C=16  Bx=16     sBx=-131055 raw=0x000401C5 ; 'id'
+0030 [line None] GETTABLE   A=7   B=7   C=277 Bx=3861   sBx=-127210 raw=0x03C541C6 ; R7, K[21]='STATS_BG'
+0031 [line None] SETTABLE   A=6   B=272 C=7   Bx=139271 sBx=8200    raw=0x8801C189 ; K[16]='id', R7
+0032 [line None] SETTABLE   A=6   B=264 C=265 Bx=135433 sBx=4362    raw=0x84424189 ; K[8]='x', K[9]=0.0
+0033 [line None] SETTABLE   A=6   B=266 C=278 Bx=136470 sBx=5399    raw=0x85458189 ; K[10]='y', K[22]=30.0
+0034 [line None] SETTABLE   A=6   B=267 C=279 Bx=136983 sBx=5912    raw=0x85C5C189 ; K[11]='w', K[23]=1200.0
+0035 [line None] SETTABLE   A=6   B=269 C=280 Bx=138008 sBx=6937    raw=0x86C60189 ; K[13]='h', K[24]=450.0
+0036 [line None] CALL       A=5   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100815C ; func=R5 args=2 rets=2
+0037 [line None] GETGLOBAL  A=6   B=0   C=25  Bx=25     sBx=-131046 raw=0x00064185 ; 'Faded_Panel_left'
+0038 [line None] NEWTABLE   A=7   B=0   C=5   Bx=5      sBx=-131066 raw=0x000141CA
+0039 [line None] GETGLOBAL  A=8   B=0   C=26  Bx=26     sBx=-131045 raw=0x00068205 ; 'player_name_panel'
+0040 [line None] SETTABLE   A=7   B=272 C=8   Bx=139272 sBx=8201    raw=0x880201C9 ; K[16]='id', R8
+0041 [line None] SETTABLE   A=7   B=264 C=283 Bx=135451 sBx=4380    raw=0x8446C1C9 ; K[8]='x', K[27]=-294.0
+0042 [line None] SETTABLE   A=7   B=266 C=284 Bx=136476 sBx=5405    raw=0x854701C9 ; K[10]='y', K[28]=-300.0
+0043 [line None] SETTABLE   A=7   B=267 C=285 Bx=136989 sBx=5918    raw=0x85C741C9 ; K[11]='w', K[29]=350.0
+0044 [line None] SETTABLE   A=7   B=269 C=286 Bx=138014 sBx=6943    raw=0x86C781C9 ; K[13]='h', K[30]=50.0
+0045 [line None] CALL       A=6   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100819C ; func=R6 args=2 rets=2
+0046 [line None] GETGLOBAL  A=7   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C1C5 ; 'text'
+0047 [line None] NEWTABLE   A=8   B=0   C=8   Bx=8      sBx=-131063 raw=0x0002020A
+0048 [line None] GETGLOBAL  A=9   B=0   C=16  Bx=16     sBx=-131055 raw=0x00040245 ; 'id'
+0049 [line None] GETTABLE   A=9   B=9   C=288 Bx=4896   sBx=-126175 raw=0x04C80246 ; R9, K[32]='PLAYER_NAME'
+0050 [line None] SETTABLE   A=8   B=272 C=9   Bx=139273 sBx=8202    raw=0x88024209 ; K[16]='id', R9
+0051 [line None] SETTABLE   A=8   B=264 C=289 Bx=135457 sBx=4386    raw=0x84484209 ; K[8]='x', K[33]=-270.0
+0052 [line None] SETTABLE   A=8   B=266 C=284 Bx=136476 sBx=5405    raw=0x85470209 ; K[10]='y', K[28]=-300.0
+0053 [line None] SETTABLE   A=8   B=267 C=290 Bx=136994 sBx=5923    raw=0x85C88209 ; K[11]='w', K[34]=300.0
+0054 [line None] SETTABLE   A=8   B=269 C=286 Bx=138014 sBx=6943    raw=0x86C78209 ; K[13]='h', K[30]=50.0
+0055 [line None] SETTABLE   A=8   B=291 C=292 Bx=149284 sBx=18213   raw=0x91C90209 ; K[35]='font', K[36]='title_sm'
+0056 [line None] GETGLOBAL  A=9   B=0   C=37  Bx=37     sBx=-131034 raw=0x00094245 ; 'txt'
+0057 [line None] GETTABLE   A=9   B=9   C=294 Bx=4902   sBx=-126169 raw=0x04C98246 ; R9, K[38]='UI_PLAYER_TITLE'
+0058 [line None] SETTABLE   A=8   B=287 C=9   Bx=146953 sBx=15882   raw=0x8F824209 ; K[31]='text', R9
+0059 [line None] GETGLOBAL  A=9   B=0   C=40  Bx=40     sBx=-131031 raw=0x000A0245 ; 'text_alignment'
+0060 [line None] GETTABLE   A=9   B=9   C=297 Bx=4905   sBx=-126166 raw=0x04CA4246 ; R9, K[41]='left'
+0061 [line None] SETTABLE   A=8   B=295 C=9   Bx=151049 sBx=19978   raw=0x93824209 ; K[39]='alignment', R9
+0062 [line None] CALL       A=7   B=2   C=2   Bx=1026   sBx=-130045 raw=0x010081DC ; func=R7 args=2 rets=2
+0063 [line None] GETGLOBAL  A=8   B=0   C=42  Bx=42     sBx=-131029 raw=0x000A8205 ; 'avatar_square'
+0064 [line None] NEWTABLE   A=9   B=0   C=5   Bx=5      sBx=-131066 raw=0x0001424A
+0065 [line None] GETGLOBAL  A=10  B=0   C=16  Bx=16     sBx=-131055 raw=0x00040285 ; 'id'
+0066 [line None] GETTABLE   A=10  B=10  C=299 Bx=5419   sBx=-125652 raw=0x054AC286 ; R10, K[43]='avatar'
+0067 [line None] SETTABLE   A=9   B=272 C=10  Bx=139274 sBx=8203    raw=0x88028249 ; K[16]='id', R10
+0068 [line None] SETTABLE   A=9   B=264 C=300 Bx=135468 sBx=4397    raw=0x844B0249 ; K[8]='x', K[44]=-520.0
+0069 [line None] SETTABLE   A=9   B=266 C=284 Bx=136476 sBx=5405    raw=0x85470249 ; K[10]='y', K[28]=-300.0
+0070 [line None] SETTABLE   A=9   B=267 C=301 Bx=137005 sBx=5934    raw=0x85CB4249 ; K[11]='w', K[45]=256.0
+0071 [line None] SETTABLE   A=9   B=269 C=301 Bx=138029 sBx=6958    raw=0x86CB4249 ; K[13]='h', K[45]=256.0
+0072 [line None] CALL       A=8   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100821C ; func=R8 args=2 rets=2
+0073 [line None] GETGLOBAL  A=9   B=0   C=46  Bx=46     sBx=-131025 raw=0x000B8245 ; 'cam_unlocked_highlight'
+0074 [line None] NEWTABLE   A=10  B=0   C=4   Bx=4      sBx=-131067 raw=0x0001028A
+0075 [line None] SETTABLE   A=10  B=264 C=300 Bx=135468 sBx=4397    raw=0x844B0289 ; K[8]='x', K[44]=-520.0
+0076 [line None] SETTABLE   A=10  B=266 C=284 Bx=136476 sBx=5405    raw=0x85470289 ; K[10]='y', K[28]=-300.0
+0077 [line None] SETTABLE   A=10  B=267 C=303 Bx=137007 sBx=5936    raw=0x85CBC289 ; K[11]='w', K[47]=250.0
+0078 [line None] SETTABLE   A=10  B=269 C=303 Bx=138031 sBx=6960    raw=0x86CBC289 ; K[13]='h', K[47]=250.0
+0079 [line None] CALL       A=9   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100825C ; func=R9 args=2 rets=2
+0080 [line None] GETGLOBAL  A=10  B=0   C=48  Bx=48     sBx=-131023 raw=0x000C0285 ; 'goldDivider'
+0081 [line None] NEWTABLE   A=11  B=0   C=5   Bx=5      sBx=-131066 raw=0x000142CA
+0082 [line None] GETGLOBAL  A=12  B=0   C=16  Bx=16     sBx=-131055 raw=0x00040305 ; 'id'
+0083 [line None] GETTABLE   A=12  B=12  C=305 Bx=6449   sBx=-124622 raw=0x064C4306 ; R12, K[49]='TOP_DIVIDER'
+0084 [line None] SETTABLE   A=11  B=272 C=12  Bx=139276 sBx=8205    raw=0x880302C9 ; K[16]='id', R12
+0085 [line None] SETTABLE   A=11  B=264 C=306 Bx=135474 sBx=4403    raw=0x844C82C9 ; K[8]='x', K[50]=-10.0
+0086 [line None] SETTABLE   A=11  B=266 C=307 Bx=136499 sBx=5428    raw=0x854CC2C9 ; K[10]='y', K[51]=-100.0
+0087 [line None] SETTABLE   A=11  B=267 C=308 Bx=137012 sBx=5941    raw=0x85CD02C9 ; K[11]='w', K[52]=1000.0
+0088 [line None] SETTABLE   A=11  B=269 C=309 Bx=138037 sBx=6966    raw=0x86CD42C9 ; K[13]='h', K[53]=4.5
+0089 [line None] CALL       A=10  B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100829C ; func=R10 args=2 rets=2
+0090 [line None] GETGLOBAL  A=11  B=0   C=48  Bx=48     sBx=-131023 raw=0x000C02C5 ; 'goldDivider'
+0091 [line None] NEWTABLE   A=12  B=0   C=5   Bx=5      sBx=-131066 raw=0x0001430A
+0092 [line None] GETGLOBAL  A=13  B=0   C=16  Bx=16     sBx=-131055 raw=0x00040345 ; 'id'
+0093 [line None] GETTABLE   A=13  B=13  C=310 Bx=6966   sBx=-124105 raw=0x06CD8346 ; R13, K[54]='BOTTOM_DIVIDER'
+0094 [line None] SETTABLE   A=12  B=272 C=13  Bx=139277 sBx=8206    raw=0x88034309 ; K[16]='id', R13
+0095 [line None] SETTABLE   A=12  B=264 C=306 Bx=135474 sBx=4403    raw=0x844C8309 ; K[8]='x', K[50]=-10.0
+0096 [line None] SETTABLE   A=12  B=266 C=311 Bx=136503 sBx=5432    raw=0x854DC309 ; K[10]='y', K[55]=210.0
+0097 [line None] SETTABLE   A=12  B=267 C=308 Bx=137012 sBx=5941    raw=0x85CD0309 ; K[11]='w', K[52]=1000.0
+0098 [line None] SETTABLE   A=12  B=269 C=309 Bx=138037 sBx=6966    raw=0x86CD4309 ; K[13]='h', K[53]=4.5
+0099 [line None] CALL       A=11  B=2   C=2   Bx=1026   sBx=-130045 raw=0x010082DC ; func=R11 args=2 rets=2
+0100 [line None] GETGLOBAL  A=12  B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C305 ; 'text'
+0101 [line None] NEWTABLE   A=13  B=0   C=8   Bx=8      sBx=-131063 raw=0x0002034A
+0102 [line None] GETGLOBAL  A=14  B=0   C=16  Bx=16     sBx=-131055 raw=0x00040385 ; 'id'
+0103 [line None] GETTABLE   A=14  B=14  C=312 Bx=7480   sBx=-123591 raw=0x074E0386 ; R14, K[56]='TITLE'
+0104 [line None] SETTABLE   A=13  B=272 C=14  Bx=139278 sBx=8207    raw=0x88038349 ; K[16]='id', R14
+0105 [line None] SETTABLE   A=13  B=264 C=265 Bx=135433 sBx=4362    raw=0x84424349 ; K[8]='x', K[9]=0.0
+0106 [line None] SETTABLE   A=13  B=266 C=274 Bx=136466 sBx=5395    raw=0x85448349 ; K[10]='y', K[18]=-400.0
+0107 [line None] SETTABLE   A=13  B=267 C=313 Bx=137017 sBx=5946    raw=0x85CE4349 ; K[11]='w', K[57]=384.75
+0108 [line None] SETTABLE   A=13  B=269 C=314 Bx=138042 sBx=6971    raw=0x86CE8349 ; K[13]='h', K[58]=40.45
+0109 [line None] SETTABLE   A=13  B=291 C=315 Bx=149307 sBx=18236   raw=0x91CEC349 ; K[35]='font', K[59]='title'
+0110 [line None] GETGLOBAL  A=14  B=0   C=37  Bx=37     sBx=-131034 raw=0x00094385 ; 'txt'
+0111 [line None] GETTABLE   A=14  B=14  C=316 Bx=7484   sBx=-123587 raw=0x074F0386 ; R14, K[60]='UI_PROFILE_STATS'
+0112 [line None] SETTABLE   A=13  B=287 C=14  Bx=146958 sBx=15887   raw=0x8F838349 ; K[31]='text', R14
+0113 [line None] GETGLOBAL  A=14  B=0   C=40  Bx=40     sBx=-131031 raw=0x000A0385 ; 'text_alignment'
+0114 [line None] GETTABLE   A=14  B=14  C=317 Bx=7485   sBx=-123586 raw=0x074F4386 ; R14, K[61]='centre'
+0115 [line None] SETTABLE   A=13  B=295 C=14  Bx=151054 sBx=19983   raw=0x93838349 ; K[39]='alignment', R14
+0116 [line None] CALL       A=12  B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100831C ; func=R12 args=2 rets=2
+0117 [line None] GETGLOBAL  A=13  B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C345 ; 'text'
+0118 [line None] NEWTABLE   A=14  B=0   C=8   Bx=8      sBx=-131063 raw=0x0002038A
+0119 [line None] GETGLOBAL  A=15  B=0   C=16  Bx=16     sBx=-131055 raw=0x000403C5 ; 'id'
+0120 [line None] GETTABLE   A=15  B=15  C=318 Bx=7998   sBx=-123073 raw=0x07CF83C6 ; R15, K[62]='GAMESTATS'
+0121 [line None] SETTABLE   A=14  B=272 C=15  Bx=139279 sBx=8208    raw=0x8803C389 ; K[16]='id', R15
+0122 [line None] SETTABLE   A=14  B=264 C=265 Bx=135433 sBx=4362    raw=0x84424389 ; K[8]='x', K[9]=0.0
+0123 [line None] SETTABLE   A=14  B=266 C=319 Bx=136511 sBx=5440    raw=0x854FC389 ; K[10]='y', K[63]=-145.0
+0124 [line None] SETTABLE   A=14  B=267 C=313 Bx=137017 sBx=5946    raw=0x85CE4389 ; K[11]='w', K[57]=384.75
+0125 [line None] SETTABLE   A=14  B=269 C=314 Bx=138042 sBx=6971    raw=0x86CE8389 ; K[13]='h', K[58]=40.45
+0126 [line None] SETTABLE   A=14  B=291 C=315 Bx=149307 sBx=18236   raw=0x91CEC389 ; K[35]='font', K[59]='title'
+0127 [line None] GETGLOBAL  A=15  B=0   C=37  Bx=37     sBx=-131034 raw=0x000943C5 ; 'txt'
+0128 [line None] GETTABLE   A=15  B=15  C=320 Bx=8000   sBx=-123071 raw=0x07D003C6 ; R15, K[64]='UI_PLAYER_STATUS_GAME_STATS'
+0129 [line None] SETTABLE   A=14  B=287 C=15  Bx=146959 sBx=15888   raw=0x8F83C389 ; K[31]='text', R15
+0130 [line None] GETGLOBAL  A=15  B=0   C=40  Bx=40     sBx=-131031 raw=0x000A03C5 ; 'text_alignment'
+0131 [line None] GETTABLE   A=15  B=15  C=317 Bx=7997   sBx=-123074 raw=0x07CF43C6 ; R15, K[61]='centre'
+0132 [line None] SETTABLE   A=14  B=295 C=15  Bx=151055 sBx=19984   raw=0x9383C389 ; K[39]='alignment', R15
+0133 [line None] CALL       A=13  B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100835C ; func=R13 args=2 rets=2
+0134 [line None] GETGLOBAL  A=14  B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C385 ; 'text'
+0135 [line None] NEWTABLE   A=15  B=0   C=8   Bx=8      sBx=-131063 raw=0x000203CA
+0136 [line None] GETGLOBAL  A=16  B=0   C=16  Bx=16     sBx=-131055 raw=0x00040405 ; 'id'
+0137 [line None] GETTABLE   A=16  B=16  C=321 Bx=8513   sBx=-122558 raw=0x08504406 ; R16, K[65]='win_num'
+0138 [line None] SETTABLE   A=15  B=272 C=16  Bx=139280 sBx=8209    raw=0x880403C9 ; K[16]='id', R16
+0139 [line None] SETTABLE   A=15  B=264 C=265 Bx=135433 sBx=4362    raw=0x844243C9 ; K[8]='x', K[9]=0.0
+0140 [line None] SETTABLE   A=15  B=266 C=322 Bx=136514 sBx=5443    raw=0x855083C9 ; K[10]='y', K[66]=-70.0
+0141 [line None] SETTABLE   A=15  B=267 C=323 Bx=137027 sBx=5956    raw=0x85D0C3C9 ; K[11]='w', K[67]=850.0
+0142 [line None] SETTABLE   A=15  B=269 C=324 Bx=138052 sBx=6981    raw=0x86D103C9 ; K[13]='h', K[68]=35.0
+0143 [line None] SETTABLE   A=15  B=291 C=325 Bx=149317 sBx=18246   raw=0x91D143C9 ; K[35]='font', K[69]='desc'
+0144 [line None] GETGLOBAL  A=16  B=0   C=37  Bx=37     sBx=-131034 raw=0x00094405 ; 'txt'
+0145 [line None] GETTABLE   A=16  B=16  C=326 Bx=8518   sBx=-122553 raw=0x08518406 ; R16, K[70]='UI_PLAYER_STATUS_WINS_NUM'
+0146 [line None] SETTABLE   A=15  B=287 C=16  Bx=146960 sBx=15889   raw=0x8F8403C9 ; K[31]='text', R16
+0147 [line None] GETGLOBAL  A=16  B=0   C=40  Bx=40     sBx=-131031 raw=0x000A0405 ; 'text_alignment'
+0148 [line None] GETTABLE   A=16  B=16  C=327 Bx=8519   sBx=-122552 raw=0x0851C406 ; R16, K[71]='right'
+0149 [line None] SETTABLE   A=15  B=295 C=16  Bx=151056 sBx=19985   raw=0x938403C9 ; K[39]='alignment', R16
+0150 [line None] CALL       A=14  B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100839C ; func=R14 args=2 rets=2
+0151 [line None] GETGLOBAL  A=15  B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C3C5 ; 'text'
+0152 [line None] NEWTABLE   A=16  B=0   C=8   Bx=8      sBx=-131063 raw=0x0002040A
+0153 [line None] GETGLOBAL  A=17  B=0   C=16  Bx=16     sBx=-131055 raw=0x00040445 ; 'id'
+0154 [line None] GETTABLE   A=17  B=17  C=328 Bx=9032   sBx=-122039 raw=0x08D20446 ; R17, K[72]='lifetotal_num'
+0155 [line None] SETTABLE   A=16  B=272 C=17  Bx=139281 sBx=8210    raw=0x88044409 ; K[16]='id', R17
+0156 [line None] SETTABLE   A=16  B=264 C=265 Bx=135433 sBx=4362    raw=0x84424409 ; K[8]='x', K[9]=0.0
+0157 [line None] SETTABLE   A=16  B=266 C=329 Bx=136521 sBx=5450    raw=0x85524409 ; K[10]='y', K[73]=-30.0
+0158 [line None] SETTABLE   A=16  B=267 C=323 Bx=137027 sBx=5956    raw=0x85D0C409 ; K[11]='w', K[67]=850.0
+0159 [line None] SETTABLE   A=16  B=269 C=324 Bx=138052 sBx=6981    raw=0x86D10409 ; K[13]='h', K[68]=35.0
+0160 [line None] SETTABLE   A=16  B=291 C=325 Bx=149317 sBx=18246   raw=0x91D14409 ; K[35]='font', K[69]='desc'
+0161 [line None] GETGLOBAL  A=17  B=0   C=37  Bx=37     sBx=-131034 raw=0x00094445 ; 'txt'
+0162 [line None] GETTABLE   A=17  B=17  C=330 Bx=9034   sBx=-122037 raw=0x08D28446 ; R17, K[74]='UI_PLAYER_STATUS_HIGHEST_LIFE_TOTAL_NUM'
+0163 [line None] SETTABLE   A=16  B=287 C=17  Bx=146961 sBx=15890   raw=0x8F844409 ; K[31]='text', R17
+0164 [line None] GETGLOBAL  A=17  B=0   C=40  Bx=40     sBx=-131031 raw=0x000A0445 ; 'text_alignment'
+0165 [line None] GETTABLE   A=17  B=17  C=327 Bx=9031   sBx=-122040 raw=0x08D1C446 ; R17, K[71]='right'
+0166 [line None] SETTABLE   A=16  B=295 C=17  Bx=151057 sBx=19986   raw=0x93844409 ; K[39]='alignment', R17
+0167 [line None] CALL       A=15  B=2   C=2   Bx=1026   sBx=-130045 raw=0x010083DC ; func=R15 args=2 rets=2
+0168 [line None] GETGLOBAL  A=16  B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C405 ; 'text'
+0169 [line None] NEWTABLE   A=17  B=0   C=8   Bx=8      sBx=-131063 raw=0x0002044A
+0170 [line None] GETGLOBAL  A=18  B=0   C=16  Bx=16     sBx=-131055 raw=0x00040485 ; 'id'
+0171 [line None] GETTABLE   A=18  B=18  C=331 Bx=9547   sBx=-121524 raw=0x0952C486 ; R18, K[75]='damage_num'
+0172 [line None] SETTABLE   A=17  B=272 C=18  Bx=139282 sBx=8211    raw=0x88048449 ; K[16]='id', R18
+0173 [line None] SETTABLE   A=17  B=264 C=265 Bx=135433 sBx=4362    raw=0x84424449 ; K[8]='x', K[9]=0.0
+0174 [line None] SETTABLE   A=17  B=266 C=332 Bx=136524 sBx=5453    raw=0x85530449 ; K[10]='y', K[76]=10.0
+0175 [line None] SETTABLE   A=17  B=267 C=323 Bx=137027 sBx=5956    raw=0x85D0C449 ; K[11]='w', K[67]=850.0
+0176 [line None] SETTABLE   A=17  B=269 C=324 Bx=138052 sBx=6981    raw=0x86D10449 ; K[13]='h', K[68]=35.0
+0177 [line None] SETTABLE   A=17  B=291 C=325 Bx=149317 sBx=18246   raw=0x91D14449 ; K[35]='font', K[69]='desc'
+0178 [line None] GETGLOBAL  A=18  B=0   C=37  Bx=37     sBx=-131034 raw=0x00094485 ; 'txt'
+0179 [line None] GETTABLE   A=18  B=18  C=333 Bx=9549   sBx=-121522 raw=0x09534486 ; R18, K[77]='UI_PLAYER_STATUS_TOTAL_DAMAGE_IN_A_TURN_NUM'
+0180 [line None] SETTABLE   A=17  B=287 C=18  Bx=146962 sBx=15891   raw=0x8F848449 ; K[31]='text', R18
+0181 [line None] GETGLOBAL  A=18  B=0   C=40  Bx=40     sBx=-131031 raw=0x000A0485 ; 'text_alignment'
+0182 [line None] GETTABLE   A=18  B=18  C=327 Bx=9543   sBx=-121528 raw=0x0951C486 ; R18, K[71]='right'
+0183 [line None] SETTABLE   A=17  B=295 C=18  Bx=151058 sBx=19987   raw=0x93848449 ; K[39]='alignment', R18
+0184 [line None] CALL       A=16  B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100841C ; func=R16 args=2 rets=2
+0185 [line None] GETGLOBAL  A=17  B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C445 ; 'text'
+0186 [line None] NEWTABLE   A=18  B=0   C=8   Bx=8      sBx=-131063 raw=0x0002048A
+0187 [line None] GETGLOBAL  A=19  B=0   C=16  Bx=16     sBx=-131055 raw=0x000404C5 ; 'id'
+0188 [line None] GETTABLE   A=19  B=19  C=334 Bx=10062  sBx=-121009 raw=0x09D384C6 ; R19, K[78]='creatures_num'
+0189 [line None] SETTABLE   A=18  B=272 C=19  Bx=139283 sBx=8212    raw=0x8804C489 ; K[16]='id', R19
+0190 [line None] SETTABLE   A=18  B=264 C=265 Bx=135433 sBx=4362    raw=0x84424489 ; K[8]='x', K[9]=0.0
+0191 [line None] SETTABLE   A=18  B=266 C=286 Bx=136478 sBx=5407    raw=0x85478489 ; K[10]='y', K[30]=50.0
+0192 [line None] SETTABLE   A=18  B=267 C=323 Bx=137027 sBx=5956    raw=0x85D0C489 ; K[11]='w', K[67]=850.0
+0193 [line None] SETTABLE   A=18  B=269 C=324 Bx=138052 sBx=6981    raw=0x86D10489 ; K[13]='h', K[68]=35.0
+0194 [line None] SETTABLE   A=18  B=291 C=325 Bx=149317 sBx=18246   raw=0x91D14489 ; K[35]='font', K[69]='desc'
+0195 [line None] GETGLOBAL  A=19  B=0   C=37  Bx=37     sBx=-131034 raw=0x000944C5 ; 'txt'
+0196 [line None] GETTABLE   A=19  B=19  C=335 Bx=10063  sBx=-121008 raw=0x09D3C4C6 ; R19, K[79]='UI_PLAYER_STATUS_TOTAL_CREATURES_IN_PLAY_NUM'
+0197 [line None] SETTABLE   A=18  B=287 C=19  Bx=146963 sBx=15892   raw=0x8F84C489 ; K[31]='text', R19
+0198 [line None] GETGLOBAL  A=19  B=0   C=40  Bx=40     sBx=-131031 raw=0x000A04C5 ; 'text_alignment'
+0199 [line None] GETTABLE   A=19  B=19  C=327 Bx=10055  sBx=-121016 raw=0x09D1C4C6 ; R19, K[71]='right'
+0200 [line None] SETTABLE   A=18  B=295 C=19  Bx=151059 sBx=19988   raw=0x9384C489 ; K[39]='alignment', R19
+0201 [line None] CALL       A=17  B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100845C ; func=R17 args=2 rets=2
+0202 [line None] GETGLOBAL  A=18  B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C485 ; 'text'
+0203 [line None] NEWTABLE   A=19  B=0   C=8   Bx=8      sBx=-131063 raw=0x000204CA
+0204 [line None] GETGLOBAL  A=20  B=0   C=16  Bx=16     sBx=-131055 raw=0x00040505 ; 'id'
+0205 [line None] GETTABLE   A=20  B=20  C=336 Bx=10576  sBx=-120495 raw=0x0A540506 ; R20, K[80]='persona_num'
+0206 [line None] SETTABLE   A=19  B=272 C=20  Bx=139284 sBx=8213    raw=0x880504C9 ; K[16]='id', R20
+0207 [line None] SETTABLE   A=19  B=264 C=265 Bx=135433 sBx=4362    raw=0x844244C9 ; K[8]='x', K[9]=0.0
+0208 [line None] SETTABLE   A=19  B=266 C=337 Bx=136529 sBx=5458    raw=0x855444C9 ; K[10]='y', K[81]=90.0
+0209 [line None] SETTABLE   A=19  B=267 C=323 Bx=137027 sBx=5956    raw=0x85D0C4C9 ; K[11]='w', K[67]=850.0
+0210 [line None] SETTABLE   A=19  B=269 C=324 Bx=138052 sBx=6981    raw=0x86D104C9 ; K[13]='h', K[68]=35.0
+0211 [line None] SETTABLE   A=19  B=291 C=325 Bx=149317 sBx=18246   raw=0x91D144C9 ; K[35]='font', K[69]='desc'
+0212 [line None] GETGLOBAL  A=20  B=0   C=37  Bx=37     sBx=-131034 raw=0x00094505 ; 'txt'
+0213 [line None] GETTABLE   A=20  B=20  C=338 Bx=10578  sBx=-120493 raw=0x0A548506 ; R20, K[82]='UI_PERSONA_DESC_UNLOCKED_NUM'
+0214 [line None] SETTABLE   A=19  B=287 C=20  Bx=146964 sBx=15893   raw=0x8F8504C9 ; K[31]='text', R20
+0215 [line None] GETGLOBAL  A=20  B=0   C=40  Bx=40     sBx=-131031 raw=0x000A0505 ; 'text_alignment'
+0216 [line None] GETTABLE   A=20  B=20  C=327 Bx=10567  sBx=-120504 raw=0x0A51C506 ; R20, K[71]='right'
+0217 [line None] SETTABLE   A=19  B=295 C=20  Bx=151060 sBx=19989   raw=0x938504C9 ; K[39]='alignment', R20
+0218 [line None] CALL       A=18  B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100849C ; func=R18 args=2 rets=2
+0219 [line None] GETGLOBAL  A=19  B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C4C5 ; 'text'
+0220 [line None] NEWTABLE   A=20  B=0   C=8   Bx=8      sBx=-131063 raw=0x0002050A
+0221 [line None] GETGLOBAL  A=21  B=0   C=16  Bx=16     sBx=-131055 raw=0x00040545 ; 'id'
+0222 [line None] GETTABLE   A=21  B=21  C=339 Bx=11091  sBx=-119980 raw=0x0AD4C546 ; R21, K[83]='titles_num'
+0223 [line None] SETTABLE   A=20  B=272 C=21  Bx=139285 sBx=8214    raw=0x88054509 ; K[16]='id', R21
+0224 [line None] SETTABLE   A=20  B=264 C=265 Bx=135433 sBx=4362    raw=0x84424509 ; K[8]='x', K[9]=0.0
+0225 [line None] SETTABLE   A=20  B=266 C=340 Bx=136532 sBx=5461    raw=0x85550509 ; K[10]='y', K[84]=130.0
+0226 [line None] SETTABLE   A=20  B=267 C=323 Bx=137027 sBx=5956    raw=0x85D0C509 ; K[11]='w', K[67]=850.0
+0227 [line None] SETTABLE   A=20  B=269 C=324 Bx=138052 sBx=6981    raw=0x86D10509 ; K[13]='h', K[68]=35.0
+0228 [line None] SETTABLE   A=20  B=291 C=325 Bx=149317 sBx=18246   raw=0x91D14509 ; K[35]='font', K[69]='desc'
+0229 [line None] GETGLOBAL  A=21  B=0   C=37  Bx=37     sBx=-131034 raw=0x00094545 ; 'txt'
+0230 [line None] GETTABLE   A=21  B=21  C=341 Bx=11093  sBx=-119978 raw=0x0AD54546 ; R21, K[85]='UI_TITLES_DESC_UNLOCKED_NUM'
+0231 [line None] SETTABLE   A=20  B=287 C=21  Bx=146965 sBx=15894   raw=0x8F854509 ; K[31]='text', R21
+0232 [line None] GETGLOBAL  A=21  B=0   C=40  Bx=40     sBx=-131031 raw=0x000A0545 ; 'text_alignment'
+0233 [line None] GETTABLE   A=21  B=21  C=327 Bx=11079  sBx=-119992 raw=0x0AD1C546 ; R21, K[71]='right'
+0234 [line None] SETTABLE   A=20  B=295 C=21  Bx=151061 sBx=19990   raw=0x93854509 ; K[39]='alignment', R21
+0235 [line None] CALL       A=19  B=2   C=2   Bx=1026   sBx=-130045 raw=0x010084DC ; func=R19 args=2 rets=2
+0236 [line None] GETGLOBAL  A=20  B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C505 ; 'text'
+0237 [line None] NEWTABLE   A=21  B=0   C=8   Bx=8      sBx=-131063 raw=0x0002054A
+0238 [line None] GETGLOBAL  A=22  B=0   C=16  Bx=16     sBx=-131055 raw=0x00040585 ; 'id'
+0239 [line None] GETTABLE   A=22  B=22  C=342 Bx=11606  sBx=-119465 raw=0x0B558586 ; R22, K[86]='achievements_num'
+0240 [line None] SETTABLE   A=21  B=272 C=22  Bx=139286 sBx=8215    raw=0x88058549 ; K[16]='id', R22
+0241 [line None] SETTABLE   A=21  B=264 C=265 Bx=135433 sBx=4362    raw=0x84424549 ; K[8]='x', K[9]=0.0
+0242 [line None] SETTABLE   A=21  B=266 C=343 Bx=136535 sBx=5464    raw=0x8555C549 ; K[10]='y', K[87]=170.0
+0243 [line None] SETTABLE   A=21  B=267 C=323 Bx=137027 sBx=5956    raw=0x85D0C549 ; K[11]='w', K[67]=850.0
+0244 [line None] SETTABLE   A=21  B=269 C=324 Bx=138052 sBx=6981    raw=0x86D10549 ; K[13]='h', K[68]=35.0
+0245 [line None] SETTABLE   A=21  B=291 C=325 Bx=149317 sBx=18246   raw=0x91D14549 ; K[35]='font', K[69]='desc'
+0246 [line None] GETGLOBAL  A=22  B=0   C=37  Bx=37     sBx=-131034 raw=0x00094585 ; 'txt'
+0247 [line None] GETTABLE   A=22  B=22  C=344 Bx=11608  sBx=-119463 raw=0x0B560586 ; R22, K[88]='UI_ACHIEVEMENTS_DESC_UNLOCKED_NUM'
+0248 [line None] SETTABLE   A=21  B=287 C=22  Bx=146966 sBx=15895   raw=0x8F858549 ; K[31]='text', R22
+0249 [line None] GETGLOBAL  A=22  B=0   C=40  Bx=40     sBx=-131031 raw=0x000A0585 ; 'text_alignment'
+0250 [line None] GETTABLE   A=22  B=22  C=327 Bx=11591  sBx=-119480 raw=0x0B51C586 ; R22, K[71]='right'
+0251 [line None] SETTABLE   A=21  B=295 C=22  Bx=151062 sBx=19991   raw=0x93858549 ; K[39]='alignment', R22
+0252 [line None] CALL       A=20  B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100851C ; func=R20 args=2 rets=2
+0253 [line None] GETGLOBAL  A=21  B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C545 ; 'text'
+0254 [line None] NEWTABLE   A=22  B=0   C=8   Bx=8      sBx=-131063 raw=0x0002058A
+0255 [line None] GETGLOBAL  A=23  B=0   C=16  Bx=16     sBx=-131055 raw=0x000405C5 ; 'id'
+0256 [line None] GETTABLE   A=23  B=23  C=345 Bx=12121  sBx=-118950 raw=0x0BD645C6 ; R23, K[89]='wins'
+0257 [line None] SETTABLE   A=22  B=272 C=23  Bx=139287 sBx=8216    raw=0x8805C589 ; K[16]='id', R23
+0258 [line None] SETTABLE   A=22  B=264 C=265 Bx=135433 sBx=4362    raw=0x84424589 ; K[8]='x', K[9]=0.0
+0259 [line None] SETTABLE   A=22  B=266 C=322 Bx=136514 sBx=5443    raw=0x85508589 ; K[10]='y', K[66]=-70.0
+0260 [line None] SETTABLE   A=22  B=267 C=323 Bx=137027 sBx=5956    raw=0x85D0C589 ; K[11]='w', K[67]=850.0
+0261 [line None] SETTABLE   A=22  B=269 C=324 Bx=138052 sBx=6981    raw=0x86D10589 ; K[13]='h', K[68]=35.0
+0262 [line None] SETTABLE   A=22  B=291 C=325 Bx=149317 sBx=18246   raw=0x91D14589 ; K[35]='font', K[69]='desc'
+0263 [line None] GETGLOBAL  A=23  B=0   C=37  Bx=37     sBx=-131034 raw=0x000945C5 ; 'txt'
+0264 [line None] GETTABLE   A=23  B=23  C=346 Bx=12122  sBx=-118949 raw=0x0BD685C6 ; R23, K[90]='UI_PLAYER_STATUS_WINS'
+0265 [line None] SETTABLE   A=22  B=287 C=23  Bx=146967 sBx=15896   raw=0x8F85C589 ; K[31]='text', R23
+0266 [line None] GETGLOBAL  A=23  B=0   C=40  Bx=40     sBx=-131031 raw=0x000A05C5 ; 'text_alignment'
+0267 [line None] GETTABLE   A=23  B=23  C=297 Bx=12073  sBx=-118998 raw=0x0BCA45C6 ; R23, K[41]='left'
+0268 [line None] SETTABLE   A=22  B=295 C=23  Bx=151063 sBx=19992   raw=0x9385C589 ; K[39]='alignment', R23
+0269 [line None] CALL       A=21  B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100855C ; func=R21 args=2 rets=2
+0270 [line None] GETGLOBAL  A=22  B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C585 ; 'text'
+0271 [line None] NEWTABLE   A=23  B=0   C=8   Bx=8      sBx=-131063 raw=0x000205CA
+0272 [line None] GETGLOBAL  A=24  B=0   C=16  Bx=16     sBx=-131055 raw=0x00040605 ; 'id'
+0273 [line None] GETTABLE   A=24  B=24  C=347 Bx=12635  sBx=-118436 raw=0x0C56C606 ; R24, K[91]='highest_total_life'
+0274 [line None] SETTABLE   A=23  B=272 C=24  Bx=139288 sBx=8217    raw=0x880605C9 ; K[16]='id', R24
+0275 [line None] SETTABLE   A=23  B=264 C=265 Bx=135433 sBx=4362    raw=0x844245C9 ; K[8]='x', K[9]=0.0
+0276 [line None] SETTABLE   A=23  B=266 C=329 Bx=136521 sBx=5450    raw=0x855245C9 ; K[10]='y', K[73]=-30.0
+0277 [line None] SETTABLE   A=23  B=267 C=323 Bx=137027 sBx=5956    raw=0x85D0C5C9 ; K[11]='w', K[67]=850.0
+0278 [line None] SETTABLE   A=23  B=269 C=324 Bx=138052 sBx=6981    raw=0x86D105C9 ; K[13]='h', K[68]=35.0
+0279 [line None] SETTABLE   A=23  B=291 C=325 Bx=149317 sBx=18246   raw=0x91D145C9 ; K[35]='font', K[69]='desc'
+0280 [line None] GETGLOBAL  A=24  B=0   C=37  Bx=37     sBx=-131034 raw=0x00094605 ; 'txt'
+0281 [line None] GETTABLE   A=24  B=24  C=348 Bx=12636  sBx=-118435 raw=0x0C570606 ; R24, K[92]='UI_PLAYER_STATUS_HIGHEST_LIFE_TOTAL'
+0282 [line None] SETTABLE   A=23  B=287 C=24  Bx=146968 sBx=15897   raw=0x8F8605C9 ; K[31]='text', R24
+0283 [line None] GETGLOBAL  A=24  B=0   C=40  Bx=40     sBx=-131031 raw=0x000A0605 ; 'text_alignment'
+0284 [line None] GETTABLE   A=24  B=24  C=297 Bx=12585  sBx=-118486 raw=0x0C4A4606 ; R24, K[41]='left'
+0285 [line None] SETTABLE   A=23  B=295 C=24  Bx=151064 sBx=19993   raw=0x938605C9 ; K[39]='alignment', R24
+0286 [line None] CALL       A=22  B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100859C ; func=R22 args=2 rets=2
+0287 [line None] GETGLOBAL  A=23  B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C5C5 ; 'text'
+0288 [line None] NEWTABLE   A=24  B=0   C=8   Bx=8      sBx=-131063 raw=0x0002060A
+0289 [line None] GETGLOBAL  A=25  B=0   C=16  Bx=16     sBx=-131055 raw=0x00040645 ; 'id'
+0290 [line None] GETTABLE   A=25  B=25  C=349 Bx=13149  sBx=-117922 raw=0x0CD74646 ; R25, K[93]='most_damage'
+0291 [line None] SETTABLE   A=24  B=272 C=25  Bx=139289 sBx=8218    raw=0x88064609 ; K[16]='id', R25
+0292 [line None] SETTABLE   A=24  B=264 C=265 Bx=135433 sBx=4362    raw=0x84424609 ; K[8]='x', K[9]=0.0
+0293 [line None] SETTABLE   A=24  B=266 C=332 Bx=136524 sBx=5453    raw=0x85530609 ; K[10]='y', K[76]=10.0
+0294 [line None] SETTABLE   A=24  B=267 C=323 Bx=137027 sBx=5956    raw=0x85D0C609 ; K[11]='w', K[67]=850.0
+0295 [line None] SETTABLE   A=24  B=269 C=324 Bx=138052 sBx=6981    raw=0x86D10609 ; K[13]='h', K[68]=35.0
+0296 [line None] SETTABLE   A=24  B=291 C=325 Bx=149317 sBx=18246   raw=0x91D14609 ; K[35]='font', K[69]='desc'
+0297 [line None] GETGLOBAL  A=25  B=0   C=37  Bx=37     sBx=-131034 raw=0x00094645 ; 'txt'
+0298 [line None] GETTABLE   A=25  B=25  C=350 Bx=13150  sBx=-117921 raw=0x0CD78646 ; R25, K[94]='UI_PLAYER_STATUS_TOTAL_DAMAGE_IN_A_TURN'
+0299 [line None] SETTABLE   A=24  B=287 C=25  Bx=146969 sBx=15898   raw=0x8F864609 ; K[31]='text', R25
+0300 [line None] GETGLOBAL  A=25  B=0   C=40  Bx=40     sBx=-131031 raw=0x000A0645 ; 'text_alignment'
+0301 [line None] GETTABLE   A=25  B=25  C=297 Bx=13097  sBx=-117974 raw=0x0CCA4646 ; R25, K[41]='left'
+0302 [line None] SETTABLE   A=24  B=295 C=25  Bx=151065 sBx=19994   raw=0x93864609 ; K[39]='alignment', R25
+0303 [line None] CALL       A=23  B=2   C=2   Bx=1026   sBx=-130045 raw=0x010085DC ; func=R23 args=2 rets=2
+0304 [line None] GETGLOBAL  A=24  B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C605 ; 'text'
+0305 [line None] NEWTABLE   A=25  B=0   C=8   Bx=8      sBx=-131063 raw=0x0002064A
+0306 [line None] GETGLOBAL  A=26  B=0   C=16  Bx=16     sBx=-131055 raw=0x00040685 ; 'id'
+0307 [line None] GETTABLE   A=26  B=26  C=351 Bx=13663  sBx=-117408 raw=0x0D57C686 ; R26, K[95]='most_creatures'
+0308 [line None] SETTABLE   A=25  B=272 C=26  Bx=139290 sBx=8219    raw=0x88068649 ; K[16]='id', R26
+0309 [line None] SETTABLE   A=25  B=264 C=265 Bx=135433 sBx=4362    raw=0x84424649 ; K[8]='x', K[9]=0.0
+0310 [line None] SETTABLE   A=25  B=266 C=286 Bx=136478 sBx=5407    raw=0x85478649 ; K[10]='y', K[30]=50.0
+0311 [line None] SETTABLE   A=25  B=267 C=323 Bx=137027 sBx=5956    raw=0x85D0C649 ; K[11]='w', K[67]=850.0
+0312 [line None] SETTABLE   A=25  B=269 C=324 Bx=138052 sBx=6981    raw=0x86D10649 ; K[13]='h', K[68]=35.0
+0313 [line None] SETTABLE   A=25  B=291 C=325 Bx=149317 sBx=18246   raw=0x91D14649 ; K[35]='font', K[69]='desc'
+0314 [line None] GETGLOBAL  A=26  B=0   C=37  Bx=37     sBx=-131034 raw=0x00094685 ; 'txt'
+0315 [line None] GETTABLE   A=26  B=26  C=352 Bx=13664  sBx=-117407 raw=0x0D580686 ; R26, K[96]='UI_PLAYER_STATUS_TOTAL_CREATURES_IN_PLAY'
+0316 [line None] SETTABLE   A=25  B=287 C=26  Bx=146970 sBx=15899   raw=0x8F868649 ; K[31]='text', R26
+0317 [line None] GETGLOBAL  A=26  B=0   C=40  Bx=40     sBx=-131031 raw=0x000A0685 ; 'text_alignment'
+0318 [line None] GETTABLE   A=26  B=26  C=297 Bx=13609  sBx=-117462 raw=0x0D4A4686 ; R26, K[41]='left'
+0319 [line None] SETTABLE   A=25  B=295 C=26  Bx=151066 sBx=19995   raw=0x93868649 ; K[39]='alignment', R26
+0320 [line None] CALL       A=24  B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100861C ; func=R24 args=2 rets=2
+0321 [line None] GETGLOBAL  A=25  B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C645 ; 'text'
+0322 [line None] NEWTABLE   A=26  B=0   C=8   Bx=8      sBx=-131063 raw=0x0002068A
+0323 [line None] GETGLOBAL  A=27  B=0   C=16  Bx=16     sBx=-131055 raw=0x000406C5 ; 'id'
+0324 [line None] GETTABLE   A=27  B=27  C=353 Bx=14177  sBx=-116894 raw=0x0DD846C6 ; R27, K[97]='personas_unlocked'
+0325 [line None] SETTABLE   A=26  B=272 C=27  Bx=139291 sBx=8220    raw=0x8806C689 ; K[16]='id', R27
+0326 [line None] SETTABLE   A=26  B=264 C=265 Bx=135433 sBx=4362    raw=0x84424689 ; K[8]='x', K[9]=0.0
+0327 [line None] SETTABLE   A=26  B=266 C=337 Bx=136529 sBx=5458    raw=0x85544689 ; K[10]='y', K[81]=90.0
+0328 [line None] SETTABLE   A=26  B=267 C=323 Bx=137027 sBx=5956    raw=0x85D0C689 ; K[11]='w', K[67]=850.0
+0329 [line None] SETTABLE   A=26  B=269 C=324 Bx=138052 sBx=6981    raw=0x86D10689 ; K[13]='h', K[68]=35.0
+0330 [line None] SETTABLE   A=26  B=291 C=325 Bx=149317 sBx=18246   raw=0x91D14689 ; K[35]='font', K[69]='desc'
+0331 [line None] GETGLOBAL  A=27  B=0   C=37  Bx=37     sBx=-131034 raw=0x000946C5 ; 'txt'
+0332 [line None] GETTABLE   A=27  B=27  C=354 Bx=14178  sBx=-116893 raw=0x0DD886C6 ; R27, K[98]='UI_PERSONA_DESC_UNLOCKED'
+0333 [line None] SETTABLE   A=26  B=287 C=27  Bx=146971 sBx=15900   raw=0x8F86C689 ; K[31]='text', R27
+0334 [line None] GETGLOBAL  A=27  B=0   C=40  Bx=40     sBx=-131031 raw=0x000A06C5 ; 'text_alignment'
+0335 [line None] GETTABLE   A=27  B=27  C=297 Bx=14121  sBx=-116950 raw=0x0DCA46C6 ; R27, K[41]='left'
+0336 [line None] SETTABLE   A=26  B=295 C=27  Bx=151067 sBx=19996   raw=0x9386C689 ; K[39]='alignment', R27
+0337 [line None] CALL       A=25  B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100865C ; func=R25 args=2 rets=2
+0338 [line None] GETGLOBAL  A=26  B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C685 ; 'text'
+0339 [line None] NEWTABLE   A=27  B=0   C=8   Bx=8      sBx=-131063 raw=0x000206CA
+0340 [line None] GETGLOBAL  A=28  B=0   C=16  Bx=16     sBx=-131055 raw=0x00040705 ; 'id'
+0341 [line None] GETTABLE   A=28  B=28  C=355 Bx=14691  sBx=-116380 raw=0x0E58C706 ; R28, K[99]='titles'
+0342 [line None] SETTABLE   A=27  B=272 C=28  Bx=139292 sBx=8221    raw=0x880706C9 ; K[16]='id', R28
+0343 [line None] SETTABLE   A=27  B=264 C=265 Bx=135433 sBx=4362    raw=0x844246C9 ; K[8]='x', K[9]=0.0
+0344 [line None] SETTABLE   A=27  B=266 C=340 Bx=136532 sBx=5461    raw=0x855506C9 ; K[10]='y', K[84]=130.0
+0345 [line None] SETTABLE   A=27  B=267 C=323 Bx=137027 sBx=5956    raw=0x85D0C6C9 ; K[11]='w', K[67]=850.0
+0346 [line None] SETTABLE   A=27  B=269 C=324 Bx=138052 sBx=6981    raw=0x86D106C9 ; K[13]='h', K[68]=35.0
+0347 [line None] SETTABLE   A=27  B=291 C=325 Bx=149317 sBx=18246   raw=0x91D146C9 ; K[35]='font', K[69]='desc'
+0348 [line None] GETGLOBAL  A=28  B=0   C=37  Bx=37     sBx=-131034 raw=0x00094705 ; 'txt'
+0349 [line None] GETTABLE   A=28  B=28  C=356 Bx=14692  sBx=-116379 raw=0x0E590706 ; R28, K[100]='UI_TITLES_UNLOCKED'
+0350 [line None] SETTABLE   A=27  B=287 C=28  Bx=146972 sBx=15901   raw=0x8F8706C9 ; K[31]='text', R28
+0351 [line None] GETGLOBAL  A=28  B=0   C=40  Bx=40     sBx=-131031 raw=0x000A0705 ; 'text_alignment'
+0352 [line None] GETTABLE   A=28  B=28  C=297 Bx=14633  sBx=-116438 raw=0x0E4A4706 ; R28, K[41]='left'
+0353 [line None] SETTABLE   A=27  B=295 C=28  Bx=151068 sBx=19997   raw=0x938706C9 ; K[39]='alignment', R28
+0354 [line None] CALL       A=26  B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100869C ; func=R26 args=2 rets=2
+0355 [line None] GETGLOBAL  A=27  B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C6C5 ; 'text'
+0356 [line None] NEWTABLE   A=28  B=0   C=8   Bx=8      sBx=-131063 raw=0x0002070A
+0357 [line None] GETGLOBAL  A=29  B=0   C=16  Bx=16     sBx=-131055 raw=0x00040745 ; 'id'
+0358 [line None] GETTABLE   A=29  B=29  C=357 Bx=15205  sBx=-115866 raw=0x0ED94746 ; R29, K[101]='achievements'
+0359 [line None] SETTABLE   A=28  B=272 C=29  Bx=139293 sBx=8222    raw=0x88074709 ; K[16]='id', R29
+0360 [line None] SETTABLE   A=28  B=264 C=265 Bx=135433 sBx=4362    raw=0x84424709 ; K[8]='x', K[9]=0.0
+0361 [line None] SETTABLE   A=28  B=266 C=343 Bx=136535 sBx=5464    raw=0x8555C709 ; K[10]='y', K[87]=170.0
+0362 [line None] SETTABLE   A=28  B=267 C=323 Bx=137027 sBx=5956    raw=0x85D0C709 ; K[11]='w', K[67]=850.0
+0363 [line None] SETTABLE   A=28  B=269 C=324 Bx=138052 sBx=6981    raw=0x86D10709 ; K[13]='h', K[68]=35.0
+0364 [line None] SETTABLE   A=28  B=291 C=325 Bx=149317 sBx=18246   raw=0x91D14709 ; K[35]='font', K[69]='desc'
+0365 [line None] GETGLOBAL  A=29  B=0   C=37  Bx=37     sBx=-131034 raw=0x00094745 ; 'txt'
+0366 [line None] GETTABLE   A=29  B=29  C=358 Bx=15206  sBx=-115865 raw=0x0ED98746 ; R29, K[102]='UI_ACHIEVEMENTS_DESC_UNLOCKED'
+0367 [line None] SETTABLE   A=28  B=287 C=29  Bx=146973 sBx=15902   raw=0x8F874709 ; K[31]='text', R29
+0368 [line None] GETGLOBAL  A=29  B=0   C=40  Bx=40     sBx=-131031 raw=0x000A0745 ; 'text_alignment'
+0369 [line None] GETTABLE   A=29  B=29  C=297 Bx=15145  sBx=-115926 raw=0x0ECA4746 ; R29, K[41]='left'
+0370 [line None] SETTABLE   A=28  B=295 C=29  Bx=151069 sBx=19998   raw=0x93874709 ; K[39]='alignment', R29
+0371 [line None] CALL       A=27  B=2   C=0   Bx=1024   sBx=-130047 raw=0x010006DC ; func=R27 args=2 rets=0
+0372 [line None] SETLIST    A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x000040A2 ; base=R2 count=0 block=1
+0373 [line None] SETTABLE   A=1   B=262 C=2   Bx=134146 sBx=3075    raw=0x83008049 ; K[6]='items', R2
+0374 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0375 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0

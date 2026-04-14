@@ -1,0 +1,96 @@
+; file=BOOT_MAIN.LOL
+; lua_signature=\x1bLua
+; version=0x51
+; format=0x5F
+; endianness=little
+; int_size=4
+; size_t_size=4
+; instruction_size=4
+; number_size=8
+; integral_flag=0
+
+; ============================================================
+; PROTO BOOT_MAIN.LOL
+; source=None
+; linedefined=0 lastlinedefined=0
+; numparams=0 is_vararg=2 nups=0 maxstack=3
+; code=52 consts=25 protos=0 lineinfo=0 locvars=0 upvalues=0
+; constants:
+;   K[0] = 'destroy_menu'
+;   K[1] = 'menus.end_game.*'
+;   K[2] = 'menus.in_game.*'
+;   K[3] = 'hud_stack'
+;   K[4] = 'pop_all'
+;   K[5] = 'require'
+;   K[6] = 'menus.backdrop'
+;   K[7] = 'menus.tooltip.main'
+;   K[8] = 'menus.util.foreground_controller'
+;   K[9] = 'menus.startup.press_start'
+;   K[10] = 'menus.persona_positions'
+;   K[11] = 'foreground_stack'
+;   K[12] = 'push'
+;   K[13] = 'menus'
+;   K[14] = 'tooltip'
+;   K[15] = 'main'
+;   K[16] = 'util'
+;   K[17] = 'foreground_controller'
+;   K[18] = 'background_stack'
+;   K[19] = 'backdrop'
+;   K[20] = 'ui'
+;   K[21] = 'set_focus_stack'
+;   K[22] = 'main_stack'
+;   K[23] = 'startup'
+;   K[24] = 'press_start'
+; instructions:
+0001 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'destroy_menu'
+0002 [line None] LOADK      A=1   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004041 ; 'menus.end_game.*'
+0003 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0004 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'destroy_menu'
+0005 [line None] LOADK      A=1   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008041 ; 'menus.in_game.*'
+0006 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0007 [line None] GETGLOBAL  A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C005 ; 'hud_stack'
+0008 [line None] SELF       A=0   B=0   C=260 Bx=260    sBx=-130811 raw=0x0041000B ; R0, K[4]='pop_all'
+0009 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0010 [line None] GETGLOBAL  A=0   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014005 ; 'require'
+0011 [line None] LOADK      A=1   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018041 ; 'menus.backdrop'
+0012 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0013 [line None] GETGLOBAL  A=0   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014005 ; 'require'
+0014 [line None] LOADK      A=1   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C041 ; 'menus.tooltip.main'
+0015 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0016 [line None] GETGLOBAL  A=0   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014005 ; 'require'
+0017 [line None] LOADK      A=1   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020041 ; 'menus.util.foreground_controller'
+0018 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0019 [line None] GETGLOBAL  A=0   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014005 ; 'require'
+0020 [line None] LOADK      A=1   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024041 ; 'menus.startup.press_start'
+0021 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0022 [line None] GETGLOBAL  A=0   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014005 ; 'require'
+0023 [line None] LOADK      A=1   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028041 ; 'menus.persona_positions'
+0024 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0025 [line None] GETGLOBAL  A=0   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C005 ; 'foreground_stack'
+0026 [line None] SELF       A=0   B=0   C=268 Bx=268    sBx=-130803 raw=0x0043000B ; R0, K[12]='push'
+0027 [line None] GETGLOBAL  A=2   B=0   C=13  Bx=13     sBx=-131058 raw=0x00034085 ; 'menus'
+0028 [line None] GETTABLE   A=2   B=2   C=270 Bx=1294   sBx=-129777 raw=0x01438086 ; R2, K[14]='tooltip'
+0029 [line None] GETTABLE   A=2   B=2   C=271 Bx=1295   sBx=-129776 raw=0x0143C086 ; R2, K[15]='main'
+0030 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0031 [line None] GETGLOBAL  A=0   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C005 ; 'foreground_stack'
+0032 [line None] SELF       A=0   B=0   C=268 Bx=268    sBx=-130803 raw=0x0043000B ; R0, K[12]='push'
+0033 [line None] GETGLOBAL  A=2   B=0   C=13  Bx=13     sBx=-131058 raw=0x00034085 ; 'menus'
+0034 [line None] GETTABLE   A=2   B=2   C=272 Bx=1296   sBx=-129775 raw=0x01440086 ; R2, K[16]='util'
+0035 [line None] GETTABLE   A=2   B=2   C=273 Bx=1297   sBx=-129774 raw=0x01444086 ; R2, K[17]='foreground_controller'
+0036 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0037 [line None] GETGLOBAL  A=0   B=0   C=18  Bx=18     sBx=-131053 raw=0x00048005 ; 'background_stack'
+0038 [line None] SELF       A=0   B=0   C=268 Bx=268    sBx=-130803 raw=0x0043000B ; R0, K[12]='push'
+0039 [line None] GETGLOBAL  A=2   B=0   C=13  Bx=13     sBx=-131058 raw=0x00034085 ; 'menus'
+0040 [line None] GETTABLE   A=2   B=2   C=275 Bx=1299   sBx=-129772 raw=0x0144C086 ; R2, K[19]='backdrop'
+0041 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0042 [line None] GETGLOBAL  A=0   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050005 ; 'ui'
+0043 [line None] SELF       A=0   B=0   C=277 Bx=277    sBx=-130794 raw=0x0045400B ; R0, K[21]='set_focus_stack'
+0044 [line None] GETGLOBAL  A=2   B=0   C=22  Bx=22     sBx=-131049 raw=0x00058085 ; 'main_stack'
+0045 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0046 [line None] GETGLOBAL  A=0   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050005 ; 'ui'
+0047 [line None] SELF       A=0   B=0   C=268 Bx=268    sBx=-130803 raw=0x0043000B ; R0, K[12]='push'
+0048 [line None] GETGLOBAL  A=2   B=0   C=13  Bx=13     sBx=-131058 raw=0x00034085 ; 'menus'
+0049 [line None] GETTABLE   A=2   B=2   C=279 Bx=1303   sBx=-129768 raw=0x0145C086 ; R2, K[23]='startup'
+0050 [line None] GETTABLE   A=2   B=2   C=280 Bx=1304   sBx=-129767 raw=0x01460086 ; R2, K[24]='press_start'
+0051 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0052 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0

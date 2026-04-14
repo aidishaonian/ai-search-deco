@@ -1,0 +1,778 @@
+; file=LOGIC/MENUS/FRONTEND/HELP_OPTIONS_SETTINGS.LOL
+; lua_signature=\x1bLua
+; version=0x51
+; format=0x5F
+; endianness=little
+; int_size=4
+; size_t_size=4
+; instruction_size=4
+; number_size=8
+; integral_flag=0
+
+; ============================================================
+; PROTO LOGIC/MENUS/FRONTEND/HELP_OPTIONS_SETTINGS.LOL
+; source=None
+; linedefined=0 lastlinedefined=0
+; numparams=0 is_vararg=2 nups=0 maxstack=5
+; code=70 consts=24 protos=10 lineinfo=0 locvars=0 upvalues=0
+; constants:
+;   K[0] = 'module'
+;   K[1] = 'lube'
+;   K[2] = 'menu_logic'
+;   K[3] = 1.0
+;   K[4] = 6.0
+;   K[5] = 'ui'
+;   K[6] = 'is_IPAD_version'
+;   K[7] = 'is_ANDROID_version'
+;   K[8] = 4.0
+;   K[9] = 'is_PC_version'
+;   K[10] = 5.0
+;   K[11] = 'on_pop'
+;   K[12] = 'scale_item'
+;   K[13] = 'on_push'
+;   K[14] = 'on_focus'
+;   K[15] = 'on_update'
+;   K[16] = 'on_event'
+;   K[17] = 'system'
+;   K[18] = 'id'
+;   K[19] = 'b_button'
+;   K[20] = 32768.0
+;   K[21] = 'display_correct_menu'
+;   K[22] = 'rightArrow'
+;   K[23] = 'leftArrow'
+; instructions:
+0001 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'module'
+0002 [line None] VARARG     A=1   B=2   C=0   Bx=1024   sBx=-130047 raw=0x01000065 ; A=1 B=2 C=0
+0003 [line None] GETGLOBAL  A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004085 ; 'lube'
+0004 [line None] GETTABLE   A=2   B=2   C=258 Bx=1282   sBx=-129789 raw=0x01408086 ; R2, K[2]='menu_logic'
+0005 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0006 [line None] LOADK      A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C001 ; 1.0
+0007 [line None] LOADK      A=1   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010041 ; 6.0
+0008 [line None] GETGLOBAL  A=2   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014085 ; 'ui'
+0009 [line None] SELF       A=2   B=2   C=262 Bx=1286   sBx=-129785 raw=0x0141808B ; R2, K[6]='is_IPAD_version'
+0010 [line None] CALL       A=2   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100809C ; func=R2 args=2 rets=2
+0011 [line None] TEST       A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x0000409A ; A=2 B=0 C=1
+0012 [line None] JMP        A=0   B=256 C=4   Bx=131076 sBx=5       raw=0x80010016 ; target=18
+0013 [line None] GETGLOBAL  A=2   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014085 ; 'ui'
+0014 [line None] SELF       A=2   B=2   C=263 Bx=1287   sBx=-129784 raw=0x0141C08B ; R2, K[7]='is_ANDROID_version'
+0015 [line None] CALL       A=2   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100809C ; func=R2 args=2 rets=2
+0016 [line None] TEST       A=2   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000009A ; A=2 B=0 C=0
+0017 [line None] JMP        A=0   B=256 C=1   Bx=131073 sBx=2       raw=0x80004016 ; target=20
+0018 [line None] LOADK      A=1   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020041 ; 4.0
+0019 [line None] JMP        A=0   B=256 C=7   Bx=131079 sBx=8       raw=0x8001C016 ; target=28
+0020 [line None] GETGLOBAL  A=2   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014085 ; 'ui'
+0021 [line None] SELF       A=2   B=2   C=265 Bx=1289   sBx=-129782 raw=0x0142408B ; R2, K[9]='is_PC_version'
+0022 [line None] CALL       A=2   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100809C ; func=R2 args=2 rets=2
+0023 [line None] TEST       A=2   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000009A ; A=2 B=0 C=0
+0024 [line None] JMP        A=0   B=256 C=1   Bx=131073 sBx=2       raw=0x80004016 ; target=27
+0025 [line None] LOADK      A=1   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028041 ; 5.0
+0026 [line None] JMP        A=0   B=256 C=0   Bx=131072 sBx=1       raw=0x80000016 ; target=28
+0027 [line None] LOADK      A=1   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028041 ; 5.0
+0028 [line None] CLOSURE    A=2   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000A4 ; proto[0]
+0029 [line None] SETGLOBAL  A=2   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C087 ; 'on_pop'
+0030 [line None] CLOSURE    A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x000040A4 ; proto[1]
+0031 [line None] SETGLOBAL  A=2   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030087 ; 'scale_item'
+0032 [line None] CLOSURE    A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080A4 ; proto[2]
+0033 [line None] MOVE       A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000000 ; A=0 B=0 C=0
+0034 [line None] MOVE       A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x00800000 ; A=0 B=1 C=0
+0035 [line None] SETGLOBAL  A=2   B=0   C=13  Bx=13     sBx=-131058 raw=0x00034087 ; 'on_push'
+0036 [line None] CLOSURE    A=2   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C0A4 ; proto[3]
+0037 [line None] SETGLOBAL  A=2   B=0   C=14  Bx=14     sBx=-131057 raw=0x00038087 ; 'on_focus'
+0038 [line None] CLOSURE    A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100A4 ; proto[4]
+0039 [line None] SETGLOBAL  A=2   B=0   C=15  Bx=15     sBx=-131056 raw=0x0003C087 ; 'on_update'
+0040 [line None] GETGLOBAL  A=2   B=0   C=16  Bx=16     sBx=-131055 raw=0x00040085 ; 'on_event'
+0041 [line None] GETGLOBAL  A=3   B=0   C=1   Bx=1      sBx=-131070 raw=0x000040C5 ; 'lube'
+0042 [line None] GETTABLE   A=3   B=3   C=273 Bx=1809   sBx=-129262 raw=0x01C440C6 ; R3, K[17]='system'
+0043 [line None] GETTABLE   A=3   B=3   C=274 Bx=1810   sBx=-129261 raw=0x01C480C6 ; R3, K[18]='id'
+0044 [line None] GETTABLE   A=3   B=3   C=275 Bx=1811   sBx=-129260 raw=0x01C4C0C6 ; R3, K[19]='b_button'
+0045 [line None] ADD        A=3   B=276 C=3   Bx=141315 sBx=10244   raw=0x8A00C0CC ; K[20]=32768.0, R3
+0046 [line None] CLOSURE    A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014124 ; proto[5]
+0047 [line None] SETTABLE   A=2   B=3   C=4   Bx=1540   sBx=-129531 raw=0x01810089 ; R3, R4
+0048 [line None] GETGLOBAL  A=2   B=0   C=16  Bx=16     sBx=-131055 raw=0x00040085 ; 'on_event'
+0049 [line None] GETGLOBAL  A=3   B=0   C=1   Bx=1      sBx=-131070 raw=0x000040C5 ; 'lube'
+0050 [line None] GETTABLE   A=3   B=3   C=273 Bx=1809   sBx=-129262 raw=0x01C440C6 ; R3, K[17]='system'
+0051 [line None] GETTABLE   A=3   B=3   C=274 Bx=1810   sBx=-129261 raw=0x01C480C6 ; R3, K[18]='id'
+0052 [line None] GETTABLE   A=3   B=3   C=275 Bx=1811   sBx=-129260 raw=0x01C4C0C6 ; R3, K[19]='b_button'
+0053 [line None] CLOSURE    A=4   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018124 ; proto[6]
+0054 [line None] SETTABLE   A=2   B=3   C=4   Bx=1540   sBx=-129531 raw=0x01810089 ; R3, R4
+0055 [line None] CLOSURE    A=2   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C0A4 ; proto[7]
+0056 [line None] SETGLOBAL  A=2   B=0   C=21  Bx=21     sBx=-131050 raw=0x00054087 ; 'display_correct_menu'
+0057 [line None] GETGLOBAL  A=2   B=0   C=16  Bx=16     sBx=-131055 raw=0x00040085 ; 'on_event'
+0058 [line None] GETGLOBAL  A=3   B=0   C=18  Bx=18     sBx=-131053 raw=0x000480C5 ; 'id'
+0059 [line None] GETTABLE   A=3   B=3   C=278 Bx=1814   sBx=-129257 raw=0x01C580C6 ; R3, K[22]='rightArrow'
+0060 [line None] CLOSURE    A=4   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020124 ; proto[8]
+0061 [line None] MOVE       A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000000 ; A=0 B=0 C=0
+0062 [line None] MOVE       A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x00800000 ; A=0 B=1 C=0
+0063 [line None] SETTABLE   A=2   B=3   C=4   Bx=1540   sBx=-129531 raw=0x01810089 ; R3, R4
+0064 [line None] GETGLOBAL  A=2   B=0   C=16  Bx=16     sBx=-131055 raw=0x00040085 ; 'on_event'
+0065 [line None] GETGLOBAL  A=3   B=0   C=18  Bx=18     sBx=-131053 raw=0x000480C5 ; 'id'
+0066 [line None] GETTABLE   A=3   B=3   C=279 Bx=1815   sBx=-129256 raw=0x01C5C0C6 ; R3, K[23]='leftArrow'
+0067 [line None] CLOSURE    A=4   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024124 ; proto[9]
+0068 [line None] MOVE       A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000000 ; A=0 B=0 C=0
+0069 [line None] SETTABLE   A=2   B=3   C=4   Bx=1540   sBx=-129531 raw=0x01810089 ; R3, R4
+0070 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/FRONTEND/HELP_OPTIONS_SETTINGS.LOL.0
+  ; source=None
+  ; linedefined=13 lastlinedefined=17
+  ; numparams=1 is_vararg=0 nups=0 maxstack=5
+  ; code=13 consts=6 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'menus'
+  ;   K[1] = 'tooltip'
+  ;   K[2] = 'main'
+  ;   K[3] = 'set_position'
+  ;   K[4] = 0.0
+  ;   K[5] = 360.0
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000045 ; 'menus'
+  0002 [line None] GETTABLE   A=1   B=1   C=257 Bx=769    sBx=-130302 raw=0x00C04046 ; R1, K[1]='tooltip'
+  0003 [line None] GETTABLE   A=1   B=1   C=258 Bx=770    sBx=-130301 raw=0x00C08046 ; R1, K[2]='main'
+  0004 [line None] TEST       A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000005A ; A=1 B=0 C=0
+  0005 [line None] JMP        A=0   B=256 C=6   Bx=131078 sBx=7       raw=0x80018016 ; target=13
+  0006 [line None] GETGLOBAL  A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000045 ; 'menus'
+  0007 [line None] GETTABLE   A=1   B=1   C=257 Bx=769    sBx=-130302 raw=0x00C04046 ; R1, K[1]='tooltip'
+  0008 [line None] GETTABLE   A=1   B=1   C=258 Bx=770    sBx=-130301 raw=0x00C08046 ; R1, K[2]='main'
+  0009 [line None] SELF       A=1   B=1   C=259 Bx=771    sBx=-130300 raw=0x00C0C04B ; R1, K[3]='set_position'
+  0010 [line None] LOADK      A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100C1 ; 0.0
+  0011 [line None] LOADK      A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014101 ; 360.0
+  0012 [line None] CALL       A=1   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200405C ; func=R1 args=4 rets=1
+  0013 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/FRONTEND/HELP_OPTIONS_SETTINGS.LOL.1
+  ; source=None
+  ; linedefined=19 lastlinedefined=24
+  ; numparams=2 is_vararg=0 nups=0 maxstack=7
+  ; code=10 consts=3 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'get_item_by_id'
+  ;   K[1] = 'set_scale'
+  ;   K[2] = 0.75
+  ; instructions:
+  0001 [line None] SELF       A=2   B=0   C=256 Bx=256    sBx=-130815 raw=0x0040008B ; R0, K[0]='get_item_by_id'
+  0002 [line None] MOVE       A=4   B=1   C=0   Bx=512    sBx=-130559 raw=0x00800100 ; A=4 B=1 C=0
+  0003 [line None] CALL       A=2   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180809C ; func=R2 args=3 rets=2
+  0004 [line None] TEST       A=2   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000009A ; A=2 B=0 C=0
+  0005 [line None] JMP        A=0   B=256 C=3   Bx=131075 sBx=4       raw=0x8000C016 ; target=10
+  0006 [line None] SELF       A=3   B=2   C=257 Bx=1281   sBx=-129790 raw=0x014040CB ; R2, K[1]='set_scale'
+  0007 [line None] LOADK      A=5   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008141 ; 0.75
+  0008 [line None] LOADK      A=6   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008181 ; 0.75
+  0009 [line None] CALL       A=3   B=4   C=1   Bx=2049   sBx=-129022 raw=0x020040DC ; func=R3 args=4 rets=1
+  0010 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/FRONTEND/HELP_OPTIONS_SETTINGS.LOL.2
+  ; source=None
+  ; linedefined=27 lastlinedefined=71
+  ; numparams=1 is_vararg=0 nups=2 maxstack=13
+  ; code=154 consts=43 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'game'
+  ;   K[1] = 'IsInDuel'
+  ;   K[2] = 'ui'
+  ;   K[3] = 'is_PC_version'
+  ;   K[4] = 'send_item_message'
+  ;   K[5] = 'id'
+  ;   K[6] = 'help_options_title'
+  ;   K[7] = 'message'
+  ;   K[8] = 'set_values'
+  ;   K[9] = 'set_text_items'
+  ;   K[10] = True
+  ;   K[11] = 'items'
+  ;   K[12] = 'txt'
+  ;   K[13] = 'UI_HELP_OPTIONS_SETTINGS'
+  ;   K[14] = 'UI_HELP_OPTIONS_SOUND_SETTINGS'
+  ;   K[15] = 'UI_HELP_OPTIONS_PREFERENCES'
+  ;   K[16] = 'UI_HELP_OPTIONS_ADVANCED'
+  ;   K[17] = 'UI_HELP_OPTIONS_GRAPHICS'
+  ;   K[18] = 330.0
+  ;   K[19] = 'is_IPAD_version'
+  ;   K[20] = 'is_ANDROID_version'
+  ;   K[21] = 370.0
+  ;   K[22] = 'menus'
+  ;   K[23] = 'tooltip'
+  ;   K[24] = 'main'
+  ;   K[25] = 'set_position'
+  ;   K[26] = 0.0
+  ;   K[27] = 'scale_item'
+  ;   K[28] = 'settings'
+  ;   K[29] = 'sound_settings'
+  ;   K[30] = 'preferences'
+  ;   K[31] = 'advanced'
+  ;   K[32] = 'graphics'
+  ;   K[33] = 'camera_settings'
+  ;   K[34] = 106.0
+  ;   K[35] = 'reset'
+  ;   K[36] = 'display_correct_menu'
+  ;   K[37] = 3.0
+  ;   K[38] = 1.0
+  ;   K[39] = 'current_header'
+  ;   K[40] = 'disable_item'
+  ;   K[41] = 'leftArrow'
+  ;   K[42] = 'rightArrow'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000045 ; 'game'
+  0002 [line None] SELF       A=1   B=1   C=257 Bx=769    sBx=-130302 raw=0x00C0404B ; R1, K[1]='IsInDuel'
+  0003 [line None] CALL       A=1   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100805C ; func=R1 args=2 rets=2
+  0004 [line None] GETGLOBAL  A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008085 ; 'ui'
+  0005 [line None] SELF       A=2   B=2   C=259 Bx=1283   sBx=-129788 raw=0x0140C08B ; R2, K[3]='is_PC_version'
+  0006 [line None] CALL       A=2   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100809C ; func=R2 args=2 rets=2
+  0007 [line None] TEST       A=2   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000009A ; A=2 B=0 C=0
+  0008 [line None] JMP        A=0   B=256 C=42  Bx=131114 sBx=43      raw=0x800A8016 ; target=52
+  0009 [line None] TEST       A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000005A ; A=1 B=0 C=0
+  0010 [line None] JMP        A=0   B=256 C=19  Bx=131091 sBx=20      raw=0x8004C016 ; target=31
+  0011 [line None] SELF       A=2   B=0   C=260 Bx=260    sBx=-130811 raw=0x0041008B ; R0, K[4]='send_item_message'
+  0012 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'id'
+  0013 [line None] GETTABLE   A=4   B=4   C=262 Bx=2310   sBx=-128761 raw=0x02418106 ; R4, K[6]='help_options_title'
+  0014 [line None] GETGLOBAL  A=5   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C145 ; 'message'
+  0015 [line None] GETTABLE   A=5   B=5   C=264 Bx=2824   sBx=-128247 raw=0x02C20146 ; R5, K[8]='set_values'
+  0016 [line None] NEWTABLE   A=6   B=0   C=2   Bx=2      sBx=-131069 raw=0x0000818A
+  0017 [line None] SETTABLE   A=6   B=265 C=266 Bx=135946 sBx=4875    raw=0x84C28189 ; K[9]='set_text_items', K[10]=True
+  0018 [line None] NEWTABLE   A=7   B=4   C=0   Bx=2048   sBx=-129023 raw=0x020001CA
+  0019 [line None] GETGLOBAL  A=8   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030205 ; 'txt'
+  0020 [line None] GETTABLE   A=8   B=8   C=269 Bx=4365   sBx=-126706 raw=0x04434206 ; R8, K[13]='UI_HELP_OPTIONS_SETTINGS'
+  0021 [line None] GETGLOBAL  A=9   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030245 ; 'txt'
+  0022 [line None] GETTABLE   A=9   B=9   C=270 Bx=4878   sBx=-126193 raw=0x04C38246 ; R9, K[14]='UI_HELP_OPTIONS_SOUND_SETTINGS'
+  0023 [line None] GETGLOBAL  A=10  B=0   C=12  Bx=12     sBx=-131059 raw=0x00030285 ; 'txt'
+  0024 [line None] GETTABLE   A=10  B=10  C=271 Bx=5391   sBx=-125680 raw=0x0543C286 ; R10, K[15]='UI_HELP_OPTIONS_PREFERENCES'
+  0025 [line None] GETGLOBAL  A=11  B=0   C=12  Bx=12     sBx=-131059 raw=0x000302C5 ; 'txt'
+  0026 [line None] GETTABLE   A=11  B=11  C=272 Bx=5904   sBx=-125167 raw=0x05C402C6 ; R11, K[16]='UI_HELP_OPTIONS_ADVANCED'
+  0027 [line None] SETLIST    A=7   B=4   C=1   Bx=2049   sBx=-129022 raw=0x020041E2 ; base=R7 count=4 block=1
+  0028 [line None] SETTABLE   A=6   B=267 C=7   Bx=136711 sBx=5640    raw=0x8581C189 ; K[11]='items', R7
+  0029 [line None] CALL       A=2   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280409C ; func=R2 args=5 rets=1
+  0030 [line None] JMP        A=0   B=256 C=20  Bx=131092 sBx=21      raw=0x80050016 ; target=52
+  0031 [line None] SELF       A=2   B=0   C=260 Bx=260    sBx=-130811 raw=0x0041008B ; R0, K[4]='send_item_message'
+  0032 [line None] GETGLOBAL  A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014105 ; 'id'
+  0033 [line None] GETTABLE   A=4   B=4   C=262 Bx=2310   sBx=-128761 raw=0x02418106 ; R4, K[6]='help_options_title'
+  0034 [line None] GETGLOBAL  A=5   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C145 ; 'message'
+  0035 [line None] GETTABLE   A=5   B=5   C=264 Bx=2824   sBx=-128247 raw=0x02C20146 ; R5, K[8]='set_values'
+  0036 [line None] NEWTABLE   A=6   B=0   C=2   Bx=2      sBx=-131069 raw=0x0000818A
+  0037 [line None] SETTABLE   A=6   B=265 C=266 Bx=135946 sBx=4875    raw=0x84C28189 ; K[9]='set_text_items', K[10]=True
+  0038 [line None] NEWTABLE   A=7   B=5   C=0   Bx=2560   sBx=-128511 raw=0x028001CA
+  0039 [line None] GETGLOBAL  A=8   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030205 ; 'txt'
+  0040 [line None] GETTABLE   A=8   B=8   C=269 Bx=4365   sBx=-126706 raw=0x04434206 ; R8, K[13]='UI_HELP_OPTIONS_SETTINGS'
+  0041 [line None] GETGLOBAL  A=9   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030245 ; 'txt'
+  0042 [line None] GETTABLE   A=9   B=9   C=270 Bx=4878   sBx=-126193 raw=0x04C38246 ; R9, K[14]='UI_HELP_OPTIONS_SOUND_SETTINGS'
+  0043 [line None] GETGLOBAL  A=10  B=0   C=12  Bx=12     sBx=-131059 raw=0x00030285 ; 'txt'
+  0044 [line None] GETTABLE   A=10  B=10  C=273 Bx=5393   sBx=-125678 raw=0x05444286 ; R10, K[17]='UI_HELP_OPTIONS_GRAPHICS'
+  0045 [line None] GETGLOBAL  A=11  B=0   C=12  Bx=12     sBx=-131059 raw=0x000302C5 ; 'txt'
+  0046 [line None] GETTABLE   A=11  B=11  C=271 Bx=5903   sBx=-125168 raw=0x05C3C2C6 ; R11, K[15]='UI_HELP_OPTIONS_PREFERENCES'
+  0047 [line None] GETGLOBAL  A=12  B=0   C=12  Bx=12     sBx=-131059 raw=0x00030305 ; 'txt'
+  0048 [line None] GETTABLE   A=12  B=12  C=272 Bx=6416   sBx=-124655 raw=0x06440306 ; R12, K[16]='UI_HELP_OPTIONS_ADVANCED'
+  0049 [line None] SETLIST    A=7   B=5   C=1   Bx=2561   sBx=-128510 raw=0x028041E2 ; base=R7 count=5 block=1
+  0050 [line None] SETTABLE   A=6   B=267 C=7   Bx=136711 sBx=5640    raw=0x8581C189 ; K[11]='items', R7
+  0051 [line None] CALL       A=2   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280409C ; func=R2 args=5 rets=1
+  0052 [line None] LOADK      A=2   B=0   C=18  Bx=18     sBx=-131053 raw=0x00048081 ; 330.0
+  0053 [line None] GETGLOBAL  A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C5 ; 'ui'
+  0054 [line None] SELF       A=3   B=3   C=275 Bx=1811   sBx=-129260 raw=0x01C4C0CB ; R3, K[19]='is_IPAD_version'
+  0055 [line None] CALL       A=3   B=2   C=2   Bx=1026   sBx=-130045 raw=0x010080DC ; func=R3 args=2 rets=2
+  0056 [line None] TEST       A=3   B=0   C=1   Bx=1      sBx=-131070 raw=0x000040DA ; A=3 B=0 C=1
+  0057 [line None] JMP        A=0   B=256 C=4   Bx=131076 sBx=5       raw=0x80010016 ; target=63
+  0058 [line None] GETGLOBAL  A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C5 ; 'ui'
+  0059 [line None] SELF       A=3   B=3   C=276 Bx=1812   sBx=-129259 raw=0x01C500CB ; R3, K[20]='is_ANDROID_version'
+  0060 [line None] CALL       A=3   B=2   C=2   Bx=1026   sBx=-130045 raw=0x010080DC ; func=R3 args=2 rets=2
+  0061 [line None] TEST       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000DA ; A=3 B=0 C=0
+  0062 [line None] JMP        A=0   B=256 C=0   Bx=131072 sBx=1       raw=0x80000016 ; target=64
+  0063 [line None] LOADK      A=2   B=0   C=21  Bx=21     sBx=-131050 raw=0x00054081 ; 370.0
+  0064 [line None] GETGLOBAL  A=3   B=0   C=22  Bx=22     sBx=-131049 raw=0x000580C5 ; 'menus'
+  0065 [line None] GETTABLE   A=3   B=3   C=279 Bx=1815   sBx=-129256 raw=0x01C5C0C6 ; R3, K[23]='tooltip'
+  0066 [line None] GETTABLE   A=3   B=3   C=280 Bx=1816   sBx=-129255 raw=0x01C600C6 ; R3, K[24]='main'
+  0067 [line None] TEST       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000DA ; A=3 B=0 C=0
+  0068 [line None] JMP        A=0   B=256 C=6   Bx=131078 sBx=7       raw=0x80018016 ; target=76
+  0069 [line None] GETGLOBAL  A=3   B=0   C=22  Bx=22     sBx=-131049 raw=0x000580C5 ; 'menus'
+  0070 [line None] GETTABLE   A=3   B=3   C=279 Bx=1815   sBx=-129256 raw=0x01C5C0C6 ; R3, K[23]='tooltip'
+  0071 [line None] GETTABLE   A=3   B=3   C=280 Bx=1816   sBx=-129255 raw=0x01C600C6 ; R3, K[24]='main'
+  0072 [line None] SELF       A=3   B=3   C=281 Bx=1817   sBx=-129254 raw=0x01C640CB ; R3, K[25]='set_position'
+  0073 [line None] LOADK      A=5   B=0   C=26  Bx=26     sBx=-131045 raw=0x00068141 ; 0.0
+  0074 [line None] MOVE       A=6   B=2   C=0   Bx=1024   sBx=-130047 raw=0x01000180 ; A=6 B=2 C=0
+  0075 [line None] CALL       A=3   B=4   C=1   Bx=2049   sBx=-129022 raw=0x020040DC ; func=R3 args=4 rets=1
+  0076 [line None] GETGLOBAL  A=3   B=0   C=27  Bx=27     sBx=-131044 raw=0x0006C0C5 ; 'scale_item'
+  0077 [line None] MOVE       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000100 ; A=4 B=0 C=0
+  0078 [line None] GETGLOBAL  A=5   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014145 ; 'id'
+  0079 [line None] GETTABLE   A=5   B=5   C=284 Bx=2844   sBx=-128227 raw=0x02C70146 ; R5, K[28]='settings'
+  0080 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0081 [line None] GETGLOBAL  A=3   B=0   C=27  Bx=27     sBx=-131044 raw=0x0006C0C5 ; 'scale_item'
+  0082 [line None] MOVE       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000100 ; A=4 B=0 C=0
+  0083 [line None] GETGLOBAL  A=5   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014145 ; 'id'
+  0084 [line None] GETTABLE   A=5   B=5   C=285 Bx=2845   sBx=-128226 raw=0x02C74146 ; R5, K[29]='sound_settings'
+  0085 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0086 [line None] GETGLOBAL  A=3   B=0   C=27  Bx=27     sBx=-131044 raw=0x0006C0C5 ; 'scale_item'
+  0087 [line None] MOVE       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000100 ; A=4 B=0 C=0
+  0088 [line None] GETGLOBAL  A=5   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014145 ; 'id'
+  0089 [line None] GETTABLE   A=5   B=5   C=286 Bx=2846   sBx=-128225 raw=0x02C78146 ; R5, K[30]='preferences'
+  0090 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0091 [line None] GETGLOBAL  A=3   B=0   C=27  Bx=27     sBx=-131044 raw=0x0006C0C5 ; 'scale_item'
+  0092 [line None] MOVE       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000100 ; A=4 B=0 C=0
+  0093 [line None] GETGLOBAL  A=5   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014145 ; 'id'
+  0094 [line None] GETTABLE   A=5   B=5   C=287 Bx=2847   sBx=-128224 raw=0x02C7C146 ; R5, K[31]='advanced'
+  0095 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0096 [line None] GETGLOBAL  A=3   B=0   C=27  Bx=27     sBx=-131044 raw=0x0006C0C5 ; 'scale_item'
+  0097 [line None] MOVE       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000100 ; A=4 B=0 C=0
+  0098 [line None] GETGLOBAL  A=5   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014145 ; 'id'
+  0099 [line None] GETTABLE   A=5   B=5   C=288 Bx=2848   sBx=-128223 raw=0x02C80146 ; R5, K[32]='graphics'
+  0100 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0101 [line None] GETGLOBAL  A=3   B=0   C=27  Bx=27     sBx=-131044 raw=0x0006C0C5 ; 'scale_item'
+  0102 [line None] MOVE       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000100 ; A=4 B=0 C=0
+  0103 [line None] GETGLOBAL  A=5   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014145 ; 'id'
+  0104 [line None] GETTABLE   A=5   B=5   C=289 Bx=2849   sBx=-128222 raw=0x02C84146 ; R5, K[33]='camera_settings'
+  0105 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0106 [line None] SELF       A=3   B=0   C=260 Bx=260    sBx=-130811 raw=0x004100CB ; R0, K[4]='send_item_message'
+  0107 [line None] LOADK      A=5   B=0   C=34  Bx=34     sBx=-131037 raw=0x00088141 ; 106.0
+  0108 [line None] GETGLOBAL  A=6   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C185 ; 'message'
+  0109 [line None] GETTABLE   A=6   B=6   C=264 Bx=3336   sBx=-127735 raw=0x03420186 ; R6, K[8]='set_values'
+  0110 [line None] NEWTABLE   A=7   B=0   C=1   Bx=1      sBx=-131070 raw=0x000041CA
+  0111 [line None] SETTABLE   A=7   B=291 C=266 Bx=149258 sBx=18187   raw=0x91C281C9 ; K[35]='reset', K[10]=True
+  0112 [line None] CALL       A=3   B=5   C=1   Bx=2561   sBx=-128510 raw=0x028040DC ; func=R3 args=5 rets=1
+  0113 [line None] GETGLOBAL  A=3   B=0   C=36  Bx=36     sBx=-131035 raw=0x000900C5 ; 'display_correct_menu'
+  0114 [line None] MOVE       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000100 ; A=4 B=0 C=0
+  0115 [line None] GETUPVAL   A=5   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000144 ; A=5 B=0 C=0
+  0116 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0117 [line None] GETGLOBAL  A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C5 ; 'ui'
+  0118 [line None] SELF       A=3   B=3   C=259 Bx=1795   sBx=-129276 raw=0x01C0C0CB ; R3, K[3]='is_PC_version'
+  0119 [line None] CALL       A=3   B=2   C=2   Bx=1026   sBx=-130045 raw=0x010080DC ; func=R3 args=2 rets=2
+  0120 [line None] TEST       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000DA ; A=3 B=0 C=0
+  0121 [line None] JMP        A=0   B=256 C=15  Bx=131087 sBx=16      raw=0x8003C016 ; target=138
+  0122 [line None] GETUPVAL   A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C4 ; A=3 B=0 C=0
+  0123 [line None] TEST       A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000005A ; A=1 B=0 C=0
+  0124 [line None] JMP        A=0   B=256 C=4   Bx=131076 sBx=5       raw=0x80010016 ; target=130
+  0125 [line None] GETUPVAL   A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000104 ; A=4 B=0 C=0
+  0126 [line None] LT         A=0   B=293 C=4   Bx=150020 sBx=18949   raw=0x92810018 ; K[37]=3.0, R4
+  0127 [line None] JMP        A=0   B=256 C=1   Bx=131073 sBx=2       raw=0x80004016 ; target=130
+  0128 [line None] GETUPVAL   A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000104 ; A=4 B=0 C=0
+  0129 [line None] SUB        A=3   B=4   C=294 Bx=2342   sBx=-128729 raw=0x024980CD ; R4, K[38]=1.0
+  0130 [line None] SELF       A=4   B=0   C=260 Bx=260    sBx=-130811 raw=0x0041010B ; R0, K[4]='send_item_message'
+  0131 [line None] GETGLOBAL  A=6   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014185 ; 'id'
+  0132 [line None] GETTABLE   A=6   B=6   C=262 Bx=3334   sBx=-127737 raw=0x03418186 ; R6, K[6]='help_options_title'
+  0133 [line None] GETGLOBAL  A=7   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C1C5 ; 'message'
+  0134 [line None] GETTABLE   A=7   B=7   C=264 Bx=3848   sBx=-127223 raw=0x03C201C6 ; R7, K[8]='set_values'
+  0135 [line None] NEWTABLE   A=8   B=0   C=1   Bx=1      sBx=-131070 raw=0x0000420A
+  0136 [line None] SETTABLE   A=8   B=295 C=3   Bx=151043 sBx=19972   raw=0x9380C209 ; K[39]='current_header', R3
+  0137 [line None] CALL       A=4   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280411C ; func=R4 args=5 rets=1
+  0138 [line None] GETUPVAL   A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C4 ; A=3 B=0 C=0
+  0139 [line None] EQ         A=0   B=3   C=294 Bx=1830   sBx=-129241 raw=0x01C98017 ; R3, K[38]=1.0
+  0140 [line None] JMP        A=0   B=256 C=4   Bx=131076 sBx=5       raw=0x80010016 ; target=146
+  0141 [line None] SELF       A=3   B=0   C=296 Bx=296    sBx=-130775 raw=0x004A00CB ; R0, K[40]='disable_item'
+  0142 [line None] GETGLOBAL  A=5   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014145 ; 'id'
+  0143 [line None] GETTABLE   A=5   B=5   C=297 Bx=2857   sBx=-128214 raw=0x02CA4146 ; R5, K[41]='leftArrow'
+  0144 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0145 [line None] JMP        A=0   B=256 C=7   Bx=131079 sBx=8       raw=0x8001C016 ; target=154
+  0146 [line None] GETUPVAL   A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C4 ; A=3 B=0 C=0
+  0147 [line None] GETUPVAL   A=4   B=1   C=0   Bx=512    sBx=-130559 raw=0x00800104 ; A=4 B=1 C=0
+  0148 [line None] EQ         A=0   B=3   C=4   Bx=1540   sBx=-129531 raw=0x01810017 ; R3, R4
+  0149 [line None] JMP        A=0   B=256 C=3   Bx=131075 sBx=4       raw=0x8000C016 ; target=154
+  0150 [line None] SELF       A=3   B=0   C=296 Bx=296    sBx=-130775 raw=0x004A00CB ; R0, K[40]='disable_item'
+  0151 [line None] GETGLOBAL  A=5   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014145 ; 'id'
+  0152 [line None] GETTABLE   A=5   B=5   C=298 Bx=2858   sBx=-128213 raw=0x02CA8146 ; R5, K[42]='rightArrow'
+  0153 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0154 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/FRONTEND/HELP_OPTIONS_SETTINGS.LOL.3
+  ; source=None
+  ; linedefined=73 lastlinedefined=80
+  ; numparams=2 is_vararg=0 nups=0 maxstack=9
+  ; code=36 consts=22 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'frontend'
+  ;   K[1] = 'AlienFX_ColourAllLights'
+  ;   K[2] = 3.0
+  ;   K[3] = 20.0
+  ;   K[4] = 231.0
+  ;   K[5] = 255.0
+  ;   K[6] = 1.0
+  ;   K[7] = 'print'
+  ;   K[8] = 'get_name'
+  ;   K[9] = 'GAINED focus'
+  ;   K[10] = 'user'
+  ;   K[11] = 'update_foreground_visibility'
+  ;   K[12] = 'template'
+  ;   K[13] = 'button_bar'
+  ;   K[14] = 'set_content'
+  ;   K[15] = 'a'
+  ;   K[16] = 'txt'
+  ;   K[17] = 'UI_GENERIC_PROMPT_SELECT'
+  ;   K[18] = 'b'
+  ;   K[19] = 'UI_GENERIC_PROMPT_BACK'
+  ;   K[20] = 'x'
+  ;   K[21] = 'y'
+  ; instructions:
+  0001 [line None] TEST       A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000005A ; A=1 B=0 C=0
+  0002 [line None] JMP        A=0   B=256 C=32  Bx=131104 sBx=33      raw=0x80080016 ; target=36
+  0003 [line None] GETGLOBAL  A=2   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000085 ; 'frontend'
+  0004 [line None] SELF       A=2   B=2   C=257 Bx=1281   sBx=-129790 raw=0x0140408B ; R2, K[1]='AlienFX_ColourAllLights'
+  0005 [line None] LOADK      A=4   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008101 ; 3.0
+  0006 [line None] LOADK      A=5   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C141 ; 20.0
+  0007 [line None] LOADK      A=6   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010181 ; 231.0
+  0008 [line None] LOADK      A=7   B=0   C=5   Bx=5      sBx=-131066 raw=0x000141C1 ; 255.0
+  0009 [line None] LOADK      A=8   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018201 ; 1.0
+  0010 [line None] CALL       A=2   B=7   C=1   Bx=3585   sBx=-127486 raw=0x0380409C ; func=R2 args=7 rets=1
+  0011 [line None] GETGLOBAL  A=2   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C085 ; 'print'
+  0012 [line None] SELF       A=3   B=0   C=264 Bx=264    sBx=-130807 raw=0x004200CB ; R0, K[8]='get_name'
+  0013 [line None] CALL       A=3   B=2   C=2   Bx=1026   sBx=-130045 raw=0x010080DC ; func=R3 args=2 rets=2
+  0014 [line None] LOADK      A=4   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024101 ; 'GAINED focus'
+  0015 [line None] CALL       A=2   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180409C ; func=R2 args=3 rets=1
+  0016 [line None] GETGLOBAL  A=2   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028085 ; 'user'
+  0017 [line None] GETTABLE   A=2   B=2   C=267 Bx=1291   sBx=-129780 raw=0x0142C086 ; R2, K[11]='update_foreground_visibility'
+  0018 [line None] MOVE       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C0 ; A=3 B=0 C=0
+  0019 [line None] LOADBOOL   A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000102 ; set R4=False skip_next=0
+  0020 [line None] CALL       A=2   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180409C ; func=R2 args=3 rets=1
+  0021 [line None] GETGLOBAL  A=2   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030085 ; 'template'
+  0022 [line None] GETTABLE   A=2   B=2   C=269 Bx=1293   sBx=-129778 raw=0x01434086 ; R2, K[13]='button_bar'
+  0023 [line None] GETTABLE   A=2   B=2   C=270 Bx=1294   sBx=-129777 raw=0x01438086 ; R2, K[14]='set_content'
+  0024 [line None] MOVE       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C0 ; A=3 B=0 C=0
+  0025 [line None] NEWTABLE   A=4   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100810A
+  0026 [line None] GETGLOBAL  A=5   B=0   C=16  Bx=16     sBx=-131055 raw=0x00040145 ; 'txt'
+  0027 [line None] GETTABLE   A=5   B=5   C=273 Bx=2833   sBx=-128238 raw=0x02C44146 ; R5, K[17]='UI_GENERIC_PROMPT_SELECT'
+  0028 [line None] SETTABLE   A=4   B=271 C=5   Bx=138757 sBx=7686    raw=0x87814109 ; K[15]='a', R5
+  0029 [line None] GETGLOBAL  A=5   B=0   C=16  Bx=16     sBx=-131055 raw=0x00040145 ; 'txt'
+  0030 [line None] GETTABLE   A=5   B=5   C=275 Bx=2835   sBx=-128236 raw=0x02C4C146 ; R5, K[19]='UI_GENERIC_PROMPT_BACK'
+  0031 [line None] SETTABLE   A=4   B=274 C=5   Bx=140293 sBx=9222    raw=0x89014109 ; K[18]='b', R5
+  0032 [line None] GETGLOBAL  A=5   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050145 ; 'x'
+  0033 [line None] GETGLOBAL  A=6   B=0   C=21  Bx=21     sBx=-131050 raw=0x00054185 ; 'y'
+  0034 [line None] SETLIST    A=4   B=2   C=1   Bx=1025   sBx=-130046 raw=0x01004122 ; base=R4 count=2 block=1
+  0035 [line None] CALL       A=2   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180409C ; func=R2 args=3 rets=1
+  0036 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/FRONTEND/HELP_OPTIONS_SETTINGS.LOL.4
+  ; source=None
+  ; linedefined=82 lastlinedefined=96
+  ; numparams=1 is_vararg=0 nups=0 maxstack=6
+  ; code=58 consts=25 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'ui'
+  ;   K[1] = 'is_PC_version'
+  ;   K[2] = 'is_IPAD_version'
+  ;   K[3] = 'is_ANDROID_version'
+  ;   K[4] = 'send_message'
+  ;   K[5] = 'message'
+  ;   K[6] = 'update_dynamic_callout'
+  ;   K[7] = 'get_controller_type'
+  ;   K[8] = 'controller'
+  ;   K[9] = 'template'
+  ;   K[10] = 'button_bar'
+  ;   K[11] = 'set_default_scale'
+  ;   K[12] = 'set_default_positions'
+  ;   K[13] = 'set_PC_buttons'
+  ;   K[14] = 'a_button'
+  ;   K[15] = 'x'
+  ;   K[16] = 450.0
+  ;   K[17] = 'y'
+  ;   K[18] = 420.0
+  ;   K[19] = 'b_button'
+  ;   K[20] = -450.0
+  ;   K[21] = 'scaleX'
+  ;   K[22] = 1.0
+  ;   K[23] = 'scaleY'
+  ;   K[24] = 1.5
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000045 ; 'ui'
+  0002 [line None] SELF       A=1   B=1   C=257 Bx=769    sBx=-130302 raw=0x00C0404B ; R1, K[1]='is_PC_version'
+  0003 [line None] CALL       A=1   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100805C ; func=R1 args=2 rets=2
+  0004 [line None] TEST       A=1   B=0   C=1   Bx=1      sBx=-131070 raw=0x0000405A ; A=1 B=0 C=1
+  0005 [line None] JMP        A=0   B=256 C=9   Bx=131081 sBx=10      raw=0x80024016 ; target=16
+  0006 [line None] GETGLOBAL  A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000045 ; 'ui'
+  0007 [line None] SELF       A=1   B=1   C=258 Bx=770    sBx=-130301 raw=0x00C0804B ; R1, K[2]='is_IPAD_version'
+  0008 [line None] CALL       A=1   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100805C ; func=R1 args=2 rets=2
+  0009 [line None] TEST       A=1   B=0   C=1   Bx=1      sBx=-131070 raw=0x0000405A ; A=1 B=0 C=1
+  0010 [line None] JMP        A=0   B=256 C=4   Bx=131076 sBx=5       raw=0x80010016 ; target=16
+  0011 [line None] GETGLOBAL  A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000045 ; 'ui'
+  0012 [line None] SELF       A=1   B=1   C=259 Bx=771    sBx=-130300 raw=0x00C0C04B ; R1, K[3]='is_ANDROID_version'
+  0013 [line None] CALL       A=1   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100805C ; func=R1 args=2 rets=2
+  0014 [line None] TEST       A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000005A ; A=1 B=0 C=0
+  0015 [line None] JMP        A=0   B=256 C=4   Bx=131076 sBx=5       raw=0x80010016 ; target=21
+  0016 [line None] SELF       A=1   B=0   C=260 Bx=260    sBx=-130811 raw=0x0041004B ; R0, K[4]='send_message'
+  0017 [line None] GETGLOBAL  A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C5 ; 'message'
+  0018 [line None] GETTABLE   A=3   B=3   C=262 Bx=1798   sBx=-129273 raw=0x01C180C6 ; R3, K[6]='update_dynamic_callout'
+  0019 [line None] NEWTABLE   A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000010A
+  0020 [line None] CALL       A=1   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200405C ; func=R1 args=4 rets=1
+  0021 [line None] GETGLOBAL  A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000045 ; 'ui'
+  0022 [line None] SELF       A=1   B=1   C=257 Bx=769    sBx=-130302 raw=0x00C0404B ; R1, K[1]='is_PC_version'
+  0023 [line None] CALL       A=1   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100805C ; func=R1 args=2 rets=2
+  0024 [line None] TEST       A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000005A ; A=1 B=0 C=0
+  0025 [line None] JMP        A=0   B=256 C=31  Bx=131103 sBx=32      raw=0x8007C016 ; target=58
+  0026 [line None] GETGLOBAL  A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000045 ; 'ui'
+  0027 [line None] SELF       A=1   B=1   C=263 Bx=775    sBx=-130296 raw=0x00C1C04B ; R1, K[7]='get_controller_type'
+  0028 [line None] CALL       A=1   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100805C ; func=R1 args=2 rets=2
+  0029 [line None] EQ         A=0   B=1   C=264 Bx=776    sBx=-130295 raw=0x00C20017 ; R1, K[8]='controller'
+  0030 [line None] JMP        A=0   B=256 C=10  Bx=131082 sBx=11      raw=0x80028016 ; target=42
+  0031 [line None] GETGLOBAL  A=2   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024085 ; 'template'
+  0032 [line None] GETTABLE   A=2   B=2   C=266 Bx=1290   sBx=-129781 raw=0x01428086 ; R2, K[10]='button_bar'
+  0033 [line None] GETTABLE   A=2   B=2   C=267 Bx=1291   sBx=-129780 raw=0x0142C086 ; R2, K[11]='set_default_scale'
+  0034 [line None] MOVE       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C0 ; A=3 B=0 C=0
+  0035 [line None] CALL       A=2   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100409C ; func=R2 args=2 rets=1
+  0036 [line None] GETGLOBAL  A=2   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024085 ; 'template'
+  0037 [line None] GETTABLE   A=2   B=2   C=266 Bx=1290   sBx=-129781 raw=0x01428086 ; R2, K[10]='button_bar'
+  0038 [line None] GETTABLE   A=2   B=2   C=268 Bx=1292   sBx=-129779 raw=0x01430086 ; R2, K[12]='set_default_positions'
+  0039 [line None] MOVE       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C0 ; A=3 B=0 C=0
+  0040 [line None] CALL       A=2   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100409C ; func=R2 args=2 rets=1
+  0041 [line None] JMP        A=0   B=256 C=15  Bx=131087 sBx=16      raw=0x8003C016 ; target=58
+  0042 [line None] GETGLOBAL  A=2   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024085 ; 'template'
+  0043 [line None] GETTABLE   A=2   B=2   C=266 Bx=1290   sBx=-129781 raw=0x01428086 ; R2, K[10]='button_bar'
+  0044 [line None] GETTABLE   A=2   B=2   C=269 Bx=1293   sBx=-129778 raw=0x01434086 ; R2, K[13]='set_PC_buttons'
+  0045 [line None] MOVE       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C0 ; A=3 B=0 C=0
+  0046 [line None] NEWTABLE   A=4   B=0   C=4   Bx=4      sBx=-131067 raw=0x0001010A
+  0047 [line None] NEWTABLE   A=5   B=0   C=2   Bx=2      sBx=-131069 raw=0x0000814A
+  0048 [line None] SETTABLE   A=5   B=271 C=272 Bx=139024 sBx=7953    raw=0x87C40149 ; K[15]='x', K[16]=450.0
+  0049 [line None] SETTABLE   A=5   B=273 C=274 Bx=140050 sBx=8979    raw=0x88C48149 ; K[17]='y', K[18]=420.0
+  0050 [line None] SETTABLE   A=4   B=270 C=5   Bx=138245 sBx=7174    raw=0x87014109 ; K[14]='a_button', R5
+  0051 [line None] NEWTABLE   A=5   B=0   C=2   Bx=2      sBx=-131069 raw=0x0000814A
+  0052 [line None] SETTABLE   A=5   B=271 C=276 Bx=139028 sBx=7957    raw=0x87C50149 ; K[15]='x', K[20]=-450.0
+  0053 [line None] SETTABLE   A=5   B=273 C=274 Bx=140050 sBx=8979    raw=0x88C48149 ; K[17]='y', K[18]=420.0
+  0054 [line None] SETTABLE   A=4   B=275 C=5   Bx=140805 sBx=9734    raw=0x89814109 ; K[19]='b_button', R5
+  0055 [line None] SETTABLE   A=4   B=277 C=278 Bx=142102 sBx=11031   raw=0x8AC58109 ; K[21]='scaleX', K[22]=1.0
+  0056 [line None] SETTABLE   A=4   B=279 C=280 Bx=143128 sBx=12057   raw=0x8BC60109 ; K[23]='scaleY', K[24]=1.5
+  0057 [line None] CALL       A=2   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180409C ; func=R2 args=3 rets=1
+  0058 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/FRONTEND/HELP_OPTIONS_SETTINGS.LOL.5
+  ; source=None
+  ; linedefined=98 lastlinedefined=102
+  ; numparams=3 is_vararg=0 nups=0 maxstack=8
+  ; code=15 consts=8 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'event'
+  ;   K[1] = 'click'
+  ;   K[2] = 'item_event'
+  ;   K[3] = 'get_item_by_id'
+  ;   K[4] = 'lube'
+  ;   K[5] = 'system'
+  ;   K[6] = 'id'
+  ;   K[7] = 'b_button'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'event'
+  0002 [line None] GETTABLE   A=3   B=3   C=257 Bx=1793   sBx=-129278 raw=0x01C040C6 ; R3, K[1]='click'
+  0003 [line None] EQ         A=0   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C017 ; R2, R3
+  0004 [line None] JMP        A=0   B=256 C=9   Bx=131081 sBx=10      raw=0x80024016 ; target=15
+  0005 [line None] SELF       A=3   B=0   C=258 Bx=258    sBx=-130813 raw=0x004080CB ; R0, K[2]='item_event'
+  0006 [line None] SELF       A=5   B=0   C=259 Bx=259    sBx=-130812 raw=0x0040C14B ; R0, K[3]='get_item_by_id'
+  0007 [line None] GETGLOBAL  A=7   B=0   C=4   Bx=4      sBx=-131067 raw=0x000101C5 ; 'lube'
+  0008 [line None] GETTABLE   A=7   B=7   C=261 Bx=3845   sBx=-127226 raw=0x03C141C6 ; R7, K[5]='system'
+  0009 [line None] GETTABLE   A=7   B=7   C=262 Bx=3846   sBx=-127225 raw=0x03C181C6 ; R7, K[6]='id'
+  0010 [line None] GETTABLE   A=7   B=7   C=263 Bx=3847   sBx=-127224 raw=0x03C1C1C6 ; R7, K[7]='b_button'
+  0011 [line None] CALL       A=5   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180815C ; func=R5 args=3 rets=2
+  0012 [line None] GETGLOBAL  A=6   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000185 ; 'event'
+  0013 [line None] GETTABLE   A=6   B=6   C=257 Bx=3329   sBx=-127742 raw=0x03404186 ; R6, K[1]='click'
+  0014 [line None] CALL       A=3   B=4   C=1   Bx=2049   sBx=-129022 raw=0x020040DC ; func=R3 args=4 rets=1
+  0015 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/FRONTEND/HELP_OPTIONS_SETTINGS.LOL.6
+  ; source=None
+  ; linedefined=104 lastlinedefined=110
+  ; numparams=3 is_vararg=0 nups=0 maxstack=6
+  ; code=15 consts=8 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'event'
+  ;   K[1] = 'click'
+  ;   K[2] = 'ui'
+  ;   K[3] = 'pop'
+  ;   K[4] = 'player'
+  ;   K[5] = 'SaveUserOptions'
+  ;   K[6] = 'netLobby'
+  ;   K[7] = 'SettingsChanged'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'event'
+  0002 [line None] GETTABLE   A=3   B=3   C=257 Bx=1793   sBx=-129278 raw=0x01C040C6 ; R3, K[1]='click'
+  0003 [line None] EQ         A=0   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C017 ; R2, R3
+  0004 [line None] JMP        A=0   B=256 C=9   Bx=131081 sBx=10      raw=0x80024016 ; target=15
+  0005 [line None] GETGLOBAL  A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C5 ; 'ui'
+  0006 [line None] SELF       A=3   B=3   C=259 Bx=1795   sBx=-129276 raw=0x01C0C0CB ; R3, K[3]='pop'
+  0007 [line None] CALL       A=3   B=2   C=1   Bx=1025   sBx=-130046 raw=0x010040DC ; func=R3 args=2 rets=1
+  0008 [line None] GETGLOBAL  A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100C5 ; 'player'
+  0009 [line None] SELF       A=3   B=3   C=261 Bx=1797   sBx=-129274 raw=0x01C140CB ; R3, K[5]='SaveUserOptions'
+  0010 [line None] LOADBOOL   A=5   B=1   C=0   Bx=512    sBx=-130559 raw=0x00800142 ; set R5=True skip_next=0
+  0011 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0012 [line None] GETGLOBAL  A=3   B=0   C=6   Bx=6      sBx=-131065 raw=0x000180C5 ; 'netLobby'
+  0013 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='SettingsChanged'
+  0014 [line None] CALL       A=3   B=2   C=1   Bx=1025   sBx=-130046 raw=0x010040DC ; func=R3 args=2 rets=1
+  0015 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/FRONTEND/HELP_OPTIONS_SETTINGS.LOL.7
+  ; source=None
+  ; linedefined=112 lastlinedefined=116
+  ; numparams=2 is_vararg=0 nups=0 maxstack=6
+  ; code=12 consts=5 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'get_group_item_by_index'
+  ;   K[1] = 'id'
+  ;   K[2] = 'settings_group'
+  ;   K[3] = 'disable_group'
+  ;   K[4] = 'enable'
+  ; instructions:
+  0001 [line None] SELF       A=2   B=0   C=256 Bx=256    sBx=-130815 raw=0x0040008B ; R0, K[0]='get_group_item_by_index'
+  0002 [line None] GETGLOBAL  A=4   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004105 ; 'id'
+  0003 [line None] GETTABLE   A=4   B=4   C=258 Bx=2306   sBx=-128765 raw=0x02408106 ; R4, K[2]='settings_group'
+  0004 [line None] MOVE       A=5   B=1   C=0   Bx=512    sBx=-130559 raw=0x00800140 ; A=5 B=1 C=0
+  0005 [line None] CALL       A=2   B=4   C=2   Bx=2050   sBx=-129021 raw=0x0200809C ; func=R2 args=4 rets=2
+  0006 [line None] SELF       A=3   B=0   C=259 Bx=259    sBx=-130812 raw=0x0040C0CB ; R0, K[3]='disable_group'
+  0007 [line None] GETGLOBAL  A=5   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004145 ; 'id'
+  0008 [line None] GETTABLE   A=5   B=5   C=258 Bx=2818   sBx=-128253 raw=0x02C08146 ; R5, K[2]='settings_group'
+  0009 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0010 [line None] SELF       A=3   B=2   C=260 Bx=1284   sBx=-129787 raw=0x014100CB ; R2, K[4]='enable'
+  0011 [line None] CALL       A=3   B=2   C=1   Bx=1025   sBx=-130046 raw=0x010040DC ; func=R3 args=2 rets=1
+  0012 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/FRONTEND/HELP_OPTIONS_SETTINGS.LOL.8
+  ; source=None
+  ; linedefined=119 lastlinedefined=136
+  ; numparams=3 is_vararg=0 nups=2 maxstack=8
+  ; code=51 consts=21 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'event'
+  ;   K[1] = 'click'
+  ;   K[2] = 'enable_item'
+  ;   K[3] = 'id'
+  ;   K[4] = 'leftArrow'
+  ;   K[5] = 1.0
+  ;   K[6] = 'ui'
+  ;   K[7] = 'is_PC_version'
+  ;   K[8] = 'game'
+  ;   K[9] = 'IsInDuel'
+  ;   K[10] = 3.0
+  ;   K[11] = 4.0
+  ;   K[12] = 'display_correct_menu'
+  ;   K[13] = 'disable_item'
+  ;   K[14] = 'rightArrow'
+  ;   K[15] = 'send_item_message'
+  ;   K[16] = 'help_options_title'
+  ;   K[17] = 'message'
+  ;   K[18] = 'set_values'
+  ;   K[19] = 'scroll_right'
+  ;   K[20] = True
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'event'
+  0002 [line None] GETTABLE   A=3   B=3   C=257 Bx=1793   sBx=-129278 raw=0x01C040C6 ; R3, K[1]='click'
+  0003 [line None] EQ         A=0   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C017 ; R2, R3
+  0004 [line None] JMP        A=0   B=256 C=45  Bx=131117 sBx=46      raw=0x800B4016 ; target=51
+  0005 [line None] GETUPVAL   A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C4 ; A=3 B=0 C=0
+  0006 [line None] GETUPVAL   A=4   B=1   C=0   Bx=512    sBx=-130559 raw=0x00800104 ; A=4 B=1 C=0
+  0007 [line None] LT         A=0   B=3   C=4   Bx=1540   sBx=-129531 raw=0x01810018 ; R3, R4
+  0008 [line None] JMP        A=0   B=256 C=41  Bx=131113 sBx=42      raw=0x800A4016 ; target=51
+  0009 [line None] SELF       A=3   B=0   C=258 Bx=258    sBx=-130813 raw=0x004080CB ; R0, K[2]='enable_item'
+  0010 [line None] GETGLOBAL  A=5   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C145 ; 'id'
+  0011 [line None] GETTABLE   A=5   B=5   C=260 Bx=2820   sBx=-128251 raw=0x02C10146 ; R5, K[4]='leftArrow'
+  0012 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0013 [line None] GETUPVAL   A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C4 ; A=3 B=0 C=0
+  0014 [line None] ADD        A=3   B=3   C=261 Bx=1797   sBx=-129274 raw=0x01C140CC ; R3, K[5]=1.0
+  0015 [line None] SETUPVAL   A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C8 ; A=3 B=0 C=0
+  0016 [line None] GETGLOBAL  A=3   B=0   C=6   Bx=6      sBx=-131065 raw=0x000180C5 ; 'ui'
+  0017 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='is_PC_version'
+  0018 [line None] CALL       A=3   B=2   C=2   Bx=1026   sBx=-130045 raw=0x010080DC ; func=R3 args=2 rets=2
+  0019 [line None] TEST       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000DA ; A=3 B=0 C=0
+  0020 [line None] JMP        A=0   B=256 C=9   Bx=131081 sBx=10      raw=0x80024016 ; target=31
+  0021 [line None] GETGLOBAL  A=3   B=0   C=8   Bx=8      sBx=-131063 raw=0x000200C5 ; 'game'
+  0022 [line None] SELF       A=3   B=3   C=265 Bx=1801   sBx=-129270 raw=0x01C240CB ; R3, K[9]='IsInDuel'
+  0023 [line None] CALL       A=3   B=2   C=2   Bx=1026   sBx=-130045 raw=0x010080DC ; func=R3 args=2 rets=2
+  0024 [line None] TEST       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000DA ; A=3 B=0 C=0
+  0025 [line None] JMP        A=0   B=256 C=4   Bx=131076 sBx=5       raw=0x80010016 ; target=31
+  0026 [line None] GETUPVAL   A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C4 ; A=3 B=0 C=0
+  0027 [line None] EQ         A=0   B=3   C=266 Bx=1802   sBx=-129269 raw=0x01C28017 ; R3, K[10]=3.0
+  0028 [line None] JMP        A=0   B=256 C=1   Bx=131073 sBx=2       raw=0x80004016 ; target=31
+  0029 [line None] LOADK      A=3   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C0C1 ; 4.0
+  0030 [line None] SETUPVAL   A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C8 ; A=3 B=0 C=0
+  0031 [line None] GETGLOBAL  A=3   B=0   C=12  Bx=12     sBx=-131059 raw=0x000300C5 ; 'display_correct_menu'
+  0032 [line None] MOVE       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000100 ; A=4 B=0 C=0
+  0033 [line None] GETUPVAL   A=5   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000144 ; A=5 B=0 C=0
+  0034 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0035 [line None] GETUPVAL   A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C4 ; A=3 B=0 C=0
+  0036 [line None] GETUPVAL   A=4   B=1   C=0   Bx=512    sBx=-130559 raw=0x00800104 ; A=4 B=1 C=0
+  0037 [line None] EQ         A=0   B=3   C=4   Bx=1540   sBx=-129531 raw=0x01810017 ; R3, R4
+  0038 [line None] JMP        A=0   B=256 C=3   Bx=131075 sBx=4       raw=0x8000C016 ; target=43
+  0039 [line None] SELF       A=3   B=0   C=269 Bx=269    sBx=-130802 raw=0x004340CB ; R0, K[13]='disable_item'
+  0040 [line None] GETGLOBAL  A=5   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C145 ; 'id'
+  0041 [line None] GETTABLE   A=5   B=5   C=270 Bx=2830   sBx=-128241 raw=0x02C38146 ; R5, K[14]='rightArrow'
+  0042 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0043 [line None] SELF       A=3   B=0   C=271 Bx=271    sBx=-130800 raw=0x0043C0CB ; R0, K[15]='send_item_message'
+  0044 [line None] GETGLOBAL  A=5   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C145 ; 'id'
+  0045 [line None] GETTABLE   A=5   B=5   C=272 Bx=2832   sBx=-128239 raw=0x02C40146 ; R5, K[16]='help_options_title'
+  0046 [line None] GETGLOBAL  A=6   B=0   C=17  Bx=17     sBx=-131054 raw=0x00044185 ; 'message'
+  0047 [line None] GETTABLE   A=6   B=6   C=274 Bx=3346   sBx=-127725 raw=0x03448186 ; R6, K[18]='set_values'
+  0048 [line None] NEWTABLE   A=7   B=0   C=1   Bx=1      sBx=-131070 raw=0x000041CA
+  0049 [line None] SETTABLE   A=7   B=275 C=276 Bx=141076 sBx=10005   raw=0x89C501C9 ; K[19]='scroll_right', K[20]=True
+  0050 [line None] CALL       A=3   B=5   C=1   Bx=2561   sBx=-128510 raw=0x028040DC ; func=R3 args=5 rets=1
+  0051 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/FRONTEND/HELP_OPTIONS_SETTINGS.LOL.9
+  ; source=None
+  ; linedefined=138 lastlinedefined=156
+  ; numparams=3 is_vararg=0 nups=1 maxstack=8
+  ; code=49 consts=21 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'event'
+  ;   K[1] = 'click'
+  ;   K[2] = 1.0
+  ;   K[3] = 'enable_item'
+  ;   K[4] = 'id'
+  ;   K[5] = 'rightArrow'
+  ;   K[6] = 'ui'
+  ;   K[7] = 'is_PC_version'
+  ;   K[8] = 'game'
+  ;   K[9] = 'IsInDuel'
+  ;   K[10] = 3.0
+  ;   K[11] = 2.0
+  ;   K[12] = 'display_correct_menu'
+  ;   K[13] = 'disable_item'
+  ;   K[14] = 'leftArrow'
+  ;   K[15] = 'send_item_message'
+  ;   K[16] = 'help_options_title'
+  ;   K[17] = 'message'
+  ;   K[18] = 'set_values'
+  ;   K[19] = 'scroll_left'
+  ;   K[20] = True
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'event'
+  0002 [line None] GETTABLE   A=3   B=3   C=257 Bx=1793   sBx=-129278 raw=0x01C040C6 ; R3, K[1]='click'
+  0003 [line None] EQ         A=0   B=2   C=3   Bx=1027   sBx=-130044 raw=0x0100C017 ; R2, R3
+  0004 [line None] JMP        A=0   B=256 C=43  Bx=131115 sBx=44      raw=0x800AC016 ; target=49
+  0005 [line None] GETUPVAL   A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C4 ; A=3 B=0 C=0
+  0006 [line None] LT         A=0   B=258 C=3   Bx=132099 sBx=1028    raw=0x8100C018 ; K[2]=1.0, R3
+  0007 [line None] JMP        A=0   B=256 C=40  Bx=131112 sBx=41      raw=0x800A0016 ; target=49
+  0008 [line None] SELF       A=3   B=0   C=259 Bx=259    sBx=-130812 raw=0x0040C0CB ; R0, K[3]='enable_item'
+  0009 [line None] GETGLOBAL  A=5   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010145 ; 'id'
+  0010 [line None] GETTABLE   A=5   B=5   C=261 Bx=2821   sBx=-128250 raw=0x02C14146 ; R5, K[5]='rightArrow'
+  0011 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0012 [line None] GETUPVAL   A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C4 ; A=3 B=0 C=0
+  0013 [line None] SUB        A=3   B=3   C=258 Bx=1794   sBx=-129277 raw=0x01C080CD ; R3, K[2]=1.0
+  0014 [line None] SETUPVAL   A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C8 ; A=3 B=0 C=0
+  0015 [line None] GETGLOBAL  A=3   B=0   C=6   Bx=6      sBx=-131065 raw=0x000180C5 ; 'ui'
+  0016 [line None] SELF       A=3   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C0CB ; R3, K[7]='is_PC_version'
+  0017 [line None] CALL       A=3   B=2   C=2   Bx=1026   sBx=-130045 raw=0x010080DC ; func=R3 args=2 rets=2
+  0018 [line None] TEST       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000DA ; A=3 B=0 C=0
+  0019 [line None] JMP        A=0   B=256 C=9   Bx=131081 sBx=10      raw=0x80024016 ; target=30
+  0020 [line None] GETGLOBAL  A=3   B=0   C=8   Bx=8      sBx=-131063 raw=0x000200C5 ; 'game'
+  0021 [line None] SELF       A=3   B=3   C=265 Bx=1801   sBx=-129270 raw=0x01C240CB ; R3, K[9]='IsInDuel'
+  0022 [line None] CALL       A=3   B=2   C=2   Bx=1026   sBx=-130045 raw=0x010080DC ; func=R3 args=2 rets=2
+  0023 [line None] TEST       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000DA ; A=3 B=0 C=0
+  0024 [line None] JMP        A=0   B=256 C=4   Bx=131076 sBx=5       raw=0x80010016 ; target=30
+  0025 [line None] GETUPVAL   A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C4 ; A=3 B=0 C=0
+  0026 [line None] EQ         A=0   B=3   C=266 Bx=1802   sBx=-129269 raw=0x01C28017 ; R3, K[10]=3.0
+  0027 [line None] JMP        A=0   B=256 C=1   Bx=131073 sBx=2       raw=0x80004016 ; target=30
+  0028 [line None] LOADK      A=3   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C0C1 ; 2.0
+  0029 [line None] SETUPVAL   A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C8 ; A=3 B=0 C=0
+  0030 [line None] GETGLOBAL  A=3   B=0   C=12  Bx=12     sBx=-131059 raw=0x000300C5 ; 'display_correct_menu'
+  0031 [line None] MOVE       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000100 ; A=4 B=0 C=0
+  0032 [line None] GETUPVAL   A=5   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000144 ; A=5 B=0 C=0
+  0033 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0034 [line None] GETUPVAL   A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C4 ; A=3 B=0 C=0
+  0035 [line None] EQ         A=0   B=3   C=258 Bx=1794   sBx=-129277 raw=0x01C08017 ; R3, K[2]=1.0
+  0036 [line None] JMP        A=0   B=256 C=3   Bx=131075 sBx=4       raw=0x8000C016 ; target=41
+  0037 [line None] SELF       A=3   B=0   C=269 Bx=269    sBx=-130802 raw=0x004340CB ; R0, K[13]='disable_item'
+  0038 [line None] GETGLOBAL  A=5   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010145 ; 'id'
+  0039 [line None] GETTABLE   A=5   B=5   C=270 Bx=2830   sBx=-128241 raw=0x02C38146 ; R5, K[14]='leftArrow'
+  0040 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0041 [line None] SELF       A=3   B=0   C=271 Bx=271    sBx=-130800 raw=0x0043C0CB ; R0, K[15]='send_item_message'
+  0042 [line None] GETGLOBAL  A=5   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010145 ; 'id'
+  0043 [line None] GETTABLE   A=5   B=5   C=272 Bx=2832   sBx=-128239 raw=0x02C40146 ; R5, K[16]='help_options_title'
+  0044 [line None] GETGLOBAL  A=6   B=0   C=17  Bx=17     sBx=-131054 raw=0x00044185 ; 'message'
+  0045 [line None] GETTABLE   A=6   B=6   C=274 Bx=3346   sBx=-127725 raw=0x03448186 ; R6, K[18]='set_values'
+  0046 [line None] NEWTABLE   A=7   B=0   C=1   Bx=1      sBx=-131070 raw=0x000041CA
+  0047 [line None] SETTABLE   A=7   B=275 C=276 Bx=141076 sBx=10005   raw=0x89C501C9 ; K[19]='scroll_left', K[20]=True
+  0048 [line None] CALL       A=3   B=5   C=1   Bx=2561   sBx=-128510 raw=0x028040DC ; func=R3 args=5 rets=1
+  0049 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0

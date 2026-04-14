@@ -1,0 +1,513 @@
+; file=PRE_REQUIRES.LOL
+; lua_signature=\x1bLua
+; version=0x51
+; format=0x5F
+; endianness=little
+; int_size=4
+; size_t_size=4
+; instruction_size=4
+; number_size=8
+; integral_flag=0
+
+; ============================================================
+; PROTO PRE_REQUIRES.LOL
+; source=None
+; linedefined=0 lastlinedefined=0
+; numparams=0 is_vararg=2 nups=0 maxstack=2
+; code=370 consts=124 protos=0 lineinfo=0 locvars=0 upvalues=0
+; constants:
+;   K[0] = 'cache_require'
+;   K[1] = 'colour'
+;   K[2] = 'font'
+;   K[3] = 'image'
+;   K[4] = 'models'
+;   K[5] = 'sounds'
+;   K[6] = 'types'
+;   K[7] = 'user'
+;   K[8] = 'video'
+;   K[9] = 'lube.animation.player'
+;   K[10] = 'lube.animation.player_op_codes'
+;   K[11] = 'lube.item.auto_button'
+;   K[12] = 'lube.item.bar'
+;   K[13] = 'lube.item.button'
+;   K[14] = 'lube.item.button_prompt'
+;   K[15] = 'lube.item.camera_icon'
+;   K[16] = 'lube.item.camp_node'
+;   K[17] = 'lube.item.carousel_button'
+;   K[18] = 'lube.item.carousel_controlling_pane'
+;   K[19] = 'lube.item.check_box'
+;   K[20] = 'lube.item.custom_card'
+;   K[21] = 'lube.item.dropdown'
+;   K[22] = 'lube.item.dummy'
+;   K[23] = 'lube.item.frame'
+;   K[24] = 'lube.item.graphic'
+;   K[25] = 'lube.item.hslider'
+;   K[26] = 'lube.item.lb_row'
+;   K[27] = 'lube.item.lobby_check_box'
+;   K[28] = 'lube.item.microphone_icon'
+;   K[29] = 'lube.item.model'
+;   K[30] = 'lube.item.node'
+;   K[31] = 'lube.item.pane'
+;   K[32] = 'lube.item.stripped_pane'
+;   K[33] = 'lube.item.persona_item'
+;   K[34] = 'lube.item.phase_indicator_node'
+;   K[35] = 'lube.item.poly'
+;   K[36] = 'lube.item.position_reporter'
+;   K[37] = 'lube.item.radio'
+;   K[38] = 'lube.item.server_row'
+;   K[39] = 'lube.item.slot'
+;   K[40] = 'lube.item.tab'
+;   K[41] = 'lube.item.tapper'
+;   K[42] = 'lube.item.text'
+;   K[43] = 'lube.item.text_box'
+;   K[44] = 'lube.item.text_chat_box'
+;   K[45] = 'lube.item.IME_dropdown'
+;   K[46] = 'lube.item.text_chat_row'
+;   K[47] = 'lube.item.video_chat_graphic'
+;   K[48] = 'lube.item.particle_background'
+;   K[49] = 'lube.item.vslider'
+;   K[50] = 'lube.item.promo_description'
+;   K[51] = 'lube.menu.card_carousel'
+;   K[52] = 'lube.menu.carousel'
+;   K[53] = 'lube.menu.wheel'
+;   K[54] = 'lube.menu.grid'
+;   K[55] = 'lube.menu.hud'
+;   K[56] = 'lube.menu.list'
+;   K[57] = 'lube.menu.tab_carousel'
+;   K[58] = 'lube.pointer.mouse'
+;   K[59] = 'lube.system.control_layer'
+;   K[60] = 'lube.system.id'
+;   K[61] = 'menus.backdrop'
+;   K[62] = 'menus.button_bar.game'
+;   K[63] = 'menus.secret_menu.card_test'
+;   K[64] = 'menus.secret_menu.carousel_test'
+;   K[65] = 'menus.secret_menu.challenge_cheat'
+;   K[66] = 'menus.secret_menu.cheats_menu'
+;   K[67] = 'menus.secret_menu.nodetest'
+;   K[68] = 'menus.secret_menu.test_screen_menu'
+;   K[69] = 'menus.frontend.deck_manager_star_rating'
+;   K[70] = 'menus.frontend.deck_manager_deck_carousel_global_functions'
+;   K[71] = 'menus.frontend.deck_manager_loading_screen'
+;   K[72] = 'menus.frontend.deck_manager_make_premium'
+;   K[73] = 'menus.frontend.deck_manager_not_enough_keys'
+;   K[74] = 'menus.frontend.deck_manager_unlock_deck'
+;   K[75] = 'menus.wheel_deck_selector.deck'
+;   K[76] = 'menus.wheel_deck_selector.deck_selector_menu'
+;   K[77] = 'menus.wheel_deck_selector.deck_selector_pane'
+;   K[78] = 'menus.wheel_deck_selector.select_deck_wheel'
+;   K[79] = 'menus.dialog.content_enumeration'
+;   K[80] = 'menus.dialog.error_msg'
+;   K[81] = 'menus.dialog.multiplayer_restriction'
+;   K[82] = 'menus.dialog.network_errors'
+;   K[83] = 'menus.dialog.quit_lobbies'
+;   K[84] = 'menus.dialog.graphics_confirmation'
+;   K[85] = 'menus.in_game.four_player'
+;   K[86] = 'menus.in_game.phase_indicator'
+;   K[87] = 'menus.in_game.player_constants'
+;   K[88] = 'menus.in_game.player_hud_3p'
+;   K[89] = 'menus.in_game.player_phase_buttons'
+;   K[90] = 'menus.in_game.player_phase_hud'
+;   K[91] = 'menus.in_game.player_status_hud'
+;   K[92] = 'menus.in_game.three_player'
+;   K[93] = 'menus.in_game.two_headed_giant'
+;   K[94] = 'menus.in_game.two_player'
+;   K[95] = 'menus.in_game.sfx_viewer_interface'
+;   K[96] = 'menus.in_game.paused_bg'
+;   K[97] = 'menus.frontend.leaderboards_variables'
+;   K[98] = 'menus.frontend.main_menu'
+;   K[99] = 'menus.main_menu.store_exit'
+;   K[100] = 'menus.frontend.multiplayer_menu'
+;   K[101] = 'menus.multiplayer.kick_player'
+;   K[102] = 'menus.multiplayer.lobby_global_funcs'
+;   K[103] = 'menus.multiplayer.default_slot'
+;   K[104] = 'menus.multiplayer.current_slot'
+;   K[105] = 'menus.multiplayer.text_chat'
+;   K[106] = 'menus.multiplayer.two_headed_giant_find_dlg'
+;   K[107] = 'menus.multiplayer.two_headed_giant_selection_dlg'
+;   K[108] = 'menus.startup.intro_movie'
+;   K[109] = 'menus.startup.loading_screen'
+;   K[110] = 'menus.startup.press_start'
+;   K[111] = 'menus.startup.stainless_logo'
+;   K[112] = 'menus.startup.WotC_logo'
+;   K[113] = 'menus.tooltip.main'
+;   K[114] = 'menus.frontend.trial_diff_set_to_easy'
+;   K[115] = 'menus.trial_upsell.upsell_screen'
+;   K[116] = 'menus.frontend.trial_upsell_dlg'
+;   K[117] = 'event'
+;   K[118] = 'id'
+;   K[119] = 'lube'
+;   K[120] = 'message'
+;   K[121] = 'txt'
+;   K[122] = 'DC_txt'
+;   K[123] = 'menus.persona_positions'
+; instructions:
+0001 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0002 [line None] LOADK      A=1   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004041 ; 'colour'
+0003 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0004 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0005 [line None] LOADK      A=1   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008041 ; 'font'
+0006 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0007 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0008 [line None] LOADK      A=1   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C041 ; 'image'
+0009 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0010 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0011 [line None] LOADK      A=1   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010041 ; 'models'
+0012 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0013 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0014 [line None] LOADK      A=1   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014041 ; 'sounds'
+0015 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0016 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0017 [line None] LOADK      A=1   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018041 ; 'types'
+0018 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0019 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0020 [line None] LOADK      A=1   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C041 ; 'user'
+0021 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0022 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0023 [line None] LOADK      A=1   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020041 ; 'video'
+0024 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0025 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0026 [line None] LOADK      A=1   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024041 ; 'lube.animation.player'
+0027 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0028 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0029 [line None] LOADK      A=1   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028041 ; 'lube.animation.player_op_codes'
+0030 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0031 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0032 [line None] LOADK      A=1   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C041 ; 'lube.item.auto_button'
+0033 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0034 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0035 [line None] LOADK      A=1   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030041 ; 'lube.item.bar'
+0036 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0037 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0038 [line None] LOADK      A=1   B=0   C=13  Bx=13     sBx=-131058 raw=0x00034041 ; 'lube.item.button'
+0039 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0040 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0041 [line None] LOADK      A=1   B=0   C=14  Bx=14     sBx=-131057 raw=0x00038041 ; 'lube.item.button_prompt'
+0042 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0043 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0044 [line None] LOADK      A=1   B=0   C=15  Bx=15     sBx=-131056 raw=0x0003C041 ; 'lube.item.camera_icon'
+0045 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0046 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0047 [line None] LOADK      A=1   B=0   C=16  Bx=16     sBx=-131055 raw=0x00040041 ; 'lube.item.camp_node'
+0048 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0049 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0050 [line None] LOADK      A=1   B=0   C=17  Bx=17     sBx=-131054 raw=0x00044041 ; 'lube.item.carousel_button'
+0051 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0052 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0053 [line None] LOADK      A=1   B=0   C=18  Bx=18     sBx=-131053 raw=0x00048041 ; 'lube.item.carousel_controlling_pane'
+0054 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0055 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0056 [line None] LOADK      A=1   B=0   C=19  Bx=19     sBx=-131052 raw=0x0004C041 ; 'lube.item.check_box'
+0057 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0058 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0059 [line None] LOADK      A=1   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050041 ; 'lube.item.custom_card'
+0060 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0061 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0062 [line None] LOADK      A=1   B=0   C=21  Bx=21     sBx=-131050 raw=0x00054041 ; 'lube.item.dropdown'
+0063 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0064 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0065 [line None] LOADK      A=1   B=0   C=22  Bx=22     sBx=-131049 raw=0x00058041 ; 'lube.item.dummy'
+0066 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0067 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0068 [line None] LOADK      A=1   B=0   C=23  Bx=23     sBx=-131048 raw=0x0005C041 ; 'lube.item.frame'
+0069 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0070 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0071 [line None] LOADK      A=1   B=0   C=24  Bx=24     sBx=-131047 raw=0x00060041 ; 'lube.item.graphic'
+0072 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0073 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0074 [line None] LOADK      A=1   B=0   C=25  Bx=25     sBx=-131046 raw=0x00064041 ; 'lube.item.hslider'
+0075 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0076 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0077 [line None] LOADK      A=1   B=0   C=26  Bx=26     sBx=-131045 raw=0x00068041 ; 'lube.item.lb_row'
+0078 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0079 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0080 [line None] LOADK      A=1   B=0   C=27  Bx=27     sBx=-131044 raw=0x0006C041 ; 'lube.item.lobby_check_box'
+0081 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0082 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0083 [line None] LOADK      A=1   B=0   C=28  Bx=28     sBx=-131043 raw=0x00070041 ; 'lube.item.microphone_icon'
+0084 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0085 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0086 [line None] LOADK      A=1   B=0   C=29  Bx=29     sBx=-131042 raw=0x00074041 ; 'lube.item.model'
+0087 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0088 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0089 [line None] LOADK      A=1   B=0   C=30  Bx=30     sBx=-131041 raw=0x00078041 ; 'lube.item.node'
+0090 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0091 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0092 [line None] LOADK      A=1   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C041 ; 'lube.item.pane'
+0093 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0094 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0095 [line None] LOADK      A=1   B=0   C=32  Bx=32     sBx=-131039 raw=0x00080041 ; 'lube.item.stripped_pane'
+0096 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0097 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0098 [line None] LOADK      A=1   B=0   C=33  Bx=33     sBx=-131038 raw=0x00084041 ; 'lube.item.persona_item'
+0099 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0100 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0101 [line None] LOADK      A=1   B=0   C=34  Bx=34     sBx=-131037 raw=0x00088041 ; 'lube.item.phase_indicator_node'
+0102 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0103 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0104 [line None] LOADK      A=1   B=0   C=35  Bx=35     sBx=-131036 raw=0x0008C041 ; 'lube.item.poly'
+0105 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0106 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0107 [line None] LOADK      A=1   B=0   C=36  Bx=36     sBx=-131035 raw=0x00090041 ; 'lube.item.position_reporter'
+0108 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0109 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0110 [line None] LOADK      A=1   B=0   C=37  Bx=37     sBx=-131034 raw=0x00094041 ; 'lube.item.radio'
+0111 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0112 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0113 [line None] LOADK      A=1   B=0   C=38  Bx=38     sBx=-131033 raw=0x00098041 ; 'lube.item.server_row'
+0114 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0115 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0116 [line None] LOADK      A=1   B=0   C=39  Bx=39     sBx=-131032 raw=0x0009C041 ; 'lube.item.slot'
+0117 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0118 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0119 [line None] LOADK      A=1   B=0   C=40  Bx=40     sBx=-131031 raw=0x000A0041 ; 'lube.item.tab'
+0120 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0121 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0122 [line None] LOADK      A=1   B=0   C=41  Bx=41     sBx=-131030 raw=0x000A4041 ; 'lube.item.tapper'
+0123 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0124 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0125 [line None] LOADK      A=1   B=0   C=42  Bx=42     sBx=-131029 raw=0x000A8041 ; 'lube.item.text'
+0126 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0127 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0128 [line None] LOADK      A=1   B=0   C=43  Bx=43     sBx=-131028 raw=0x000AC041 ; 'lube.item.text_box'
+0129 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0130 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0131 [line None] LOADK      A=1   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0041 ; 'lube.item.text_chat_box'
+0132 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0133 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0134 [line None] LOADK      A=1   B=0   C=45  Bx=45     sBx=-131026 raw=0x000B4041 ; 'lube.item.IME_dropdown'
+0135 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0136 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0137 [line None] LOADK      A=1   B=0   C=46  Bx=46     sBx=-131025 raw=0x000B8041 ; 'lube.item.text_chat_row'
+0138 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0139 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0140 [line None] LOADK      A=1   B=0   C=47  Bx=47     sBx=-131024 raw=0x000BC041 ; 'lube.item.video_chat_graphic'
+0141 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0142 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0143 [line None] LOADK      A=1   B=0   C=48  Bx=48     sBx=-131023 raw=0x000C0041 ; 'lube.item.particle_background'
+0144 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0145 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0146 [line None] LOADK      A=1   B=0   C=49  Bx=49     sBx=-131022 raw=0x000C4041 ; 'lube.item.vslider'
+0147 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0148 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0149 [line None] LOADK      A=1   B=0   C=50  Bx=50     sBx=-131021 raw=0x000C8041 ; 'lube.item.promo_description'
+0150 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0151 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0152 [line None] LOADK      A=1   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC041 ; 'lube.menu.card_carousel'
+0153 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0154 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0155 [line None] LOADK      A=1   B=0   C=52  Bx=52     sBx=-131019 raw=0x000D0041 ; 'lube.menu.carousel'
+0156 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0157 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0158 [line None] LOADK      A=1   B=0   C=53  Bx=53     sBx=-131018 raw=0x000D4041 ; 'lube.menu.wheel'
+0159 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0160 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0161 [line None] LOADK      A=1   B=0   C=54  Bx=54     sBx=-131017 raw=0x000D8041 ; 'lube.menu.grid'
+0162 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0163 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0164 [line None] LOADK      A=1   B=0   C=55  Bx=55     sBx=-131016 raw=0x000DC041 ; 'lube.menu.hud'
+0165 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0166 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0167 [line None] LOADK      A=1   B=0   C=56  Bx=56     sBx=-131015 raw=0x000E0041 ; 'lube.menu.list'
+0168 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0169 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0170 [line None] LOADK      A=1   B=0   C=57  Bx=57     sBx=-131014 raw=0x000E4041 ; 'lube.menu.tab_carousel'
+0171 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0172 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0173 [line None] LOADK      A=1   B=0   C=58  Bx=58     sBx=-131013 raw=0x000E8041 ; 'lube.pointer.mouse'
+0174 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0175 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0176 [line None] LOADK      A=1   B=0   C=59  Bx=59     sBx=-131012 raw=0x000EC041 ; 'lube.system.control_layer'
+0177 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0178 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0179 [line None] LOADK      A=1   B=0   C=60  Bx=60     sBx=-131011 raw=0x000F0041 ; 'lube.system.id'
+0180 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0181 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0182 [line None] LOADK      A=1   B=0   C=61  Bx=61     sBx=-131010 raw=0x000F4041 ; 'menus.backdrop'
+0183 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0184 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0185 [line None] LOADK      A=1   B=0   C=62  Bx=62     sBx=-131009 raw=0x000F8041 ; 'menus.button_bar.game'
+0186 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0187 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0188 [line None] LOADK      A=1   B=0   C=63  Bx=63     sBx=-131008 raw=0x000FC041 ; 'menus.secret_menu.card_test'
+0189 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0190 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0191 [line None] LOADK      A=1   B=0   C=64  Bx=64     sBx=-131007 raw=0x00100041 ; 'menus.secret_menu.carousel_test'
+0192 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0193 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0194 [line None] LOADK      A=1   B=0   C=65  Bx=65     sBx=-131006 raw=0x00104041 ; 'menus.secret_menu.challenge_cheat'
+0195 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0196 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0197 [line None] LOADK      A=1   B=0   C=66  Bx=66     sBx=-131005 raw=0x00108041 ; 'menus.secret_menu.cheats_menu'
+0198 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0199 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0200 [line None] LOADK      A=1   B=0   C=67  Bx=67     sBx=-131004 raw=0x0010C041 ; 'menus.secret_menu.nodetest'
+0201 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0202 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0203 [line None] LOADK      A=1   B=0   C=68  Bx=68     sBx=-131003 raw=0x00110041 ; 'menus.secret_menu.test_screen_menu'
+0204 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0205 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0206 [line None] LOADK      A=1   B=0   C=69  Bx=69     sBx=-131002 raw=0x00114041 ; 'menus.frontend.deck_manager_star_rating'
+0207 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0208 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0209 [line None] LOADK      A=1   B=0   C=70  Bx=70     sBx=-131001 raw=0x00118041 ; 'menus.frontend.deck_manager_deck_carousel_global_functions'
+0210 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0211 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0212 [line None] LOADK      A=1   B=0   C=71  Bx=71     sBx=-131000 raw=0x0011C041 ; 'menus.frontend.deck_manager_loading_screen'
+0213 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0214 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0215 [line None] LOADK      A=1   B=0   C=72  Bx=72     sBx=-130999 raw=0x00120041 ; 'menus.frontend.deck_manager_make_premium'
+0216 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0217 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0218 [line None] LOADK      A=1   B=0   C=73  Bx=73     sBx=-130998 raw=0x00124041 ; 'menus.frontend.deck_manager_not_enough_keys'
+0219 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0220 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0221 [line None] LOADK      A=1   B=0   C=74  Bx=74     sBx=-130997 raw=0x00128041 ; 'menus.frontend.deck_manager_unlock_deck'
+0222 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0223 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0224 [line None] LOADK      A=1   B=0   C=75  Bx=75     sBx=-130996 raw=0x0012C041 ; 'menus.wheel_deck_selector.deck'
+0225 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0226 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0227 [line None] LOADK      A=1   B=0   C=76  Bx=76     sBx=-130995 raw=0x00130041 ; 'menus.wheel_deck_selector.deck_selector_menu'
+0228 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0229 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0230 [line None] LOADK      A=1   B=0   C=77  Bx=77     sBx=-130994 raw=0x00134041 ; 'menus.wheel_deck_selector.deck_selector_pane'
+0231 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0232 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0233 [line None] LOADK      A=1   B=0   C=78  Bx=78     sBx=-130993 raw=0x00138041 ; 'menus.wheel_deck_selector.select_deck_wheel'
+0234 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0235 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0236 [line None] LOADK      A=1   B=0   C=79  Bx=79     sBx=-130992 raw=0x0013C041 ; 'menus.dialog.content_enumeration'
+0237 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0238 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0239 [line None] LOADK      A=1   B=0   C=80  Bx=80     sBx=-130991 raw=0x00140041 ; 'menus.dialog.error_msg'
+0240 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0241 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0242 [line None] LOADK      A=1   B=0   C=81  Bx=81     sBx=-130990 raw=0x00144041 ; 'menus.dialog.multiplayer_restriction'
+0243 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0244 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0245 [line None] LOADK      A=1   B=0   C=82  Bx=82     sBx=-130989 raw=0x00148041 ; 'menus.dialog.network_errors'
+0246 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0247 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0248 [line None] LOADK      A=1   B=0   C=83  Bx=83     sBx=-130988 raw=0x0014C041 ; 'menus.dialog.quit_lobbies'
+0249 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0250 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0251 [line None] LOADK      A=1   B=0   C=84  Bx=84     sBx=-130987 raw=0x00150041 ; 'menus.dialog.graphics_confirmation'
+0252 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0253 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0254 [line None] LOADK      A=1   B=0   C=85  Bx=85     sBx=-130986 raw=0x00154041 ; 'menus.in_game.four_player'
+0255 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0256 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0257 [line None] LOADK      A=1   B=0   C=86  Bx=86     sBx=-130985 raw=0x00158041 ; 'menus.in_game.phase_indicator'
+0258 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0259 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0260 [line None] LOADK      A=1   B=0   C=87  Bx=87     sBx=-130984 raw=0x0015C041 ; 'menus.in_game.player_constants'
+0261 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0262 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0263 [line None] LOADK      A=1   B=0   C=88  Bx=88     sBx=-130983 raw=0x00160041 ; 'menus.in_game.player_hud_3p'
+0264 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0265 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0266 [line None] LOADK      A=1   B=0   C=89  Bx=89     sBx=-130982 raw=0x00164041 ; 'menus.in_game.player_phase_buttons'
+0267 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0268 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0269 [line None] LOADK      A=1   B=0   C=90  Bx=90     sBx=-130981 raw=0x00168041 ; 'menus.in_game.player_phase_hud'
+0270 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0271 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0272 [line None] LOADK      A=1   B=0   C=91  Bx=91     sBx=-130980 raw=0x0016C041 ; 'menus.in_game.player_status_hud'
+0273 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0274 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0275 [line None] LOADK      A=1   B=0   C=92  Bx=92     sBx=-130979 raw=0x00170041 ; 'menus.in_game.three_player'
+0276 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0277 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0278 [line None] LOADK      A=1   B=0   C=93  Bx=93     sBx=-130978 raw=0x00174041 ; 'menus.in_game.two_headed_giant'
+0279 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0280 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0281 [line None] LOADK      A=1   B=0   C=94  Bx=94     sBx=-130977 raw=0x00178041 ; 'menus.in_game.two_player'
+0282 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0283 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0284 [line None] LOADK      A=1   B=0   C=95  Bx=95     sBx=-130976 raw=0x0017C041 ; 'menus.in_game.sfx_viewer_interface'
+0285 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0286 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0287 [line None] LOADK      A=1   B=0   C=96  Bx=96     sBx=-130975 raw=0x00180041 ; 'menus.in_game.paused_bg'
+0288 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0289 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0290 [line None] LOADK      A=1   B=0   C=97  Bx=97     sBx=-130974 raw=0x00184041 ; 'menus.frontend.leaderboards_variables'
+0291 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0292 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0293 [line None] LOADK      A=1   B=0   C=98  Bx=98     sBx=-130973 raw=0x00188041 ; 'menus.frontend.main_menu'
+0294 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0295 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0296 [line None] LOADK      A=1   B=0   C=99  Bx=99     sBx=-130972 raw=0x0018C041 ; 'menus.main_menu.store_exit'
+0297 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0298 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0299 [line None] LOADK      A=1   B=0   C=100 Bx=100    sBx=-130971 raw=0x00190041 ; 'menus.frontend.multiplayer_menu'
+0300 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0301 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0302 [line None] LOADK      A=1   B=0   C=101 Bx=101    sBx=-130970 raw=0x00194041 ; 'menus.multiplayer.kick_player'
+0303 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0304 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0305 [line None] LOADK      A=1   B=0   C=102 Bx=102    sBx=-130969 raw=0x00198041 ; 'menus.multiplayer.lobby_global_funcs'
+0306 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0307 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0308 [line None] LOADK      A=1   B=0   C=103 Bx=103    sBx=-130968 raw=0x0019C041 ; 'menus.multiplayer.default_slot'
+0309 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0310 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0311 [line None] LOADK      A=1   B=0   C=104 Bx=104    sBx=-130967 raw=0x001A0041 ; 'menus.multiplayer.current_slot'
+0312 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0313 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0314 [line None] LOADK      A=1   B=0   C=105 Bx=105    sBx=-130966 raw=0x001A4041 ; 'menus.multiplayer.text_chat'
+0315 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0316 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0317 [line None] LOADK      A=1   B=0   C=106 Bx=106    sBx=-130965 raw=0x001A8041 ; 'menus.multiplayer.two_headed_giant_find_dlg'
+0318 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0319 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0320 [line None] LOADK      A=1   B=0   C=107 Bx=107    sBx=-130964 raw=0x001AC041 ; 'menus.multiplayer.two_headed_giant_selection_dlg'
+0321 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0322 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0323 [line None] LOADK      A=1   B=0   C=108 Bx=108    sBx=-130963 raw=0x001B0041 ; 'menus.startup.intro_movie'
+0324 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0325 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0326 [line None] LOADK      A=1   B=0   C=109 Bx=109    sBx=-130962 raw=0x001B4041 ; 'menus.startup.loading_screen'
+0327 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0328 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0329 [line None] LOADK      A=1   B=0   C=110 Bx=110    sBx=-130961 raw=0x001B8041 ; 'menus.startup.press_start'
+0330 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0331 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0332 [line None] LOADK      A=1   B=0   C=111 Bx=111    sBx=-130960 raw=0x001BC041 ; 'menus.startup.stainless_logo'
+0333 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0334 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0335 [line None] LOADK      A=1   B=0   C=112 Bx=112    sBx=-130959 raw=0x001C0041 ; 'menus.startup.WotC_logo'
+0336 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0337 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0338 [line None] LOADK      A=1   B=0   C=113 Bx=113    sBx=-130958 raw=0x001C4041 ; 'menus.tooltip.main'
+0339 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0340 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0341 [line None] LOADK      A=1   B=0   C=114 Bx=114    sBx=-130957 raw=0x001C8041 ; 'menus.frontend.trial_diff_set_to_easy'
+0342 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0343 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0344 [line None] LOADK      A=1   B=0   C=115 Bx=115    sBx=-130956 raw=0x001CC041 ; 'menus.trial_upsell.upsell_screen'
+0345 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0346 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0347 [line None] LOADK      A=1   B=0   C=116 Bx=116    sBx=-130955 raw=0x001D0041 ; 'menus.frontend.trial_upsell_dlg'
+0348 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0349 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0350 [line None] LOADK      A=1   B=0   C=117 Bx=117    sBx=-130954 raw=0x001D4041 ; 'event'
+0351 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0352 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0353 [line None] LOADK      A=1   B=0   C=118 Bx=118    sBx=-130953 raw=0x001D8041 ; 'id'
+0354 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0355 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0356 [line None] LOADK      A=1   B=0   C=119 Bx=119    sBx=-130952 raw=0x001DC041 ; 'lube'
+0357 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0358 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0359 [line None] LOADK      A=1   B=0   C=120 Bx=120    sBx=-130951 raw=0x001E0041 ; 'message'
+0360 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0361 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0362 [line None] LOADK      A=1   B=0   C=121 Bx=121    sBx=-130950 raw=0x001E4041 ; 'txt'
+0363 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0364 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0365 [line None] LOADK      A=1   B=0   C=122 Bx=122    sBx=-130949 raw=0x001E8041 ; 'DC_txt'
+0366 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0367 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'cache_require'
+0368 [line None] LOADK      A=1   B=0   C=123 Bx=123    sBx=-130948 raw=0x001EC041 ; 'menus.persona_positions'
+0369 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0370 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0

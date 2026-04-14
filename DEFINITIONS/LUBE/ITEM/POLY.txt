@@ -1,0 +1,326 @@
+; file=DEFINITIONS/LUBE/ITEM/POLY.LOL
+; lua_signature=\x1bLua
+; version=0x51
+; format=0x5F
+; endianness=little
+; int_size=4
+; size_t_size=4
+; instruction_size=4
+; number_size=8
+; integral_flag=0
+
+; ============================================================
+; PROTO DEFINITIONS/LUBE/ITEM/POLY.LOL
+; source=None
+; linedefined=0 lastlinedefined=0
+; numparams=0 is_vararg=2 nups=0 maxstack=3
+; code=22 consts=11 protos=8 lineinfo=0 locvars=0 upvalues=0
+; constants:
+;   K[0] = 'module'
+;   K[1] = 'lube'
+;   K[2] = 'seeall'
+;   K[3] = 'defaults'
+;   K[4] = 'initialise'
+;   K[5] = 'on_select'
+;   K[6] = 'on_deselect'
+;   K[7] = 'on_activate'
+;   K[8] = 'on_disable'
+;   K[9] = 'on_enable'
+;   K[10] = 'on_message'
+; instructions:
+0001 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'module'
+0002 [line None] VARARG     A=1   B=2   C=0   Bx=1024   sBx=-130047 raw=0x01000065 ; A=1 B=2 C=0
+0003 [line None] GETGLOBAL  A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004085 ; 'lube'
+0004 [line None] GETTABLE   A=2   B=2   C=258 Bx=1282   sBx=-129789 raw=0x01408086 ; R2, K[2]='seeall'
+0005 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0006 [line None] CLOSURE    A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000024 ; proto[0]
+0007 [line None] SETGLOBAL  A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C007 ; 'defaults'
+0008 [line None] CLOSURE    A=0   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004024 ; proto[1]
+0009 [line None] SETGLOBAL  A=0   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010007 ; 'initialise'
+0010 [line None] CLOSURE    A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008024 ; proto[2]
+0011 [line None] SETGLOBAL  A=0   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014007 ; 'on_select'
+0012 [line None] CLOSURE    A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C024 ; proto[3]
+0013 [line None] SETGLOBAL  A=0   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018007 ; 'on_deselect'
+0014 [line None] CLOSURE    A=0   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010024 ; proto[4]
+0015 [line None] SETGLOBAL  A=0   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C007 ; 'on_activate'
+0016 [line None] CLOSURE    A=0   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014024 ; proto[5]
+0017 [line None] SETGLOBAL  A=0   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020007 ; 'on_disable'
+0018 [line None] CLOSURE    A=0   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018024 ; proto[6]
+0019 [line None] SETGLOBAL  A=0   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024007 ; 'on_enable'
+0020 [line None] CLOSURE    A=0   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C024 ; proto[7]
+0021 [line None] SETGLOBAL  A=0   B=0   C=10  Bx=10     sBx=-131061 raw=0x00028007 ; 'on_message'
+0022 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/POLY.LOL.0
+  ; source=None
+  ; linedefined=3 lastlinedefined=14
+  ; numparams=1 is_vararg=0 nups=0 maxstack=4
+  ; code=16 consts=14 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'numPoints'
+  ;   K[1] = 0.0
+  ;   K[2] = 'polyWidth'
+  ;   K[3] = 'polyHeight'
+  ;   K[4] = 'polycoord'
+  ;   K[5] = 'triangle'
+  ;   K[6] = False
+  ;   K[7] = 'box'
+  ;   K[8] = 'scale'
+  ;   K[9] = 1.0
+  ;   K[10] = 'alpha'
+  ;   K[11] = 255.0
+  ;   K[12] = 'is_selectable'
+  ;   K[13] = 'locked'
+  ; instructions:
+  0001 [line None] SETTABLE   A=0   B=256 C=257 Bx=131329 sBx=258     raw=0x80404009 ; K[0]='numPoints', K[1]=0.0
+  0002 [line None] SETTABLE   A=0   B=258 C=257 Bx=132353 sBx=1282    raw=0x81404009 ; K[2]='polyWidth', K[1]=0.0
+  0003 [line None] SETTABLE   A=0   B=259 C=257 Bx=132865 sBx=1794    raw=0x81C04009 ; K[3]='polyHeight', K[1]=0.0
+  0004 [line None] NEWTABLE   A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000004A
+  0005 [line None] SETTABLE   A=0   B=260 C=1   Bx=133121 sBx=2050    raw=0x82004009 ; K[4]='polycoord', R1
+  0006 [line None] SETTABLE   A=0   B=261 C=262 Bx=133894 sBx=2823    raw=0x82C18009 ; K[5]='triangle', K[6]=False
+  0007 [line None] SETTABLE   A=0   B=263 C=262 Bx=134918 sBx=3847    raw=0x83C18009 ; K[7]='box', K[6]=False
+  0008 [line None] NEWTABLE   A=1   B=2   C=0   Bx=1024   sBx=-130047 raw=0x0100004A
+  0009 [line None] LOADK      A=2   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024081 ; 1.0
+  0010 [line None] LOADK      A=3   B=0   C=9   Bx=9      sBx=-131062 raw=0x000240C1 ; 1.0
+  0011 [line None] SETLIST    A=1   B=2   C=1   Bx=1025   sBx=-130046 raw=0x01004062 ; base=R1 count=2 block=1
+  0012 [line None] SETTABLE   A=0   B=264 C=1   Bx=135169 sBx=4098    raw=0x84004009 ; K[8]='scale', R1
+  0013 [line None] SETTABLE   A=0   B=266 C=267 Bx=136459 sBx=5388    raw=0x8542C009 ; K[10]='alpha', K[11]=255.0
+  0014 [line None] SETTABLE   A=0   B=268 C=262 Bx=137478 sBx=6407    raw=0x86418009 ; K[12]='is_selectable', K[6]=False
+  0015 [line None] SETTABLE   A=0   B=269 C=262 Bx=137990 sBx=6919    raw=0x86C18009 ; K[13]='locked', K[6]=False
+  0016 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/POLY.LOL.1
+  ; source=None
+  ; linedefined=16 lastlinedefined=59
+  ; numparams=3 is_vararg=0 nups=0 maxstack=8
+  ; code=91 consts=28 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'box'
+  ;   K[1] = 'poly'
+  ;   K[2] = 'create_poly_shape'
+  ;   K[3] = 'create_poly'
+  ;   K[4] = 'polycoord'
+  ;   K[5] = 'set_numPoints'
+  ;   K[6] = 'locked'
+  ;   K[7] = 'triSize'
+  ;   K[8] = 'triangle'
+  ;   K[9] = 'polyWidth'
+  ;   K[10] = 'polyHeight'
+  ;   K[11] = 'lPoly'
+  ;   K[12] = 'set_poly'
+  ;   K[13] = 'set_poly_height'
+  ;   K[14] = 'set_poly_width'
+  ;   K[15] = 'set_alpha'
+  ;   K[16] = 'alpha'
+  ;   K[17] = None
+  ;   K[18] = 'set_tri'
+  ;   K[19] = 'set_box'
+  ;   K[20] = 'colour'
+  ;   K[21] = 'set_colour'
+  ;   K[22] = 1.0
+  ;   K[23] = 2.0
+  ;   K[24] = 3.0
+  ;   K[25] = 'set_scale'
+  ;   K[26] = 'scale'
+  ;   K[27] = 'set_size'
+  ; instructions:
+  0001 [line None] GETTABLE   A=3   B=2   C=256 Bx=1280   sBx=-129791 raw=0x014000C6 ; R2, K[0]='box'
+  0002 [line None] TEST       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000DA ; A=3 B=0 C=0
+  0003 [line None] JMP        A=0   B=256 C=3   Bx=131075 sBx=4       raw=0x8000C016 ; target=8
+  0004 [line None] SELF       A=3   B=0   C=258 Bx=258    sBx=-130813 raw=0x004080CB ; R0, K[2]='create_poly_shape'
+  0005 [line None] CALL       A=3   B=2   C=2   Bx=1026   sBx=-130045 raw=0x010080DC ; func=R3 args=2 rets=2
+  0006 [line None] SETTABLE   A=0   B=257 C=3   Bx=131587 sBx=516     raw=0x8080C009 ; K[1]='poly', R3
+  0007 [line None] JMP        A=0   B=256 C=8   Bx=131080 sBx=9       raw=0x80020016 ; target=17
+  0008 [line None] SELF       A=3   B=0   C=259 Bx=259    sBx=-130812 raw=0x0040C0CB ; R0, K[3]='create_poly'
+  0009 [line None] CALL       A=3   B=2   C=2   Bx=1026   sBx=-130045 raw=0x010080DC ; func=R3 args=2 rets=2
+  0010 [line None] SETTABLE   A=0   B=257 C=3   Bx=131587 sBx=516     raw=0x8080C009 ; K[1]='poly', R3
+  0011 [line None] GETTABLE   A=3   B=2   C=260 Bx=1284   sBx=-129787 raw=0x014100C6 ; R2, K[4]='polycoord'
+  0012 [line None] LEN        A=3   B=3   C=0   Bx=1536   sBx=-129535 raw=0x018000D4 ; A=3 B=3 C=0
+  0013 [line None] GETTABLE   A=4   B=0   C=257 Bx=257    sBx=-130814 raw=0x00404106 ; R0, K[1]='poly'
+  0014 [line None] SELF       A=4   B=4   C=261 Bx=2309   sBx=-128762 raw=0x0241410B ; R4, K[5]='set_numPoints'
+  0015 [line None] MOVE       A=6   B=3   C=0   Bx=1536   sBx=-129535 raw=0x01800180 ; A=6 B=3 C=0
+  0016 [line None] CALL       A=4   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180411C ; func=R4 args=3 rets=1
+  0017 [line None] GETTABLE   A=3   B=2   C=262 Bx=1286   sBx=-129785 raw=0x014180C6 ; R2, K[6]='locked'
+  0018 [line None] SETTABLE   A=1   B=262 C=3   Bx=134147 sBx=3076    raw=0x8300C049 ; K[6]='locked', R3
+  0019 [line None] GETTABLE   A=3   B=0   C=257 Bx=257    sBx=-130814 raw=0x004040C6 ; R0, K[1]='poly'
+  0020 [line None] GETTABLE   A=4   B=2   C=263 Bx=1287   sBx=-129784 raw=0x0141C106 ; R2, K[7]='triSize'
+  0021 [line None] SETTABLE   A=3   B=263 C=4   Bx=134660 sBx=3589    raw=0x838100C9 ; K[7]='triSize', R4
+  0022 [line None] GETTABLE   A=3   B=0   C=257 Bx=257    sBx=-130814 raw=0x004040C6 ; R0, K[1]='poly'
+  0023 [line None] GETTABLE   A=4   B=2   C=264 Bx=1288   sBx=-129783 raw=0x01420106 ; R2, K[8]='triangle'
+  0024 [line None] SETTABLE   A=3   B=264 C=4   Bx=135172 sBx=4101    raw=0x840100C9 ; K[8]='triangle', R4
+  0025 [line None] GETTABLE   A=3   B=0   C=257 Bx=257    sBx=-130814 raw=0x004040C6 ; R0, K[1]='poly'
+  0026 [line None] GETTABLE   A=4   B=2   C=265 Bx=1289   sBx=-129782 raw=0x01424106 ; R2, K[9]='polyWidth'
+  0027 [line None] SETTABLE   A=3   B=265 C=4   Bx=135684 sBx=4613    raw=0x848100C9 ; K[9]='polyWidth', R4
+  0028 [line None] GETTABLE   A=3   B=0   C=257 Bx=257    sBx=-130814 raw=0x004040C6 ; R0, K[1]='poly'
+  0029 [line None] GETTABLE   A=4   B=2   C=266 Bx=1290   sBx=-129781 raw=0x01428106 ; R2, K[10]='polyHeight'
+  0030 [line None] SETTABLE   A=3   B=266 C=4   Bx=136196 sBx=5125    raw=0x850100C9 ; K[10]='polyHeight', R4
+  0031 [line None] GETTABLE   A=3   B=0   C=257 Bx=257    sBx=-130814 raw=0x004040C6 ; R0, K[1]='poly'
+  0032 [line None] GETTABLE   A=4   B=2   C=256 Bx=1280   sBx=-129791 raw=0x01400106 ; R2, K[0]='box'
+  0033 [line None] SETTABLE   A=3   B=256 C=4   Bx=131076 sBx=5       raw=0x800100C9 ; K[0]='box', R4
+  0034 [line None] GETTABLE   A=3   B=0   C=257 Bx=257    sBx=-130814 raw=0x004040C6 ; R0, K[1]='poly'
+  0035 [line None] GETTABLE   A=4   B=2   C=267 Bx=1291   sBx=-129780 raw=0x0142C106 ; R2, K[11]='lPoly'
+  0036 [line None] SETTABLE   A=3   B=267 C=4   Bx=136708 sBx=5637    raw=0x858100C9 ; K[11]='lPoly', R4
+  0037 [line None] GETTABLE   A=3   B=0   C=257 Bx=257    sBx=-130814 raw=0x004040C6 ; R0, K[1]='poly'
+  0038 [line None] SELF       A=3   B=3   C=268 Bx=1804   sBx=-129267 raw=0x01C300CB ; R3, K[12]='set_poly'
+  0039 [line None] GETTABLE   A=5   B=2   C=260 Bx=1284   sBx=-129787 raw=0x01410146 ; R2, K[4]='polycoord'
+  0040 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0041 [line None] GETTABLE   A=3   B=0   C=257 Bx=257    sBx=-130814 raw=0x004040C6 ; R0, K[1]='poly'
+  0042 [line None] SELF       A=3   B=3   C=269 Bx=1805   sBx=-129266 raw=0x01C340CB ; R3, K[13]='set_poly_height'
+  0043 [line None] GETTABLE   A=5   B=2   C=266 Bx=1290   sBx=-129781 raw=0x01428146 ; R2, K[10]='polyHeight'
+  0044 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0045 [line None] GETTABLE   A=3   B=0   C=257 Bx=257    sBx=-130814 raw=0x004040C6 ; R0, K[1]='poly'
+  0046 [line None] SELF       A=3   B=3   C=270 Bx=1806   sBx=-129265 raw=0x01C380CB ; R3, K[14]='set_poly_width'
+  0047 [line None] GETTABLE   A=5   B=2   C=265 Bx=1289   sBx=-129782 raw=0x01424146 ; R2, K[9]='polyWidth'
+  0048 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0049 [line None] GETTABLE   A=3   B=0   C=257 Bx=257    sBx=-130814 raw=0x004040C6 ; R0, K[1]='poly'
+  0050 [line None] SELF       A=3   B=3   C=271 Bx=1807   sBx=-129264 raw=0x01C3C0CB ; R3, K[15]='set_alpha'
+  0051 [line None] GETTABLE   A=5   B=2   C=272 Bx=1296   sBx=-129775 raw=0x01440146 ; R2, K[16]='alpha'
+  0052 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0053 [line None] GETTABLE   A=3   B=2   C=264 Bx=1288   sBx=-129783 raw=0x014200C6 ; R2, K[8]='triangle'
+  0054 [line None] EQ         A=1   B=3   C=273 Bx=1809   sBx=-129262 raw=0x01C44057 ; R3, K[17]=None
+  0055 [line None] JMP        A=0   B=256 C=4   Bx=131076 sBx=5       raw=0x80010016 ; target=61
+  0056 [line None] GETTABLE   A=3   B=0   C=257 Bx=257    sBx=-130814 raw=0x004040C6 ; R0, K[1]='poly'
+  0057 [line None] SELF       A=3   B=3   C=274 Bx=1810   sBx=-129261 raw=0x01C480CB ; R3, K[18]='set_tri'
+  0058 [line None] GETTABLE   A=5   B=0   C=257 Bx=257    sBx=-130814 raw=0x00404146 ; R0, K[1]='poly'
+  0059 [line None] GETTABLE   A=5   B=5   C=264 Bx=2824   sBx=-128247 raw=0x02C20146 ; R5, K[8]='triangle'
+  0060 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0061 [line None] GETTABLE   A=3   B=2   C=256 Bx=1280   sBx=-129791 raw=0x014000C6 ; R2, K[0]='box'
+  0062 [line None] EQ         A=1   B=3   C=273 Bx=1809   sBx=-129262 raw=0x01C44057 ; R3, K[17]=None
+  0063 [line None] JMP        A=0   B=256 C=4   Bx=131076 sBx=5       raw=0x80010016 ; target=69
+  0064 [line None] GETTABLE   A=3   B=0   C=257 Bx=257    sBx=-130814 raw=0x004040C6 ; R0, K[1]='poly'
+  0065 [line None] SELF       A=3   B=3   C=275 Bx=1811   sBx=-129260 raw=0x01C4C0CB ; R3, K[19]='set_box'
+  0066 [line None] GETTABLE   A=5   B=0   C=257 Bx=257    sBx=-130814 raw=0x00404146 ; R0, K[1]='poly'
+  0067 [line None] GETTABLE   A=5   B=5   C=256 Bx=2816   sBx=-128255 raw=0x02C00146 ; R5, K[0]='box'
+  0068 [line None] CALL       A=3   B=3   C=1   Bx=1537   sBx=-129534 raw=0x018040DC ; func=R3 args=3 rets=1
+  0069 [line None] GETTABLE   A=3   B=2   C=276 Bx=1300   sBx=-129771 raw=0x014500C6 ; R2, K[20]='colour'
+  0070 [line None] TEST       A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000DA ; A=3 B=0 C=0
+  0071 [line None] JMP        A=0   B=256 C=8   Bx=131080 sBx=9       raw=0x80020016 ; target=81
+  0072 [line None] GETTABLE   A=3   B=0   C=257 Bx=257    sBx=-130814 raw=0x004040C6 ; R0, K[1]='poly'
+  0073 [line None] SELF       A=3   B=3   C=277 Bx=1813   sBx=-129258 raw=0x01C540CB ; R3, K[21]='set_colour'
+  0074 [line None] GETTABLE   A=5   B=2   C=276 Bx=1300   sBx=-129771 raw=0x01450146 ; R2, K[20]='colour'
+  0075 [line None] GETTABLE   A=5   B=5   C=278 Bx=2838   sBx=-128233 raw=0x02C58146 ; R5, K[22]=1.0
+  0076 [line None] GETTABLE   A=6   B=2   C=276 Bx=1300   sBx=-129771 raw=0x01450186 ; R2, K[20]='colour'
+  0077 [line None] GETTABLE   A=6   B=6   C=279 Bx=3351   sBx=-127720 raw=0x0345C186 ; R6, K[23]=2.0
+  0078 [line None] GETTABLE   A=7   B=2   C=276 Bx=1300   sBx=-129771 raw=0x014501C6 ; R2, K[20]='colour'
+  0079 [line None] GETTABLE   A=7   B=7   C=280 Bx=3864   sBx=-127207 raw=0x03C601C6 ; R7, K[24]=3.0
+  0080 [line None] CALL       A=3   B=5   C=1   Bx=2561   sBx=-128510 raw=0x028040DC ; func=R3 args=5 rets=1
+  0081 [line None] SELF       A=3   B=0   C=281 Bx=281    sBx=-130790 raw=0x004640CB ; R0, K[25]='set_scale'
+  0082 [line None] GETTABLE   A=5   B=2   C=282 Bx=1306   sBx=-129765 raw=0x01468146 ; R2, K[26]='scale'
+  0083 [line None] GETTABLE   A=5   B=5   C=278 Bx=2838   sBx=-128233 raw=0x02C58146 ; R5, K[22]=1.0
+  0084 [line None] GETTABLE   A=6   B=2   C=282 Bx=1306   sBx=-129765 raw=0x01468186 ; R2, K[26]='scale'
+  0085 [line None] GETTABLE   A=6   B=6   C=279 Bx=3351   sBx=-127720 raw=0x0345C186 ; R6, K[23]=2.0
+  0086 [line None] CALL       A=3   B=4   C=1   Bx=2049   sBx=-129022 raw=0x020040DC ; func=R3 args=4 rets=1
+  0087 [line None] SELF       A=3   B=0   C=283 Bx=283    sBx=-130788 raw=0x0046C0CB ; R0, K[27]='set_size'
+  0088 [line None] GETTABLE   A=5   B=2   C=265 Bx=1289   sBx=-129782 raw=0x01424146 ; R2, K[9]='polyWidth'
+  0089 [line None] GETTABLE   A=6   B=2   C=266 Bx=1290   sBx=-129781 raw=0x01428186 ; R2, K[10]='polyHeight'
+  0090 [line None] CALL       A=3   B=4   C=1   Bx=2049   sBx=-129022 raw=0x020040DC ; func=R3 args=4 rets=1
+  0091 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/POLY.LOL.2
+  ; source=None
+  ; linedefined=61 lastlinedefined=63
+  ; numparams=2 is_vararg=0 nups=0 maxstack=4
+  ; code=4 consts=2 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'print'
+  ;   K[1] = 'selected poly'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=2   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000085 ; 'print'
+  0002 [line None] LOADK      A=3   B=0   C=1   Bx=1      sBx=-131070 raw=0x000040C1 ; 'selected poly'
+  0003 [line None] CALL       A=2   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100409C ; func=R2 args=2 rets=1
+  0004 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/POLY.LOL.3
+  ; source=None
+  ; linedefined=65 lastlinedefined=67
+  ; numparams=2 is_vararg=0 nups=0 maxstack=4
+  ; code=4 consts=2 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'print'
+  ;   K[1] = 'deselected poly'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=2   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000085 ; 'print'
+  0002 [line None] LOADK      A=3   B=0   C=1   Bx=1      sBx=-131070 raw=0x000040C1 ; 'deselected poly'
+  0003 [line None] CALL       A=2   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100409C ; func=R2 args=2 rets=1
+  0004 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/POLY.LOL.4
+  ; source=None
+  ; linedefined=69 lastlinedefined=71
+  ; numparams=2 is_vararg=0 nups=0 maxstack=6
+  ; code=6 consts=3 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'item_event'
+  ;   K[1] = 'event'
+  ;   K[2] = 'click'
+  ; instructions:
+  0001 [line None] SELF       A=2   B=1   C=256 Bx=768    sBx=-130303 raw=0x00C0008B ; R1, K[0]='item_event'
+  0002 [line None] MOVE       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000100 ; A=4 B=0 C=0
+  0003 [line None] GETGLOBAL  A=5   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004145 ; 'event'
+  0004 [line None] GETTABLE   A=5   B=5   C=258 Bx=2818   sBx=-128253 raw=0x02C08146 ; R5, K[2]='click'
+  0005 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0006 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/POLY.LOL.5
+  ; source=None
+  ; linedefined=73 lastlinedefined=75
+  ; numparams=2 is_vararg=0 nups=0 maxstack=4
+  ; code=3 consts=1 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'hide'
+  ; instructions:
+  0001 [line None] SELF       A=2   B=0   C=256 Bx=256    sBx=-130815 raw=0x0040008B ; R0, K[0]='hide'
+  0002 [line None] CALL       A=2   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100409C ; func=R2 args=2 rets=1
+  0003 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/POLY.LOL.6
+  ; source=None
+  ; linedefined=77 lastlinedefined=79
+  ; numparams=2 is_vararg=0 nups=0 maxstack=4
+  ; code=3 consts=1 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'show'
+  ; instructions:
+  0001 [line None] SELF       A=2   B=0   C=256 Bx=256    sBx=-130815 raw=0x0040008B ; R0, K[0]='show'
+  0002 [line None] CALL       A=2   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100409C ; func=R2 args=2 rets=1
+  0003 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/POLY.LOL.7
+  ; source=None
+  ; linedefined=81 lastlinedefined=90
+  ; numparams=4 is_vararg=0 nups=0 maxstack=7
+  ; code=19 consts=5 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'message'
+  ;   K[1] = 'is_enabled'
+  ;   K[2] = 'set_poly'
+  ;   K[3] = 'polycoord'
+  ;   K[4] = 'poly'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000105 ; 'message'
+  0002 [line None] GETTABLE   A=4   B=4   C=257 Bx=2305   sBx=-128766 raw=0x02404106 ; R4, K[1]='is_enabled'
+  0003 [line None] EQ         A=0   B=2   C=4   Bx=1028   sBx=-130043 raw=0x01010017 ; R2, R4
+  0004 [line None] JMP        A=0   B=256 C=2   Bx=131074 sBx=3       raw=0x80008016 ; target=8
+  0005 [line None] SELF       A=4   B=0   C=257 Bx=257    sBx=-130814 raw=0x0040410B ; R0, K[1]='is_enabled'
+  0006 [line None] TAILCALL   A=4   B=2   C=0   Bx=1024   sBx=-130047 raw=0x0100011D ; func=R4 args=2 rets=0
+  0007 [line None] RETURN     A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000011E ; A=4 B=0 C=0
+  0008 [line None] GETGLOBAL  A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000105 ; 'message'
+  0009 [line None] GETTABLE   A=4   B=4   C=258 Bx=2306   sBx=-128765 raw=0x02408106 ; R4, K[2]='set_poly'
+  0010 [line None] EQ         A=0   B=2   C=4   Bx=1028   sBx=-130043 raw=0x01010017 ; R2, R4
+  0011 [line None] JMP        A=0   B=256 C=6   Bx=131078 sBx=7       raw=0x80018016 ; target=19
+  0012 [line None] GETTABLE   A=4   B=3   C=259 Bx=1795   sBx=-129276 raw=0x01C0C106 ; R3, K[3]='polycoord'
+  0013 [line None] TEST       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000011A ; A=4 B=0 C=0
+  0014 [line None] JMP        A=0   B=256 C=3   Bx=131075 sBx=4       raw=0x8000C016 ; target=19
+  0015 [line None] GETTABLE   A=4   B=0   C=260 Bx=260    sBx=-130811 raw=0x00410106 ; R0, K[4]='poly'
+  0016 [line None] SELF       A=4   B=4   C=258 Bx=2306   sBx=-128765 raw=0x0240810B ; R4, K[2]='set_poly'
+  0017 [line None] GETTABLE   A=6   B=3   C=259 Bx=1795   sBx=-129276 raw=0x01C0C186 ; R3, K[3]='polycoord'
+  0018 [line None] CALL       A=4   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180411C ; func=R4 args=3 rets=1
+  0019 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0

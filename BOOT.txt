@@ -1,0 +1,209 @@
+; file=BOOT.LOL
+; lua_signature=\x1bLua
+; version=0x51
+; format=0x5F
+; endianness=little
+; int_size=4
+; size_t_size=4
+; instruction_size=4
+; number_size=8
+; integral_flag=0
+
+; ============================================================
+; PROTO BOOT.LOL
+; source=None
+; linedefined=0 lastlinedefined=0
+; numparams=0 is_vararg=2 nups=0 maxstack=6
+; code=151 consts=39 protos=0 lineinfo=0 locvars=0 upvalues=0
+; constants:
+;   K[0] = 'dofile'
+;   K[1] = 'system/auxiliary'
+;   K[2] = 'ui'
+;   K[3] = 'set_authored_resolution'
+;   K[4] = 1920.0
+;   K[5] = 1080.0
+;   K[6] = 'initialise_stacks'
+;   K[7] = 5.0
+;   K[8] = 'requires'
+;   K[9] = 'platform_emu_list'
+;   K[10] = 'set_screen_origin'
+;   K[11] = 1.0
+;   K[12] = 'get_screen_centre_x'
+;   K[13] = 'get_screen_centre_y'
+;   K[14] = 'background_stack'
+;   K[15] = 'get_stack'
+;   K[16] = 'set_screen'
+;   K[17] = 'set_position'
+;   K[18] = 0.0
+;   K[19] = 'anim_stack'
+;   K[20] = 2.0
+;   K[21] = 'hud_stack'
+;   K[22] = 3.0
+;   K[23] = 'main_stack'
+;   K[24] = 4.0
+;   K[25] = 'set_focus_stack'
+;   K[26] = 'foreground_stack'
+;   K[27] = 'is_PS3_version'
+;   K[28] = 'is_X360_version'
+;   K[29] = 'is_ANDROID_version'
+;   K[30] = 'create_pointer'
+;   K[31] = 'lube.pointer.mouse'
+;   K[32] = 'set_pointer_screen'
+;   K[33] = 'input'
+;   K[34] = 'use_active_controllers'
+;   K[35] = 'is_IPAD_version'
+;   K[36] = 'frontend'
+;   K[37] = 'RefreshStorePrices'
+;   K[38] = 'show_guide'
+; instructions:
+0001 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'dofile'
+0002 [line None] LOADK      A=1   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004041 ; 'system/auxiliary'
+0003 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0004 [line None] GETGLOBAL  A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008005 ; 'ui'
+0005 [line None] SELF       A=0   B=0   C=259 Bx=259    sBx=-130812 raw=0x0040C00B ; R0, K[3]='set_authored_resolution'
+0006 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1920.0
+0007 [line None] LOADK      A=3   B=0   C=5   Bx=5      sBx=-131066 raw=0x000140C1 ; 1080.0
+0008 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0009 [line None] GETGLOBAL  A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008005 ; 'ui'
+0010 [line None] SELF       A=0   B=0   C=262 Bx=262    sBx=-130809 raw=0x0041800B ; R0, K[6]='initialise_stacks'
+0011 [line None] LOADK      A=2   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C081 ; 5.0
+0012 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0013 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'dofile'
+0014 [line None] LOADK      A=1   B=0   C=8   Bx=8      sBx=-131063 raw=0x00020041 ; 'requires'
+0015 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0016 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'dofile'
+0017 [line None] LOADK      A=1   B=0   C=9   Bx=9      sBx=-131062 raw=0x00024041 ; 'platform_emu_list'
+0018 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0019 [line None] GETGLOBAL  A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008005 ; 'ui'
+0020 [line None] SELF       A=0   B=0   C=266 Bx=266    sBx=-130805 raw=0x0042800B ; R0, K[10]='set_screen_origin'
+0021 [line None] LOADK      A=2   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C081 ; 1.0
+0022 [line None] GETGLOBAL  A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C5 ; 'ui'
+0023 [line None] SELF       A=3   B=3   C=268 Bx=1804   sBx=-129267 raw=0x01C300CB ; R3, K[12]='get_screen_centre_x'
+0024 [line None] CALL       A=3   B=2   C=2   Bx=1026   sBx=-130045 raw=0x010080DC ; func=R3 args=2 rets=2
+0025 [line None] GETGLOBAL  A=4   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008105 ; 'ui'
+0026 [line None] SELF       A=4   B=4   C=269 Bx=2317   sBx=-128754 raw=0x0243410B ; R4, K[13]='get_screen_centre_y'
+0027 [line None] CALL       A=4   B=2   C=0   Bx=1024   sBx=-130047 raw=0x0100011C ; func=R4 args=2 rets=0
+0028 [line None] CALL       A=0   B=0   C=1   Bx=1      sBx=-131070 raw=0x0000401C ; func=R0 args=0 rets=1
+0029 [line None] GETGLOBAL  A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008005 ; 'ui'
+0030 [line None] SELF       A=0   B=0   C=271 Bx=271    sBx=-130800 raw=0x0043C00B ; R0, K[15]='get_stack'
+0031 [line None] LOADK      A=2   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C081 ; 1.0
+0032 [line None] CALL       A=0   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180801C ; func=R0 args=3 rets=2
+0033 [line None] SETGLOBAL  A=0   B=0   C=14  Bx=14     sBx=-131057 raw=0x00038007 ; 'background_stack'
+0034 [line None] GETGLOBAL  A=0   B=0   C=14  Bx=14     sBx=-131057 raw=0x00038005 ; 'background_stack'
+0035 [line None] SELF       A=0   B=0   C=272 Bx=272    sBx=-130799 raw=0x0044000B ; R0, K[16]='set_screen'
+0036 [line None] LOADK      A=2   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C081 ; 1.0
+0037 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0038 [line None] GETGLOBAL  A=0   B=0   C=14  Bx=14     sBx=-131057 raw=0x00038005 ; 'background_stack'
+0039 [line None] SELF       A=0   B=0   C=273 Bx=273    sBx=-130798 raw=0x0044400B ; R0, K[17]='set_position'
+0040 [line None] LOADK      A=2   B=0   C=18  Bx=18     sBx=-131053 raw=0x00048081 ; 0.0
+0041 [line None] LOADK      A=3   B=0   C=18  Bx=18     sBx=-131053 raw=0x000480C1 ; 0.0
+0042 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0043 [line None] GETGLOBAL  A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008005 ; 'ui'
+0044 [line None] SELF       A=0   B=0   C=271 Bx=271    sBx=-130800 raw=0x0043C00B ; R0, K[15]='get_stack'
+0045 [line None] LOADK      A=2   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050081 ; 2.0
+0046 [line None] CALL       A=0   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180801C ; func=R0 args=3 rets=2
+0047 [line None] SETGLOBAL  A=0   B=0   C=19  Bx=19     sBx=-131052 raw=0x0004C007 ; 'anim_stack'
+0048 [line None] GETGLOBAL  A=0   B=0   C=19  Bx=19     sBx=-131052 raw=0x0004C005 ; 'anim_stack'
+0049 [line None] SELF       A=0   B=0   C=272 Bx=272    sBx=-130799 raw=0x0044000B ; R0, K[16]='set_screen'
+0050 [line None] LOADK      A=2   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C081 ; 1.0
+0051 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0052 [line None] GETGLOBAL  A=0   B=0   C=19  Bx=19     sBx=-131052 raw=0x0004C005 ; 'anim_stack'
+0053 [line None] SELF       A=0   B=0   C=273 Bx=273    sBx=-130798 raw=0x0044400B ; R0, K[17]='set_position'
+0054 [line None] LOADK      A=2   B=0   C=18  Bx=18     sBx=-131053 raw=0x00048081 ; 0.0
+0055 [line None] LOADK      A=3   B=0   C=18  Bx=18     sBx=-131053 raw=0x000480C1 ; 0.0
+0056 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0057 [line None] GETGLOBAL  A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008005 ; 'ui'
+0058 [line None] SELF       A=0   B=0   C=271 Bx=271    sBx=-130800 raw=0x0043C00B ; R0, K[15]='get_stack'
+0059 [line None] LOADK      A=2   B=0   C=22  Bx=22     sBx=-131049 raw=0x00058081 ; 3.0
+0060 [line None] CALL       A=0   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180801C ; func=R0 args=3 rets=2
+0061 [line None] SETGLOBAL  A=0   B=0   C=21  Bx=21     sBx=-131050 raw=0x00054007 ; 'hud_stack'
+0062 [line None] GETGLOBAL  A=0   B=0   C=21  Bx=21     sBx=-131050 raw=0x00054005 ; 'hud_stack'
+0063 [line None] SELF       A=0   B=0   C=272 Bx=272    sBx=-130799 raw=0x0044000B ; R0, K[16]='set_screen'
+0064 [line None] LOADK      A=2   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C081 ; 1.0
+0065 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0066 [line None] GETGLOBAL  A=0   B=0   C=21  Bx=21     sBx=-131050 raw=0x00054005 ; 'hud_stack'
+0067 [line None] SELF       A=0   B=0   C=273 Bx=273    sBx=-130798 raw=0x0044400B ; R0, K[17]='set_position'
+0068 [line None] LOADK      A=2   B=0   C=18  Bx=18     sBx=-131053 raw=0x00048081 ; 0.0
+0069 [line None] LOADK      A=3   B=0   C=18  Bx=18     sBx=-131053 raw=0x000480C1 ; 0.0
+0070 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0071 [line None] GETGLOBAL  A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008005 ; 'ui'
+0072 [line None] SELF       A=0   B=0   C=271 Bx=271    sBx=-130800 raw=0x0043C00B ; R0, K[15]='get_stack'
+0073 [line None] LOADK      A=2   B=0   C=24  Bx=24     sBx=-131047 raw=0x00060081 ; 4.0
+0074 [line None] CALL       A=0   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180801C ; func=R0 args=3 rets=2
+0075 [line None] SETGLOBAL  A=0   B=0   C=23  Bx=23     sBx=-131048 raw=0x0005C007 ; 'main_stack'
+0076 [line None] GETGLOBAL  A=0   B=0   C=23  Bx=23     sBx=-131048 raw=0x0005C005 ; 'main_stack'
+0077 [line None] SELF       A=0   B=0   C=272 Bx=272    sBx=-130799 raw=0x0044000B ; R0, K[16]='set_screen'
+0078 [line None] LOADK      A=2   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C081 ; 1.0
+0079 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0080 [line None] GETGLOBAL  A=0   B=0   C=23  Bx=23     sBx=-131048 raw=0x0005C005 ; 'main_stack'
+0081 [line None] SELF       A=0   B=0   C=273 Bx=273    sBx=-130798 raw=0x0044400B ; R0, K[17]='set_position'
+0082 [line None] LOADK      A=2   B=0   C=18  Bx=18     sBx=-131053 raw=0x00048081 ; 0.0
+0083 [line None] LOADK      A=3   B=0   C=18  Bx=18     sBx=-131053 raw=0x000480C1 ; 0.0
+0084 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0085 [line None] GETGLOBAL  A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008005 ; 'ui'
+0086 [line None] SELF       A=0   B=0   C=281 Bx=281    sBx=-130790 raw=0x0046400B ; R0, K[25]='set_focus_stack'
+0087 [line None] GETGLOBAL  A=2   B=0   C=23  Bx=23     sBx=-131048 raw=0x0005C085 ; 'main_stack'
+0088 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0089 [line None] GETGLOBAL  A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008005 ; 'ui'
+0090 [line None] SELF       A=0   B=0   C=271 Bx=271    sBx=-130800 raw=0x0043C00B ; R0, K[15]='get_stack'
+0091 [line None] LOADK      A=2   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C081 ; 5.0
+0092 [line None] CALL       A=0   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180801C ; func=R0 args=3 rets=2
+0093 [line None] SETGLOBAL  A=0   B=0   C=26  Bx=26     sBx=-131045 raw=0x00068007 ; 'foreground_stack'
+0094 [line None] GETGLOBAL  A=0   B=0   C=26  Bx=26     sBx=-131045 raw=0x00068005 ; 'foreground_stack'
+0095 [line None] SELF       A=0   B=0   C=272 Bx=272    sBx=-130799 raw=0x0044000B ; R0, K[16]='set_screen'
+0096 [line None] LOADK      A=2   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C081 ; 1.0
+0097 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0098 [line None] GETGLOBAL  A=0   B=0   C=26  Bx=26     sBx=-131045 raw=0x00068005 ; 'foreground_stack'
+0099 [line None] SELF       A=0   B=0   C=273 Bx=273    sBx=-130798 raw=0x0044400B ; R0, K[17]='set_position'
+0100 [line None] LOADK      A=2   B=0   C=18  Bx=18     sBx=-131053 raw=0x00048081 ; 0.0
+0101 [line None] LOADK      A=3   B=0   C=18  Bx=18     sBx=-131053 raw=0x000480C1 ; 0.0
+0102 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0103 [line None] GETGLOBAL  A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008005 ; 'ui'
+0104 [line None] SELF       A=0   B=0   C=283 Bx=283    sBx=-130788 raw=0x0046C00B ; R0, K[27]='is_PS3_version'
+0105 [line None] CALL       A=0   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100801C ; func=R0 args=2 rets=2
+0106 [line None] TEST       A=0   B=0   C=1   Bx=1      sBx=-131070 raw=0x0000401A ; A=0 B=0 C=1
+0107 [line None] JMP        A=0   B=256 C=17  Bx=131089 sBx=18      raw=0x80044016 ; target=126
+0108 [line None] GETGLOBAL  A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008005 ; 'ui'
+0109 [line None] SELF       A=0   B=0   C=284 Bx=284    sBx=-130787 raw=0x0047000B ; R0, K[28]='is_X360_version'
+0110 [line None] CALL       A=0   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100801C ; func=R0 args=2 rets=2
+0111 [line None] TEST       A=0   B=0   C=1   Bx=1      sBx=-131070 raw=0x0000401A ; A=0 B=0 C=1
+0112 [line None] JMP        A=0   B=256 C=12  Bx=131084 sBx=13      raw=0x80030016 ; target=126
+0113 [line None] GETGLOBAL  A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008005 ; 'ui'
+0114 [line None] SELF       A=0   B=0   C=285 Bx=285    sBx=-130786 raw=0x0047400B ; R0, K[29]='is_ANDROID_version'
+0115 [line None] CALL       A=0   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100801C ; func=R0 args=2 rets=2
+0116 [line None] TEST       A=0   B=0   C=1   Bx=1      sBx=-131070 raw=0x0000401A ; A=0 B=0 C=1
+0117 [line None] JMP        A=0   B=256 C=7   Bx=131079 sBx=8       raw=0x8001C016 ; target=126
+0118 [line None] GETGLOBAL  A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008005 ; 'ui'
+0119 [line None] SELF       A=0   B=0   C=286 Bx=286    sBx=-130785 raw=0x0047800B ; R0, K[30]='create_pointer'
+0120 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 'lube.pointer.mouse'
+0121 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0122 [line None] GETGLOBAL  A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008005 ; 'ui'
+0123 [line None] SELF       A=0   B=0   C=288 Bx=288    sBx=-130783 raw=0x0048000B ; R0, K[32]='set_pointer_screen'
+0124 [line None] LOADK      A=2   B=0   C=11  Bx=11     sBx=-131060 raw=0x0002C081 ; 1.0
+0125 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0126 [line None] GETGLOBAL  A=0   B=0   C=33  Bx=33     sBx=-131038 raw=0x00084005 ; 'input'
+0127 [line None] SELF       A=0   B=0   C=290 Bx=290    sBx=-130781 raw=0x0048800B ; R0, K[34]='use_active_controllers'
+0128 [line None] LOADBOOL   A=2   B=1   C=0   Bx=512    sBx=-130559 raw=0x00800082 ; set R2=True skip_next=0
+0129 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0130 [line None] GETGLOBAL  A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008005 ; 'ui'
+0131 [line None] SELF       A=0   B=0   C=291 Bx=291    sBx=-130780 raw=0x0048C00B ; R0, K[35]='is_IPAD_version'
+0132 [line None] CALL       A=0   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100801C ; func=R0 args=2 rets=2
+0133 [line None] TEST       A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000001A ; A=0 B=0 C=0
+0134 [line None] JMP        A=0   B=256 C=2   Bx=131074 sBx=3       raw=0x80008016 ; target=138
+0135 [line None] GETGLOBAL  A=0   B=0   C=36  Bx=36     sBx=-131035 raw=0x00090005 ; 'frontend'
+0136 [line None] SELF       A=0   B=0   C=293 Bx=293    sBx=-130778 raw=0x0049400B ; R0, K[37]='RefreshStorePrices'
+0137 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0138 [line None] GETGLOBAL  A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008005 ; 'ui'
+0139 [line None] SELF       A=0   B=0   C=291 Bx=291    sBx=-130780 raw=0x0048C00B ; R0, K[35]='is_IPAD_version'
+0140 [line None] CALL       A=0   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100801C ; func=R0 args=2 rets=2
+0141 [line None] TEST       A=0   B=0   C=1   Bx=1      sBx=-131070 raw=0x0000401A ; A=0 B=0 C=1
+0142 [line None] JMP        A=0   B=256 C=7   Bx=131079 sBx=8       raw=0x8001C016 ; target=151
+0143 [line None] GETGLOBAL  A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008005 ; 'ui'
+0144 [line None] SELF       A=0   B=0   C=285 Bx=285    sBx=-130786 raw=0x0047400B ; R0, K[29]='is_ANDROID_version'
+0145 [line None] CALL       A=0   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100801C ; func=R0 args=2 rets=2
+0146 [line None] TEST       A=0   B=0   C=1   Bx=1      sBx=-131070 raw=0x0000401A ; A=0 B=0 C=1
+0147 [line None] JMP        A=0   B=256 C=2   Bx=131074 sBx=3       raw=0x80008016 ; target=151
+0148 [line None] GETGLOBAL  A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008005 ; 'ui'
+0149 [line None] SELF       A=0   B=0   C=294 Bx=294    sBx=-130777 raw=0x0049800B ; R0, K[38]='show_guide'
+0150 [line None] CALL       A=0   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100401C ; func=R0 args=2 rets=1
+0151 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0

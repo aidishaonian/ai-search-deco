@@ -1,0 +1,234 @@
+; file=DEFINITIONS/LUBE/ITEM/BAR.LOL
+; lua_signature=\x1bLua
+; version=0x51
+; format=0x5F
+; endianness=little
+; int_size=4
+; size_t_size=4
+; instruction_size=4
+; number_size=8
+; integral_flag=0
+
+; ============================================================
+; PROTO DEFINITIONS/LUBE/ITEM/BAR.LOL
+; source=None
+; linedefined=0 lastlinedefined=0
+; numparams=0 is_vararg=2 nups=0 maxstack=3
+; code=12 consts=6 protos=3 lineinfo=0 locvars=0 upvalues=0
+; constants:
+;   K[0] = 'module'
+;   K[1] = 'lube'
+;   K[2] = 'seeall'
+;   K[3] = 'defaults'
+;   K[4] = 'initialise'
+;   K[5] = 'on_message'
+; instructions:
+0001 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'module'
+0002 [line None] VARARG     A=1   B=2   C=0   Bx=1024   sBx=-130047 raw=0x01000065 ; A=1 B=2 C=0
+0003 [line None] GETGLOBAL  A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004085 ; 'lube'
+0004 [line None] GETTABLE   A=2   B=2   C=258 Bx=1282   sBx=-129789 raw=0x01408086 ; R2, K[2]='seeall'
+0005 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0006 [line None] CLOSURE    A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000024 ; proto[0]
+0007 [line None] SETGLOBAL  A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C007 ; 'defaults'
+0008 [line None] CLOSURE    A=0   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004024 ; proto[1]
+0009 [line None] SETGLOBAL  A=0   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010007 ; 'initialise'
+0010 [line None] CLOSURE    A=0   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008024 ; proto[2]
+0011 [line None] SETGLOBAL  A=0   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014007 ; 'on_message'
+0012 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/BAR.LOL.0
+  ; source=None
+  ; linedefined=3 lastlinedefined=14
+  ; numparams=1 is_vararg=0 nups=0 maxstack=2
+  ; code=12 consts=13 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'points'
+  ;   K[1] = 'alpha'
+  ;   K[2] = 255.0
+  ;   K[3] = 'disabled_alpha'
+  ;   K[4] = 0.0
+  ;   K[5] = 'barwidth'
+  ;   K[6] = 'fillwidth'
+  ;   K[7] = 'fillamount'
+  ;   K[8] = 'startcap'
+  ;   K[9] = 'endcap'
+  ;   K[10] = 'skew'
+  ;   K[11] = 'tile'
+  ;   K[12] = 32.0
+  ; instructions:
+  0001 [line None] NEWTABLE   A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000004A
+  0002 [line None] SETTABLE   A=0   B=256 C=1   Bx=131073 sBx=2       raw=0x80004009 ; K[0]='points', R1
+  0003 [line None] SETTABLE   A=0   B=257 C=258 Bx=131842 sBx=771     raw=0x80C08009 ; K[1]='alpha', K[2]=255.0
+  0004 [line None] SETTABLE   A=0   B=259 C=260 Bx=132868 sBx=1797    raw=0x81C10009 ; K[3]='disabled_alpha', K[4]=0.0
+  0005 [line None] SETTABLE   A=0   B=261 C=260 Bx=133892 sBx=2821    raw=0x82C10009 ; K[5]='barwidth', K[4]=0.0
+  0006 [line None] SETTABLE   A=0   B=262 C=260 Bx=134404 sBx=3333    raw=0x83410009 ; K[6]='fillwidth', K[4]=0.0
+  0007 [line None] SETTABLE   A=0   B=263 C=260 Bx=134916 sBx=3845    raw=0x83C10009 ; K[7]='fillamount', K[4]=0.0
+  0008 [line None] SETTABLE   A=0   B=264 C=260 Bx=135428 sBx=4357    raw=0x84410009 ; K[8]='startcap', K[4]=0.0
+  0009 [line None] SETTABLE   A=0   B=265 C=260 Bx=135940 sBx=4869    raw=0x84C10009 ; K[9]='endcap', K[4]=0.0
+  0010 [line None] SETTABLE   A=0   B=266 C=260 Bx=136452 sBx=5381    raw=0x85410009 ; K[10]='skew', K[4]=0.0
+  0011 [line None] SETTABLE   A=0   B=267 C=268 Bx=136972 sBx=5901    raw=0x85C30009 ; K[11]='tile', K[12]=32.0
+  0012 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/BAR.LOL.1
+  ; source=None
+  ; linedefined=16 lastlinedefined=47
+  ; numparams=3 is_vararg=0 nups=0 maxstack=9
+  ; code=68 consts=28 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'bar'
+  ;   K[1] = 'create_bar'
+  ;   K[2] = 'points'
+  ;   K[3] = 'set_numPoints'
+  ;   K[4] = 'set_bar_width'
+  ;   K[5] = 'barwidth'
+  ;   K[6] = 'set_fill_width'
+  ;   K[7] = 'fillwidth'
+  ;   K[8] = 'set_fill_amount'
+  ;   K[9] = 'fillamount'
+  ;   K[10] = 'set_start_cap'
+  ;   K[11] = 'startcap'
+  ;   K[12] = 'set_end_cap'
+  ;   K[13] = 'endcap'
+  ;   K[14] = 'set_skew'
+  ;   K[15] = 'skew'
+  ;   K[16] = 'image'
+  ;   K[17] = 'set_image'
+  ;   K[18] = 'set_alpha'
+  ;   K[19] = 'alpha'
+  ;   K[20] = 'colour'
+  ;   K[21] = 'set_colour'
+  ;   K[22] = 1.0
+  ;   K[23] = 2.0
+  ;   K[24] = 3.0
+  ;   K[25] = 'mode'
+  ;   K[26] = 'set_blend_mode'
+  ;   K[27] = 'set_bar'
+  ; instructions:
+  0001 [line None] SELF       A=3   B=0   C=257 Bx=257    sBx=-130814 raw=0x004040CB ; R0, K[1]='create_bar'
+  0002 [line None] CALL       A=3   B=2   C=2   Bx=1026   sBx=-130045 raw=0x010080DC ; func=R3 args=2 rets=2
+  0003 [line None] SETTABLE   A=0   B=256 C=3   Bx=131075 sBx=4       raw=0x8000C009 ; K[0]='bar', R3
+  0004 [line None] GETTABLE   A=3   B=2   C=258 Bx=1282   sBx=-129789 raw=0x014080C6 ; R2, K[2]='points'
+  0005 [line None] LEN        A=3   B=3   C=0   Bx=1536   sBx=-129535 raw=0x018000D4 ; A=3 B=3 C=0
+  0006 [line None] GETTABLE   A=4   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400106 ; R0, K[0]='bar'
+  0007 [line None] SELF       A=4   B=4   C=259 Bx=2307   sBx=-128764 raw=0x0240C10B ; R4, K[3]='set_numPoints'
+  0008 [line None] MOVE       A=6   B=3   C=0   Bx=1536   sBx=-129535 raw=0x01800180 ; A=6 B=3 C=0
+  0009 [line None] CALL       A=4   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180411C ; func=R4 args=3 rets=1
+  0010 [line None] GETTABLE   A=4   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400106 ; R0, K[0]='bar'
+  0011 [line None] SELF       A=4   B=4   C=260 Bx=2308   sBx=-128763 raw=0x0241010B ; R4, K[4]='set_bar_width'
+  0012 [line None] GETTABLE   A=6   B=2   C=261 Bx=1285   sBx=-129786 raw=0x01414186 ; R2, K[5]='barwidth'
+  0013 [line None] CALL       A=4   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180411C ; func=R4 args=3 rets=1
+  0014 [line None] GETTABLE   A=4   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400106 ; R0, K[0]='bar'
+  0015 [line None] SELF       A=4   B=4   C=262 Bx=2310   sBx=-128761 raw=0x0241810B ; R4, K[6]='set_fill_width'
+  0016 [line None] GETTABLE   A=6   B=2   C=263 Bx=1287   sBx=-129784 raw=0x0141C186 ; R2, K[7]='fillwidth'
+  0017 [line None] CALL       A=4   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180411C ; func=R4 args=3 rets=1
+  0018 [line None] GETTABLE   A=4   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400106 ; R0, K[0]='bar'
+  0019 [line None] SELF       A=4   B=4   C=264 Bx=2312   sBx=-128759 raw=0x0242010B ; R4, K[8]='set_fill_amount'
+  0020 [line None] GETTABLE   A=6   B=2   C=265 Bx=1289   sBx=-129782 raw=0x01424186 ; R2, K[9]='fillamount'
+  0021 [line None] CALL       A=4   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180411C ; func=R4 args=3 rets=1
+  0022 [line None] GETTABLE   A=4   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400106 ; R0, K[0]='bar'
+  0023 [line None] SELF       A=4   B=4   C=266 Bx=2314   sBx=-128757 raw=0x0242810B ; R4, K[10]='set_start_cap'
+  0024 [line None] GETTABLE   A=6   B=2   C=267 Bx=1291   sBx=-129780 raw=0x0142C186 ; R2, K[11]='startcap'
+  0025 [line None] CALL       A=4   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180411C ; func=R4 args=3 rets=1
+  0026 [line None] GETTABLE   A=4   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400106 ; R0, K[0]='bar'
+  0027 [line None] SELF       A=4   B=4   C=268 Bx=2316   sBx=-128755 raw=0x0243010B ; R4, K[12]='set_end_cap'
+  0028 [line None] GETTABLE   A=6   B=2   C=269 Bx=1293   sBx=-129778 raw=0x01434186 ; R2, K[13]='endcap'
+  0029 [line None] CALL       A=4   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180411C ; func=R4 args=3 rets=1
+  0030 [line None] GETTABLE   A=4   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400106 ; R0, K[0]='bar'
+  0031 [line None] SELF       A=4   B=4   C=270 Bx=2318   sBx=-128753 raw=0x0243810B ; R4, K[14]='set_skew'
+  0032 [line None] GETTABLE   A=6   B=2   C=271 Bx=1295   sBx=-129776 raw=0x0143C186 ; R2, K[15]='skew'
+  0033 [line None] CALL       A=4   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180411C ; func=R4 args=3 rets=1
+  0034 [line None] GETTABLE   A=4   B=2   C=272 Bx=1296   sBx=-129775 raw=0x01440106 ; R2, K[16]='image'
+  0035 [line None] TEST       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000011A ; A=4 B=0 C=0
+  0036 [line None] JMP        A=0   B=256 C=3   Bx=131075 sBx=4       raw=0x8000C016 ; target=41
+  0037 [line None] GETTABLE   A=4   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400106 ; R0, K[0]='bar'
+  0038 [line None] SELF       A=4   B=4   C=273 Bx=2321   sBx=-128750 raw=0x0244410B ; R4, K[17]='set_image'
+  0039 [line None] GETTABLE   A=6   B=2   C=272 Bx=1296   sBx=-129775 raw=0x01440186 ; R2, K[16]='image'
+  0040 [line None] CALL       A=4   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180411C ; func=R4 args=3 rets=1
+  0041 [line None] GETTABLE   A=4   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400106 ; R0, K[0]='bar'
+  0042 [line None] SELF       A=4   B=4   C=274 Bx=2322   sBx=-128749 raw=0x0244810B ; R4, K[18]='set_alpha'
+  0043 [line None] GETTABLE   A=6   B=2   C=275 Bx=1299   sBx=-129772 raw=0x0144C186 ; R2, K[19]='alpha'
+  0044 [line None] CALL       A=4   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180411C ; func=R4 args=3 rets=1
+  0045 [line None] GETTABLE   A=4   B=2   C=276 Bx=1300   sBx=-129771 raw=0x01450106 ; R2, K[20]='colour'
+  0046 [line None] TEST       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000011A ; A=4 B=0 C=0
+  0047 [line None] JMP        A=0   B=256 C=8   Bx=131080 sBx=9       raw=0x80020016 ; target=57
+  0048 [line None] GETTABLE   A=4   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400106 ; R0, K[0]='bar'
+  0049 [line None] SELF       A=4   B=4   C=277 Bx=2325   sBx=-128746 raw=0x0245410B ; R4, K[21]='set_colour'
+  0050 [line None] GETTABLE   A=6   B=2   C=276 Bx=1300   sBx=-129771 raw=0x01450186 ; R2, K[20]='colour'
+  0051 [line None] GETTABLE   A=6   B=6   C=278 Bx=3350   sBx=-127721 raw=0x03458186 ; R6, K[22]=1.0
+  0052 [line None] GETTABLE   A=7   B=2   C=276 Bx=1300   sBx=-129771 raw=0x014501C6 ; R2, K[20]='colour'
+  0053 [line None] GETTABLE   A=7   B=7   C=279 Bx=3863   sBx=-127208 raw=0x03C5C1C6 ; R7, K[23]=2.0
+  0054 [line None] GETTABLE   A=8   B=2   C=276 Bx=1300   sBx=-129771 raw=0x01450206 ; R2, K[20]='colour'
+  0055 [line None] GETTABLE   A=8   B=8   C=280 Bx=4376   sBx=-126695 raw=0x04460206 ; R8, K[24]=3.0
+  0056 [line None] CALL       A=4   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280411C ; func=R4 args=5 rets=1
+  0057 [line None] GETTABLE   A=4   B=2   C=281 Bx=1305   sBx=-129766 raw=0x01464106 ; R2, K[25]='mode'
+  0058 [line None] TEST       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000011A ; A=4 B=0 C=0
+  0059 [line None] JMP        A=0   B=256 C=3   Bx=131075 sBx=4       raw=0x8000C016 ; target=64
+  0060 [line None] GETTABLE   A=4   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400106 ; R0, K[0]='bar'
+  0061 [line None] SELF       A=4   B=4   C=282 Bx=2330   sBx=-128741 raw=0x0246810B ; R4, K[26]='set_blend_mode'
+  0062 [line None] GETTABLE   A=6   B=2   C=281 Bx=1305   sBx=-129766 raw=0x01464186 ; R2, K[25]='mode'
+  0063 [line None] CALL       A=4   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180411C ; func=R4 args=3 rets=1
+  0064 [line None] GETTABLE   A=4   B=0   C=256 Bx=256    sBx=-130815 raw=0x00400106 ; R0, K[0]='bar'
+  0065 [line None] SELF       A=4   B=4   C=283 Bx=2331   sBx=-128740 raw=0x0246C10B ; R4, K[27]='set_bar'
+  0066 [line None] GETTABLE   A=6   B=2   C=258 Bx=1282   sBx=-129789 raw=0x01408186 ; R2, K[2]='points'
+  0067 [line None] CALL       A=4   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180411C ; func=R4 args=3 rets=1
+  0068 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO DEFINITIONS/LUBE/ITEM/BAR.LOL.2
+  ; source=None
+  ; linedefined=50 lastlinedefined=72
+  ; numparams=4 is_vararg=0 nups=0 maxstack=7
+  ; code=38 consts=11 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'message'
+  ;   K[1] = 'disable'
+  ;   K[2] = 'enable'
+  ;   K[3] = 'set_values'
+  ;   K[4] = 'fillamount'
+  ;   K[5] = 'bar'
+  ;   K[6] = 'set_fill_amount'
+  ;   K[7] = 'fillwidth'
+  ;   K[8] = 'set_fill_width'
+  ;   K[9] = 'barwidth'
+  ;   K[10] = 'set_bar_width'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000105 ; 'message'
+  0002 [line None] GETTABLE   A=4   B=4   C=257 Bx=2305   sBx=-128766 raw=0x02404106 ; R4, K[1]='disable'
+  0003 [line None] EQ         A=0   B=2   C=4   Bx=1028   sBx=-130043 raw=0x01010017 ; R2, R4
+  0004 [line None] JMP        A=0   B=256 C=1   Bx=131073 sBx=2       raw=0x80004016 ; target=7
+  0005 [line None] SELF       A=4   B=0   C=257 Bx=257    sBx=-130814 raw=0x0040410B ; R0, K[1]='disable'
+  0006 [line None] CALL       A=4   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100411C ; func=R4 args=2 rets=1
+  0007 [line None] GETGLOBAL  A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000105 ; 'message'
+  0008 [line None] GETTABLE   A=4   B=4   C=258 Bx=2306   sBx=-128765 raw=0x02408106 ; R4, K[2]='enable'
+  0009 [line None] EQ         A=0   B=2   C=4   Bx=1028   sBx=-130043 raw=0x01010017 ; R2, R4
+  0010 [line None] JMP        A=0   B=256 C=1   Bx=131073 sBx=2       raw=0x80004016 ; target=13
+  0011 [line None] SELF       A=4   B=0   C=258 Bx=258    sBx=-130813 raw=0x0040810B ; R0, K[2]='enable'
+  0012 [line None] CALL       A=4   B=2   C=1   Bx=1025   sBx=-130046 raw=0x0100411C ; func=R4 args=2 rets=1
+  0013 [line None] GETGLOBAL  A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000105 ; 'message'
+  0014 [line None] GETTABLE   A=4   B=4   C=259 Bx=2307   sBx=-128764 raw=0x0240C106 ; R4, K[3]='set_values'
+  0015 [line None] EQ         A=0   B=2   C=4   Bx=1028   sBx=-130043 raw=0x01010017 ; R2, R4
+  0016 [line None] JMP        A=0   B=256 C=20  Bx=131092 sBx=21      raw=0x80050016 ; target=38
+  0017 [line None] GETTABLE   A=4   B=3   C=260 Bx=1796   sBx=-129275 raw=0x01C10106 ; R3, K[4]='fillamount'
+  0018 [line None] TEST       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000011A ; A=4 B=0 C=0
+  0019 [line None] JMP        A=0   B=256 C=3   Bx=131075 sBx=4       raw=0x8000C016 ; target=24
+  0020 [line None] GETTABLE   A=4   B=0   C=261 Bx=261    sBx=-130810 raw=0x00414106 ; R0, K[5]='bar'
+  0021 [line None] SELF       A=4   B=4   C=262 Bx=2310   sBx=-128761 raw=0x0241810B ; R4, K[6]='set_fill_amount'
+  0022 [line None] GETTABLE   A=6   B=3   C=260 Bx=1796   sBx=-129275 raw=0x01C10186 ; R3, K[4]='fillamount'
+  0023 [line None] CALL       A=4   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180411C ; func=R4 args=3 rets=1
+  0024 [line None] GETTABLE   A=4   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C106 ; R3, K[7]='fillwidth'
+  0025 [line None] TEST       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000011A ; A=4 B=0 C=0
+  0026 [line None] JMP        A=0   B=256 C=3   Bx=131075 sBx=4       raw=0x8000C016 ; target=31
+  0027 [line None] GETTABLE   A=4   B=0   C=261 Bx=261    sBx=-130810 raw=0x00414106 ; R0, K[5]='bar'
+  0028 [line None] SELF       A=4   B=4   C=264 Bx=2312   sBx=-128759 raw=0x0242010B ; R4, K[8]='set_fill_width'
+  0029 [line None] GETTABLE   A=6   B=3   C=263 Bx=1799   sBx=-129272 raw=0x01C1C186 ; R3, K[7]='fillwidth'
+  0030 [line None] CALL       A=4   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180411C ; func=R4 args=3 rets=1
+  0031 [line None] GETTABLE   A=4   B=3   C=265 Bx=1801   sBx=-129270 raw=0x01C24106 ; R3, K[9]='barwidth'
+  0032 [line None] TEST       A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x0000011A ; A=4 B=0 C=0
+  0033 [line None] JMP        A=0   B=256 C=3   Bx=131075 sBx=4       raw=0x8000C016 ; target=38
+  0034 [line None] GETTABLE   A=4   B=0   C=261 Bx=261    sBx=-130810 raw=0x00414106 ; R0, K[5]='bar'
+  0035 [line None] SELF       A=4   B=4   C=266 Bx=2314   sBx=-128757 raw=0x0242810B ; R4, K[10]='set_bar_width'
+  0036 [line None] GETTABLE   A=6   B=3   C=265 Bx=1801   sBx=-129270 raw=0x01C24186 ; R3, K[9]='barwidth'
+  0037 [line None] CALL       A=4   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180411C ; func=R4 args=3 rets=1
+  0038 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0

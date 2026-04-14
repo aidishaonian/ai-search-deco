@@ -1,0 +1,884 @@
+; file=EFFECTS/DEFAULT.LOL
+; lua_signature=\x1bLua
+; version=0x51
+; format=0x5F
+; endianness=little
+; int_size=4
+; size_t_size=4
+; instruction_size=4
+; number_size=8
+; integral_flag=0
+
+; ============================================================
+; PROTO EFFECTS/DEFAULT.LOL
+; source=None
+; linedefined=0 lastlinedefined=0
+; numparams=0 is_vararg=2 nups=0 maxstack=8
+; code=801 consts=64 protos=0 lineinfo=0 locvars=0 upvalues=0
+; constants:
+;   K[0] = 'pms'
+;   K[1] = 'set_number_of_emitters'
+;   K[2] = 3.0
+;   K[3] = 'set_effect_stretch_factor'
+;   K[4] = 1.0
+;   K[5] = 'set_emitter_name'
+;   K[6] = 'EmitterNr1'
+;   K[7] = 'set_emitter_image'
+;   K[8] = '\\Art_Assets\\Frontend\\star_empty'
+;   K[9] = 'set_emitter_number_of_stages'
+;   K[10] = 'set_emitter_global_space'
+;   K[11] = 'set_emitter_debug_colour'
+;   K[12] = 255.0
+;   K[13] = 'set_emitter_size'
+;   K[14] = 100.0
+;   K[15] = 200.0
+;   K[16] = 'set_emitter_position'
+;   K[17] = -100.0
+;   K[18] = -50.0
+;   K[19] = 'set_emitter_blend_mode'
+;   K[20] = 0.0
+;   K[21] = 'set_emitter_emission_speed'
+;   K[22] = 50.0
+;   K[23] = 'set_emitter_emission_speed_spread'
+;   K[24] = 'set_emitter_emission_rate'
+;   K[25] = 175.0
+;   K[26] = 'set_emitter_emission_angle'
+;   K[27] = -90.0
+;   K[28] = 'set_emitter_emission_angle_spread'
+;   K[29] = 180.0
+;   K[30] = 'set_emitter_particle_size_variation'
+;   K[31] = 2.0
+;   K[32] = 'set_emitter_particle_size_factor'
+;   K[33] = 'set_emitter_particle_rotation'
+;   K[34] = 'set_emitter_particle_rotation_spread'
+;   K[35] = 360.0
+;   K[36] = 'set_emitter_particle_rotation_speed_spread'
+;   K[37] = 'set_emitter_particle_rotation_speed_factor'
+;   K[38] = 'set_emitter_stage_name'
+;   K[39] = 'Stage 1'
+;   K[40] = 'set_emitter_stage_duration'
+;   K[41] = 0.2
+;   K[42] = 'set_emitter_stage_acceleration'
+;   K[43] = 'set_emitter_stage_size'
+;   K[44] = 10.0
+;   K[45] = 'set_emitter_stage_rotation_speed'
+;   K[46] = 'set_emitter_stage_colour'
+;   K[47] = 'Stage 2'
+;   K[48] = 0.4
+;   K[49] = 'Stage 3'
+;   K[50] = 64.0
+;   K[51] = 4.0
+;   K[52] = 'Final Stage'
+;   K[53] = 'EmitterNr2'
+;   K[54] = '\\Art_Assets\\Frontend\\starpart2'
+;   K[55] = 'Stage A'
+;   K[56] = 'Stage B'
+;   K[57] = 'Stage C'
+;   K[58] = 'EmitterNr3'
+;   K[59] = 300.0
+;   K[60] = 'Stage I'
+;   K[61] = 'Stage II'
+;   K[62] = 128.0
+;   K[63] = 'Stage III'
+; instructions:
+0001 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0002 [line None] SELF       A=0   B=0   C=257 Bx=257    sBx=-130814 raw=0x0040400B ; R0, K[1]='set_number_of_emitters'
+0003 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0004 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0005 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0006 [line None] SELF       A=0   B=0   C=259 Bx=259    sBx=-130812 raw=0x0040C00B ; R0, K[3]='set_effect_stretch_factor'
+0007 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0008 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0009 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0010 [line None] SELF       A=0   B=0   C=261 Bx=261    sBx=-130810 raw=0x0041400B ; R0, K[5]='set_emitter_name'
+0011 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0012 [line None] LOADK      A=3   B=0   C=6   Bx=6      sBx=-131065 raw=0x000180C1 ; 'EmitterNr1'
+0013 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0014 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0015 [line None] SELF       A=0   B=0   C=263 Bx=263    sBx=-130808 raw=0x0041C00B ; R0, K[7]='set_emitter_image'
+0016 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0017 [line None] LOADK      A=3   B=0   C=8   Bx=8      sBx=-131063 raw=0x000200C1 ; '\\Art_Assets\\Frontend\\star_empty'
+0018 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0019 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0020 [line None] SELF       A=0   B=0   C=265 Bx=265    sBx=-130806 raw=0x0042400B ; R0, K[9]='set_emitter_number_of_stages'
+0021 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0022 [line None] LOADK      A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C1 ; 3.0
+0023 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0024 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0025 [line None] SELF       A=0   B=0   C=266 Bx=266    sBx=-130805 raw=0x0042800B ; R0, K[10]='set_emitter_global_space'
+0026 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0027 [line None] LOADBOOL   A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C2 ; set R3=False skip_next=0
+0028 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0029 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0030 [line None] SELF       A=0   B=0   C=267 Bx=267    sBx=-130804 raw=0x0042C00B ; R0, K[11]='set_emitter_debug_colour'
+0031 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0032 [line None] LOADK      A=3   B=0   C=12  Bx=12     sBx=-131059 raw=0x000300C1 ; 255.0
+0033 [line None] LOADK      A=4   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030101 ; 255.0
+0034 [line None] LOADK      A=5   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030141 ; 255.0
+0035 [line None] LOADK      A=6   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030181 ; 255.0
+0036 [line None] CALL       A=0   B=7   C=1   Bx=3585   sBx=-127486 raw=0x0380401C ; func=R0 args=7 rets=1
+0037 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0038 [line None] SELF       A=0   B=0   C=269 Bx=269    sBx=-130802 raw=0x0043400B ; R0, K[13]='set_emitter_size'
+0039 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0040 [line None] LOADK      A=3   B=0   C=14  Bx=14     sBx=-131057 raw=0x000380C1 ; 100.0
+0041 [line None] LOADK      A=4   B=0   C=15  Bx=15     sBx=-131056 raw=0x0003C101 ; 200.0
+0042 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0043 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0044 [line None] SELF       A=0   B=0   C=272 Bx=272    sBx=-130799 raw=0x0044000B ; R0, K[16]='set_emitter_position'
+0045 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0046 [line None] LOADK      A=3   B=0   C=17  Bx=17     sBx=-131054 raw=0x000440C1 ; -100.0
+0047 [line None] LOADK      A=4   B=0   C=18  Bx=18     sBx=-131053 raw=0x00048101 ; -50.0
+0048 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0049 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0050 [line None] SELF       A=0   B=0   C=275 Bx=275    sBx=-130796 raw=0x0044C00B ; R0, K[19]='set_emitter_blend_mode'
+0051 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0052 [line None] LOADK      A=3   B=0   C=20  Bx=20     sBx=-131051 raw=0x000500C1 ; 0.0
+0053 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0054 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0055 [line None] SELF       A=0   B=0   C=277 Bx=277    sBx=-130794 raw=0x0045400B ; R0, K[21]='set_emitter_emission_speed'
+0056 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0057 [line None] LOADK      A=3   B=0   C=22  Bx=22     sBx=-131049 raw=0x000580C1 ; 50.0
+0058 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0059 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0060 [line None] SELF       A=0   B=0   C=279 Bx=279    sBx=-130792 raw=0x0045C00B ; R0, K[23]='set_emitter_emission_speed_spread'
+0061 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0062 [line None] LOADK      A=3   B=0   C=20  Bx=20     sBx=-131051 raw=0x000500C1 ; 0.0
+0063 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0064 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0065 [line None] SELF       A=0   B=0   C=280 Bx=280    sBx=-130791 raw=0x0046000B ; R0, K[24]='set_emitter_emission_rate'
+0066 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0067 [line None] LOADK      A=3   B=0   C=25  Bx=25     sBx=-131046 raw=0x000640C1 ; 175.0
+0068 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0069 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0070 [line None] SELF       A=0   B=0   C=282 Bx=282    sBx=-130789 raw=0x0046800B ; R0, K[26]='set_emitter_emission_angle'
+0071 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0072 [line None] LOADK      A=3   B=0   C=27  Bx=27     sBx=-131044 raw=0x0006C0C1 ; -90.0
+0073 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0074 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0075 [line None] SELF       A=0   B=0   C=284 Bx=284    sBx=-130787 raw=0x0047000B ; R0, K[28]='set_emitter_emission_angle_spread'
+0076 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0077 [line None] LOADK      A=3   B=0   C=29  Bx=29     sBx=-131042 raw=0x000740C1 ; 180.0
+0078 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0079 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0080 [line None] SELF       A=0   B=0   C=286 Bx=286    sBx=-130785 raw=0x0047800B ; R0, K[30]='set_emitter_particle_size_variation'
+0081 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0082 [line None] LOADK      A=3   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C0C1 ; 2.0
+0083 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0084 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0085 [line None] SELF       A=0   B=0   C=288 Bx=288    sBx=-130783 raw=0x0048000B ; R0, K[32]='set_emitter_particle_size_factor'
+0086 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0087 [line None] LOADK      A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100C1 ; 1.0
+0088 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0089 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0090 [line None] SELF       A=0   B=0   C=289 Bx=289    sBx=-130782 raw=0x0048400B ; R0, K[33]='set_emitter_particle_rotation'
+0091 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0092 [line None] LOADK      A=3   B=0   C=20  Bx=20     sBx=-131051 raw=0x000500C1 ; 0.0
+0093 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0094 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0095 [line None] SELF       A=0   B=0   C=290 Bx=290    sBx=-130781 raw=0x0048800B ; R0, K[34]='set_emitter_particle_rotation_spread'
+0096 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0097 [line None] LOADK      A=3   B=0   C=35  Bx=35     sBx=-131036 raw=0x0008C0C1 ; 360.0
+0098 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0099 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0100 [line None] SELF       A=0   B=0   C=292 Bx=292    sBx=-130779 raw=0x0049000B ; R0, K[36]='set_emitter_particle_rotation_speed_spread'
+0101 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0102 [line None] LOADK      A=3   B=0   C=20  Bx=20     sBx=-131051 raw=0x000500C1 ; 0.0
+0103 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0104 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0105 [line None] SELF       A=0   B=0   C=293 Bx=293    sBx=-130778 raw=0x0049400B ; R0, K[37]='set_emitter_particle_rotation_speed_factor'
+0106 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0107 [line None] LOADK      A=3   B=0   C=20  Bx=20     sBx=-131051 raw=0x000500C1 ; 0.0
+0108 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0109 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0110 [line None] SELF       A=0   B=0   C=294 Bx=294    sBx=-130777 raw=0x0049800B ; R0, K[38]='set_emitter_stage_name'
+0111 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0112 [line None] LOADK      A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100C1 ; 1.0
+0113 [line None] LOADK      A=4   B=0   C=39  Bx=39     sBx=-131032 raw=0x0009C101 ; 'Stage 1'
+0114 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0115 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0116 [line None] SELF       A=0   B=0   C=296 Bx=296    sBx=-130775 raw=0x004A000B ; R0, K[40]='set_emitter_stage_duration'
+0117 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0118 [line None] LOADK      A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100C1 ; 1.0
+0119 [line None] LOADK      A=4   B=0   C=41  Bx=41     sBx=-131030 raw=0x000A4101 ; 0.2
+0120 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0121 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0122 [line None] SELF       A=0   B=0   C=298 Bx=298    sBx=-130773 raw=0x004A800B ; R0, K[42]='set_emitter_stage_acceleration'
+0123 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0124 [line None] LOADK      A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100C1 ; 1.0
+0125 [line None] LOADK      A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050101 ; 0.0
+0126 [line None] LOADK      A=5   B=0   C=17  Bx=17     sBx=-131054 raw=0x00044141 ; -100.0
+0127 [line None] CALL       A=0   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300401C ; func=R0 args=6 rets=1
+0128 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0129 [line None] SELF       A=0   B=0   C=299 Bx=299    sBx=-130772 raw=0x004AC00B ; R0, K[43]='set_emitter_stage_size'
+0130 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0131 [line None] LOADK      A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100C1 ; 1.0
+0132 [line None] LOADK      A=4   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0101 ; 10.0
+0133 [line None] LOADK      A=5   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0141 ; 10.0
+0134 [line None] CALL       A=0   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300401C ; func=R0 args=6 rets=1
+0135 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0136 [line None] SELF       A=0   B=0   C=301 Bx=301    sBx=-130770 raw=0x004B400B ; R0, K[45]='set_emitter_stage_rotation_speed'
+0137 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0138 [line None] LOADK      A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100C1 ; 1.0
+0139 [line None] LOADK      A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050101 ; 0.0
+0140 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0141 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0142 [line None] SELF       A=0   B=0   C=302 Bx=302    sBx=-130769 raw=0x004B800B ; R0, K[46]='set_emitter_stage_colour'
+0143 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0144 [line None] LOADK      A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100C1 ; 1.0
+0145 [line None] LOADK      A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050101 ; 0.0
+0146 [line None] LOADK      A=5   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030141 ; 255.0
+0147 [line None] LOADK      A=6   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030181 ; 255.0
+0148 [line None] LOADK      A=7   B=0   C=12  Bx=12     sBx=-131059 raw=0x000301C1 ; 255.0
+0149 [line None] CALL       A=0   B=8   C=1   Bx=4097   sBx=-126974 raw=0x0400401C ; func=R0 args=8 rets=1
+0150 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0151 [line None] SELF       A=0   B=0   C=294 Bx=294    sBx=-130777 raw=0x0049800B ; R0, K[38]='set_emitter_stage_name'
+0152 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0153 [line None] LOADK      A=3   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C0C1 ; 2.0
+0154 [line None] LOADK      A=4   B=0   C=47  Bx=47     sBx=-131024 raw=0x000BC101 ; 'Stage 2'
+0155 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0156 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0157 [line None] SELF       A=0   B=0   C=296 Bx=296    sBx=-130775 raw=0x004A000B ; R0, K[40]='set_emitter_stage_duration'
+0158 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0159 [line None] LOADK      A=3   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C0C1 ; 2.0
+0160 [line None] LOADK      A=4   B=0   C=48  Bx=48     sBx=-131023 raw=0x000C0101 ; 0.4
+0161 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0162 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0163 [line None] SELF       A=0   B=0   C=298 Bx=298    sBx=-130773 raw=0x004A800B ; R0, K[42]='set_emitter_stage_acceleration'
+0164 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0165 [line None] LOADK      A=3   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C0C1 ; 2.0
+0166 [line None] LOADK      A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050101 ; 0.0
+0167 [line None] LOADK      A=5   B=0   C=18  Bx=18     sBx=-131053 raw=0x00048141 ; -50.0
+0168 [line None] CALL       A=0   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300401C ; func=R0 args=6 rets=1
+0169 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0170 [line None] SELF       A=0   B=0   C=299 Bx=299    sBx=-130772 raw=0x004AC00B ; R0, K[43]='set_emitter_stage_size'
+0171 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0172 [line None] LOADK      A=3   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C0C1 ; 2.0
+0173 [line None] LOADK      A=4   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0101 ; 10.0
+0174 [line None] LOADK      A=5   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0141 ; 10.0
+0175 [line None] CALL       A=0   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300401C ; func=R0 args=6 rets=1
+0176 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0177 [line None] SELF       A=0   B=0   C=301 Bx=301    sBx=-130770 raw=0x004B400B ; R0, K[45]='set_emitter_stage_rotation_speed'
+0178 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0179 [line None] LOADK      A=3   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C0C1 ; 2.0
+0180 [line None] LOADK      A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050101 ; 0.0
+0181 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0182 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0183 [line None] SELF       A=0   B=0   C=302 Bx=302    sBx=-130769 raw=0x004B800B ; R0, K[46]='set_emitter_stage_colour'
+0184 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0185 [line None] LOADK      A=3   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C0C1 ; 2.0
+0186 [line None] LOADK      A=4   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030101 ; 255.0
+0187 [line None] LOADK      A=5   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030141 ; 255.0
+0188 [line None] LOADK      A=6   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030181 ; 255.0
+0189 [line None] LOADK      A=7   B=0   C=14  Bx=14     sBx=-131057 raw=0x000381C1 ; 100.0
+0190 [line None] CALL       A=0   B=8   C=1   Bx=4097   sBx=-126974 raw=0x0400401C ; func=R0 args=8 rets=1
+0191 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0192 [line None] SELF       A=0   B=0   C=294 Bx=294    sBx=-130777 raw=0x0049800B ; R0, K[38]='set_emitter_stage_name'
+0193 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0194 [line None] LOADK      A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C1 ; 3.0
+0195 [line None] LOADK      A=4   B=0   C=49  Bx=49     sBx=-131022 raw=0x000C4101 ; 'Stage 3'
+0196 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0197 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0198 [line None] SELF       A=0   B=0   C=296 Bx=296    sBx=-130775 raw=0x004A000B ; R0, K[40]='set_emitter_stage_duration'
+0199 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0200 [line None] LOADK      A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C1 ; 3.0
+0201 [line None] LOADK      A=4   B=0   C=41  Bx=41     sBx=-131030 raw=0x000A4101 ; 0.2
+0202 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0203 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0204 [line None] SELF       A=0   B=0   C=298 Bx=298    sBx=-130773 raw=0x004A800B ; R0, K[42]='set_emitter_stage_acceleration'
+0205 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0206 [line None] LOADK      A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C1 ; 3.0
+0207 [line None] LOADK      A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050101 ; 0.0
+0208 [line None] LOADK      A=5   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050141 ; 0.0
+0209 [line None] CALL       A=0   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300401C ; func=R0 args=6 rets=1
+0210 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0211 [line None] SELF       A=0   B=0   C=299 Bx=299    sBx=-130772 raw=0x004AC00B ; R0, K[43]='set_emitter_stage_size'
+0212 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0213 [line None] LOADK      A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C1 ; 3.0
+0214 [line None] LOADK      A=4   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0101 ; 10.0
+0215 [line None] LOADK      A=5   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0141 ; 10.0
+0216 [line None] CALL       A=0   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300401C ; func=R0 args=6 rets=1
+0217 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0218 [line None] SELF       A=0   B=0   C=301 Bx=301    sBx=-130770 raw=0x004B400B ; R0, K[45]='set_emitter_stage_rotation_speed'
+0219 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0220 [line None] LOADK      A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C1 ; 3.0
+0221 [line None] LOADK      A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050101 ; 0.0
+0222 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0223 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0224 [line None] SELF       A=0   B=0   C=302 Bx=302    sBx=-130769 raw=0x004B800B ; R0, K[46]='set_emitter_stage_colour'
+0225 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0226 [line None] LOADK      A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C1 ; 3.0
+0227 [line None] LOADK      A=4   B=0   C=14  Bx=14     sBx=-131057 raw=0x00038101 ; 100.0
+0228 [line None] LOADK      A=5   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030141 ; 255.0
+0229 [line None] LOADK      A=6   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030181 ; 255.0
+0230 [line None] LOADK      A=7   B=0   C=50  Bx=50     sBx=-131021 raw=0x000C81C1 ; 64.0
+0231 [line None] CALL       A=0   B=8   C=1   Bx=4097   sBx=-126974 raw=0x0400401C ; func=R0 args=8 rets=1
+0232 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0233 [line None] SELF       A=0   B=0   C=294 Bx=294    sBx=-130777 raw=0x0049800B ; R0, K[38]='set_emitter_stage_name'
+0234 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0235 [line None] LOADK      A=3   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC0C1 ; 4.0
+0236 [line None] LOADK      A=4   B=0   C=52  Bx=52     sBx=-131019 raw=0x000D0101 ; 'Final Stage'
+0237 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0238 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0239 [line None] SELF       A=0   B=0   C=296 Bx=296    sBx=-130775 raw=0x004A000B ; R0, K[40]='set_emitter_stage_duration'
+0240 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0241 [line None] LOADK      A=3   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC0C1 ; 4.0
+0242 [line None] LOADK      A=4   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010101 ; 1.0
+0243 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0244 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0245 [line None] SELF       A=0   B=0   C=298 Bx=298    sBx=-130773 raw=0x004A800B ; R0, K[42]='set_emitter_stage_acceleration'
+0246 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0247 [line None] LOADK      A=3   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC0C1 ; 4.0
+0248 [line None] LOADK      A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050101 ; 0.0
+0249 [line None] LOADK      A=5   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050141 ; 0.0
+0250 [line None] CALL       A=0   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300401C ; func=R0 args=6 rets=1
+0251 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0252 [line None] SELF       A=0   B=0   C=299 Bx=299    sBx=-130772 raw=0x004AC00B ; R0, K[43]='set_emitter_stage_size'
+0253 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0254 [line None] LOADK      A=3   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC0C1 ; 4.0
+0255 [line None] LOADK      A=4   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0101 ; 10.0
+0256 [line None] LOADK      A=5   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0141 ; 10.0
+0257 [line None] CALL       A=0   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300401C ; func=R0 args=6 rets=1
+0258 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0259 [line None] SELF       A=0   B=0   C=301 Bx=301    sBx=-130770 raw=0x004B400B ; R0, K[45]='set_emitter_stage_rotation_speed'
+0260 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0261 [line None] LOADK      A=3   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC0C1 ; 4.0
+0262 [line None] LOADK      A=4   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010101 ; 1.0
+0263 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0264 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0265 [line None] SELF       A=0   B=0   C=302 Bx=302    sBx=-130769 raw=0x004B800B ; R0, K[46]='set_emitter_stage_colour'
+0266 [line None] LOADK      A=2   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010081 ; 1.0
+0267 [line None] LOADK      A=3   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC0C1 ; 4.0
+0268 [line None] LOADK      A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050101 ; 0.0
+0269 [line None] LOADK      A=5   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030141 ; 255.0
+0270 [line None] LOADK      A=6   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030181 ; 255.0
+0271 [line None] LOADK      A=7   B=0   C=12  Bx=12     sBx=-131059 raw=0x000301C1 ; 255.0
+0272 [line None] CALL       A=0   B=8   C=1   Bx=4097   sBx=-126974 raw=0x0400401C ; func=R0 args=8 rets=1
+0273 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0274 [line None] SELF       A=0   B=0   C=261 Bx=261    sBx=-130810 raw=0x0041400B ; R0, K[5]='set_emitter_name'
+0275 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0276 [line None] LOADK      A=3   B=0   C=53  Bx=53     sBx=-131018 raw=0x000D40C1 ; 'EmitterNr2'
+0277 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0278 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0279 [line None] SELF       A=0   B=0   C=263 Bx=263    sBx=-130808 raw=0x0041C00B ; R0, K[7]='set_emitter_image'
+0280 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0281 [line None] LOADK      A=3   B=0   C=54  Bx=54     sBx=-131017 raw=0x000D80C1 ; '\\Art_Assets\\Frontend\\starpart2'
+0282 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0283 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0284 [line None] SELF       A=0   B=0   C=265 Bx=265    sBx=-130806 raw=0x0042400B ; R0, K[9]='set_emitter_number_of_stages'
+0285 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0286 [line None] LOADK      A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C1 ; 3.0
+0287 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0288 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0289 [line None] SELF       A=0   B=0   C=266 Bx=266    sBx=-130805 raw=0x0042800B ; R0, K[10]='set_emitter_global_space'
+0290 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0291 [line None] LOADBOOL   A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C2 ; set R3=False skip_next=0
+0292 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0293 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0294 [line None] SELF       A=0   B=0   C=267 Bx=267    sBx=-130804 raw=0x0042C00B ; R0, K[11]='set_emitter_debug_colour'
+0295 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0296 [line None] LOADK      A=3   B=0   C=12  Bx=12     sBx=-131059 raw=0x000300C1 ; 255.0
+0297 [line None] LOADK      A=4   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030101 ; 255.0
+0298 [line None] LOADK      A=5   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030141 ; 255.0
+0299 [line None] LOADK      A=6   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030181 ; 255.0
+0300 [line None] CALL       A=0   B=7   C=1   Bx=3585   sBx=-127486 raw=0x0380401C ; func=R0 args=7 rets=1
+0301 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0302 [line None] SELF       A=0   B=0   C=269 Bx=269    sBx=-130802 raw=0x0043400B ; R0, K[13]='set_emitter_size'
+0303 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0304 [line None] LOADK      A=3   B=0   C=14  Bx=14     sBx=-131057 raw=0x000380C1 ; 100.0
+0305 [line None] LOADK      A=4   B=0   C=14  Bx=14     sBx=-131057 raw=0x00038101 ; 100.0
+0306 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0307 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0308 [line None] SELF       A=0   B=0   C=272 Bx=272    sBx=-130799 raw=0x0044000B ; R0, K[16]='set_emitter_position'
+0309 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0310 [line None] LOADK      A=3   B=0   C=20  Bx=20     sBx=-131051 raw=0x000500C1 ; 0.0
+0311 [line None] LOADK      A=4   B=0   C=22  Bx=22     sBx=-131049 raw=0x00058101 ; 50.0
+0312 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0313 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0314 [line None] SELF       A=0   B=0   C=275 Bx=275    sBx=-130796 raw=0x0044C00B ; R0, K[19]='set_emitter_blend_mode'
+0315 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0316 [line None] LOADK      A=3   B=0   C=20  Bx=20     sBx=-131051 raw=0x000500C1 ; 0.0
+0317 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0318 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0319 [line None] SELF       A=0   B=0   C=277 Bx=277    sBx=-130794 raw=0x0045400B ; R0, K[21]='set_emitter_emission_speed'
+0320 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0321 [line None] LOADK      A=3   B=0   C=22  Bx=22     sBx=-131049 raw=0x000580C1 ; 50.0
+0322 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0323 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0324 [line None] SELF       A=0   B=0   C=279 Bx=279    sBx=-130792 raw=0x0045C00B ; R0, K[23]='set_emitter_emission_speed_spread'
+0325 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0326 [line None] LOADK      A=3   B=0   C=20  Bx=20     sBx=-131051 raw=0x000500C1 ; 0.0
+0327 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0328 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0329 [line None] SELF       A=0   B=0   C=280 Bx=280    sBx=-130791 raw=0x0046000B ; R0, K[24]='set_emitter_emission_rate'
+0330 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0331 [line None] LOADK      A=3   B=0   C=25  Bx=25     sBx=-131046 raw=0x000640C1 ; 175.0
+0332 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0333 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0334 [line None] SELF       A=0   B=0   C=282 Bx=282    sBx=-130789 raw=0x0046800B ; R0, K[26]='set_emitter_emission_angle'
+0335 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0336 [line None] LOADK      A=3   B=0   C=27  Bx=27     sBx=-131044 raw=0x0006C0C1 ; -90.0
+0337 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0338 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0339 [line None] SELF       A=0   B=0   C=284 Bx=284    sBx=-130787 raw=0x0047000B ; R0, K[28]='set_emitter_emission_angle_spread'
+0340 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0341 [line None] LOADK      A=3   B=0   C=29  Bx=29     sBx=-131042 raw=0x000740C1 ; 180.0
+0342 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0343 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0344 [line None] SELF       A=0   B=0   C=286 Bx=286    sBx=-130785 raw=0x0047800B ; R0, K[30]='set_emitter_particle_size_variation'
+0345 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0346 [line None] LOADK      A=3   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C0C1 ; 2.0
+0347 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0348 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0349 [line None] SELF       A=0   B=0   C=288 Bx=288    sBx=-130783 raw=0x0048000B ; R0, K[32]='set_emitter_particle_size_factor'
+0350 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0351 [line None] LOADK      A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100C1 ; 1.0
+0352 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0353 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0354 [line None] SELF       A=0   B=0   C=289 Bx=289    sBx=-130782 raw=0x0048400B ; R0, K[33]='set_emitter_particle_rotation'
+0355 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0356 [line None] LOADK      A=3   B=0   C=20  Bx=20     sBx=-131051 raw=0x000500C1 ; 0.0
+0357 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0358 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0359 [line None] SELF       A=0   B=0   C=290 Bx=290    sBx=-130781 raw=0x0048800B ; R0, K[34]='set_emitter_particle_rotation_spread'
+0360 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0361 [line None] LOADK      A=3   B=0   C=35  Bx=35     sBx=-131036 raw=0x0008C0C1 ; 360.0
+0362 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0363 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0364 [line None] SELF       A=0   B=0   C=292 Bx=292    sBx=-130779 raw=0x0049000B ; R0, K[36]='set_emitter_particle_rotation_speed_spread'
+0365 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0366 [line None] LOADK      A=3   B=0   C=20  Bx=20     sBx=-131051 raw=0x000500C1 ; 0.0
+0367 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0368 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0369 [line None] SELF       A=0   B=0   C=293 Bx=293    sBx=-130778 raw=0x0049400B ; R0, K[37]='set_emitter_particle_rotation_speed_factor'
+0370 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0371 [line None] LOADK      A=3   B=0   C=20  Bx=20     sBx=-131051 raw=0x000500C1 ; 0.0
+0372 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0373 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0374 [line None] SELF       A=0   B=0   C=294 Bx=294    sBx=-130777 raw=0x0049800B ; R0, K[38]='set_emitter_stage_name'
+0375 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0376 [line None] LOADK      A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100C1 ; 1.0
+0377 [line None] LOADK      A=4   B=0   C=55  Bx=55     sBx=-131016 raw=0x000DC101 ; 'Stage A'
+0378 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0379 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0380 [line None] SELF       A=0   B=0   C=296 Bx=296    sBx=-130775 raw=0x004A000B ; R0, K[40]='set_emitter_stage_duration'
+0381 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0382 [line None] LOADK      A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100C1 ; 1.0
+0383 [line None] LOADK      A=4   B=0   C=41  Bx=41     sBx=-131030 raw=0x000A4101 ; 0.2
+0384 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0385 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0386 [line None] SELF       A=0   B=0   C=298 Bx=298    sBx=-130773 raw=0x004A800B ; R0, K[42]='set_emitter_stage_acceleration'
+0387 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0388 [line None] LOADK      A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100C1 ; 1.0
+0389 [line None] LOADK      A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050101 ; 0.0
+0390 [line None] LOADK      A=5   B=0   C=17  Bx=17     sBx=-131054 raw=0x00044141 ; -100.0
+0391 [line None] CALL       A=0   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300401C ; func=R0 args=6 rets=1
+0392 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0393 [line None] SELF       A=0   B=0   C=299 Bx=299    sBx=-130772 raw=0x004AC00B ; R0, K[43]='set_emitter_stage_size'
+0394 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0395 [line None] LOADK      A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100C1 ; 1.0
+0396 [line None] LOADK      A=4   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0101 ; 10.0
+0397 [line None] LOADK      A=5   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0141 ; 10.0
+0398 [line None] CALL       A=0   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300401C ; func=R0 args=6 rets=1
+0399 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0400 [line None] SELF       A=0   B=0   C=301 Bx=301    sBx=-130770 raw=0x004B400B ; R0, K[45]='set_emitter_stage_rotation_speed'
+0401 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0402 [line None] LOADK      A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100C1 ; 1.0
+0403 [line None] LOADK      A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050101 ; 0.0
+0404 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0405 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0406 [line None] SELF       A=0   B=0   C=302 Bx=302    sBx=-130769 raw=0x004B800B ; R0, K[46]='set_emitter_stage_colour'
+0407 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0408 [line None] LOADK      A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100C1 ; 1.0
+0409 [line None] LOADK      A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050101 ; 0.0
+0410 [line None] LOADK      A=5   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030141 ; 255.0
+0411 [line None] LOADK      A=6   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030181 ; 255.0
+0412 [line None] LOADK      A=7   B=0   C=12  Bx=12     sBx=-131059 raw=0x000301C1 ; 255.0
+0413 [line None] CALL       A=0   B=8   C=1   Bx=4097   sBx=-126974 raw=0x0400401C ; func=R0 args=8 rets=1
+0414 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0415 [line None] SELF       A=0   B=0   C=294 Bx=294    sBx=-130777 raw=0x0049800B ; R0, K[38]='set_emitter_stage_name'
+0416 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0417 [line None] LOADK      A=3   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C0C1 ; 2.0
+0418 [line None] LOADK      A=4   B=0   C=56  Bx=56     sBx=-131015 raw=0x000E0101 ; 'Stage B'
+0419 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0420 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0421 [line None] SELF       A=0   B=0   C=296 Bx=296    sBx=-130775 raw=0x004A000B ; R0, K[40]='set_emitter_stage_duration'
+0422 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0423 [line None] LOADK      A=3   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C0C1 ; 2.0
+0424 [line None] LOADK      A=4   B=0   C=48  Bx=48     sBx=-131023 raw=0x000C0101 ; 0.4
+0425 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0426 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0427 [line None] SELF       A=0   B=0   C=298 Bx=298    sBx=-130773 raw=0x004A800B ; R0, K[42]='set_emitter_stage_acceleration'
+0428 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0429 [line None] LOADK      A=3   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C0C1 ; 2.0
+0430 [line None] LOADK      A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050101 ; 0.0
+0431 [line None] LOADK      A=5   B=0   C=18  Bx=18     sBx=-131053 raw=0x00048141 ; -50.0
+0432 [line None] CALL       A=0   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300401C ; func=R0 args=6 rets=1
+0433 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0434 [line None] SELF       A=0   B=0   C=299 Bx=299    sBx=-130772 raw=0x004AC00B ; R0, K[43]='set_emitter_stage_size'
+0435 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0436 [line None] LOADK      A=3   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C0C1 ; 2.0
+0437 [line None] LOADK      A=4   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0101 ; 10.0
+0438 [line None] LOADK      A=5   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0141 ; 10.0
+0439 [line None] CALL       A=0   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300401C ; func=R0 args=6 rets=1
+0440 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0441 [line None] SELF       A=0   B=0   C=301 Bx=301    sBx=-130770 raw=0x004B400B ; R0, K[45]='set_emitter_stage_rotation_speed'
+0442 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0443 [line None] LOADK      A=3   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C0C1 ; 2.0
+0444 [line None] LOADK      A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050101 ; 0.0
+0445 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0446 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0447 [line None] SELF       A=0   B=0   C=302 Bx=302    sBx=-130769 raw=0x004B800B ; R0, K[46]='set_emitter_stage_colour'
+0448 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0449 [line None] LOADK      A=3   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C0C1 ; 2.0
+0450 [line None] LOADK      A=4   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030101 ; 255.0
+0451 [line None] LOADK      A=5   B=0   C=14  Bx=14     sBx=-131057 raw=0x00038141 ; 100.0
+0452 [line None] LOADK      A=6   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030181 ; 255.0
+0453 [line None] LOADK      A=7   B=0   C=14  Bx=14     sBx=-131057 raw=0x000381C1 ; 100.0
+0454 [line None] CALL       A=0   B=8   C=1   Bx=4097   sBx=-126974 raw=0x0400401C ; func=R0 args=8 rets=1
+0455 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0456 [line None] SELF       A=0   B=0   C=294 Bx=294    sBx=-130777 raw=0x0049800B ; R0, K[38]='set_emitter_stage_name'
+0457 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0458 [line None] LOADK      A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C1 ; 3.0
+0459 [line None] LOADK      A=4   B=0   C=57  Bx=57     sBx=-131014 raw=0x000E4101 ; 'Stage C'
+0460 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0461 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0462 [line None] SELF       A=0   B=0   C=296 Bx=296    sBx=-130775 raw=0x004A000B ; R0, K[40]='set_emitter_stage_duration'
+0463 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0464 [line None] LOADK      A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C1 ; 3.0
+0465 [line None] LOADK      A=4   B=0   C=41  Bx=41     sBx=-131030 raw=0x000A4101 ; 0.2
+0466 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0467 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0468 [line None] SELF       A=0   B=0   C=298 Bx=298    sBx=-130773 raw=0x004A800B ; R0, K[42]='set_emitter_stage_acceleration'
+0469 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0470 [line None] LOADK      A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C1 ; 3.0
+0471 [line None] LOADK      A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050101 ; 0.0
+0472 [line None] LOADK      A=5   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050141 ; 0.0
+0473 [line None] CALL       A=0   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300401C ; func=R0 args=6 rets=1
+0474 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0475 [line None] SELF       A=0   B=0   C=299 Bx=299    sBx=-130772 raw=0x004AC00B ; R0, K[43]='set_emitter_stage_size'
+0476 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0477 [line None] LOADK      A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C1 ; 3.0
+0478 [line None] LOADK      A=4   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0101 ; 10.0
+0479 [line None] LOADK      A=5   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0141 ; 10.0
+0480 [line None] CALL       A=0   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300401C ; func=R0 args=6 rets=1
+0481 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0482 [line None] SELF       A=0   B=0   C=301 Bx=301    sBx=-130770 raw=0x004B400B ; R0, K[45]='set_emitter_stage_rotation_speed'
+0483 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0484 [line None] LOADK      A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C1 ; 3.0
+0485 [line None] LOADK      A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050101 ; 0.0
+0486 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0487 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0488 [line None] SELF       A=0   B=0   C=302 Bx=302    sBx=-130769 raw=0x004B800B ; R0, K[46]='set_emitter_stage_colour'
+0489 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0490 [line None] LOADK      A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C1 ; 3.0
+0491 [line None] LOADK      A=4   B=0   C=14  Bx=14     sBx=-131057 raw=0x00038101 ; 100.0
+0492 [line None] LOADK      A=5   B=0   C=50  Bx=50     sBx=-131021 raw=0x000C8141 ; 64.0
+0493 [line None] LOADK      A=6   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030181 ; 255.0
+0494 [line None] LOADK      A=7   B=0   C=50  Bx=50     sBx=-131021 raw=0x000C81C1 ; 64.0
+0495 [line None] CALL       A=0   B=8   C=1   Bx=4097   sBx=-126974 raw=0x0400401C ; func=R0 args=8 rets=1
+0496 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0497 [line None] SELF       A=0   B=0   C=294 Bx=294    sBx=-130777 raw=0x0049800B ; R0, K[38]='set_emitter_stage_name'
+0498 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0499 [line None] LOADK      A=3   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC0C1 ; 4.0
+0500 [line None] LOADK      A=4   B=0   C=52  Bx=52     sBx=-131019 raw=0x000D0101 ; 'Final Stage'
+0501 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0502 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0503 [line None] SELF       A=0   B=0   C=296 Bx=296    sBx=-130775 raw=0x004A000B ; R0, K[40]='set_emitter_stage_duration'
+0504 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0505 [line None] LOADK      A=3   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC0C1 ; 4.0
+0506 [line None] LOADK      A=4   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010101 ; 1.0
+0507 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0508 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0509 [line None] SELF       A=0   B=0   C=298 Bx=298    sBx=-130773 raw=0x004A800B ; R0, K[42]='set_emitter_stage_acceleration'
+0510 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0511 [line None] LOADK      A=3   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC0C1 ; 4.0
+0512 [line None] LOADK      A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050101 ; 0.0
+0513 [line None] LOADK      A=5   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050141 ; 0.0
+0514 [line None] CALL       A=0   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300401C ; func=R0 args=6 rets=1
+0515 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0516 [line None] SELF       A=0   B=0   C=299 Bx=299    sBx=-130772 raw=0x004AC00B ; R0, K[43]='set_emitter_stage_size'
+0517 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0518 [line None] LOADK      A=3   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC0C1 ; 4.0
+0519 [line None] LOADK      A=4   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0101 ; 10.0
+0520 [line None] LOADK      A=5   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0141 ; 10.0
+0521 [line None] CALL       A=0   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300401C ; func=R0 args=6 rets=1
+0522 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0523 [line None] SELF       A=0   B=0   C=301 Bx=301    sBx=-130770 raw=0x004B400B ; R0, K[45]='set_emitter_stage_rotation_speed'
+0524 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0525 [line None] LOADK      A=3   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC0C1 ; 4.0
+0526 [line None] LOADK      A=4   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010101 ; 1.0
+0527 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0528 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0529 [line None] SELF       A=0   B=0   C=302 Bx=302    sBx=-130769 raw=0x004B800B ; R0, K[46]='set_emitter_stage_colour'
+0530 [line None] LOADK      A=2   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C081 ; 2.0
+0531 [line None] LOADK      A=3   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC0C1 ; 4.0
+0532 [line None] LOADK      A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050101 ; 0.0
+0533 [line None] LOADK      A=5   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030141 ; 255.0
+0534 [line None] LOADK      A=6   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030181 ; 255.0
+0535 [line None] LOADK      A=7   B=0   C=12  Bx=12     sBx=-131059 raw=0x000301C1 ; 255.0
+0536 [line None] CALL       A=0   B=8   C=1   Bx=4097   sBx=-126974 raw=0x0400401C ; func=R0 args=8 rets=1
+0537 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0538 [line None] SELF       A=0   B=0   C=261 Bx=261    sBx=-130810 raw=0x0041400B ; R0, K[5]='set_emitter_name'
+0539 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0540 [line None] LOADK      A=3   B=0   C=58  Bx=58     sBx=-131013 raw=0x000E80C1 ; 'EmitterNr3'
+0541 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0542 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0543 [line None] SELF       A=0   B=0   C=263 Bx=263    sBx=-130808 raw=0x0041C00B ; R0, K[7]='set_emitter_image'
+0544 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0545 [line None] LOADK      A=3   B=0   C=54  Bx=54     sBx=-131017 raw=0x000D80C1 ; '\\Art_Assets\\Frontend\\starpart2'
+0546 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0547 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0548 [line None] SELF       A=0   B=0   C=265 Bx=265    sBx=-130806 raw=0x0042400B ; R0, K[9]='set_emitter_number_of_stages'
+0549 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0550 [line None] LOADK      A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C1 ; 3.0
+0551 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0552 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0553 [line None] SELF       A=0   B=0   C=266 Bx=266    sBx=-130805 raw=0x0042800B ; R0, K[10]='set_emitter_global_space'
+0554 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0555 [line None] LOADBOOL   A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C2 ; set R3=False skip_next=0
+0556 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0557 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0558 [line None] SELF       A=0   B=0   C=267 Bx=267    sBx=-130804 raw=0x0042C00B ; R0, K[11]='set_emitter_debug_colour'
+0559 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0560 [line None] LOADK      A=3   B=0   C=12  Bx=12     sBx=-131059 raw=0x000300C1 ; 255.0
+0561 [line None] LOADK      A=4   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030101 ; 255.0
+0562 [line None] LOADK      A=5   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030141 ; 255.0
+0563 [line None] LOADK      A=6   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030181 ; 255.0
+0564 [line None] CALL       A=0   B=7   C=1   Bx=3585   sBx=-127486 raw=0x0380401C ; func=R0 args=7 rets=1
+0565 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0566 [line None] SELF       A=0   B=0   C=269 Bx=269    sBx=-130802 raw=0x0043400B ; R0, K[13]='set_emitter_size'
+0567 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0568 [line None] LOADK      A=3   B=0   C=15  Bx=15     sBx=-131056 raw=0x0003C0C1 ; 200.0
+0569 [line None] LOADK      A=4   B=0   C=59  Bx=59     sBx=-131012 raw=0x000EC101 ; 300.0
+0570 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0571 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0572 [line None] SELF       A=0   B=0   C=272 Bx=272    sBx=-130799 raw=0x0044000B ; R0, K[16]='set_emitter_position'
+0573 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0574 [line None] LOADK      A=3   B=0   C=20  Bx=20     sBx=-131051 raw=0x000500C1 ; 0.0
+0575 [line None] LOADK      A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050101 ; 0.0
+0576 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0577 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0578 [line None] SELF       A=0   B=0   C=275 Bx=275    sBx=-130796 raw=0x0044C00B ; R0, K[19]='set_emitter_blend_mode'
+0579 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0580 [line None] LOADK      A=3   B=0   C=20  Bx=20     sBx=-131051 raw=0x000500C1 ; 0.0
+0581 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0582 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0583 [line None] SELF       A=0   B=0   C=277 Bx=277    sBx=-130794 raw=0x0045400B ; R0, K[21]='set_emitter_emission_speed'
+0584 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0585 [line None] LOADK      A=3   B=0   C=22  Bx=22     sBx=-131049 raw=0x000580C1 ; 50.0
+0586 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0587 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0588 [line None] SELF       A=0   B=0   C=279 Bx=279    sBx=-130792 raw=0x0045C00B ; R0, K[23]='set_emitter_emission_speed_spread'
+0589 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0590 [line None] LOADK      A=3   B=0   C=20  Bx=20     sBx=-131051 raw=0x000500C1 ; 0.0
+0591 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0592 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0593 [line None] SELF       A=0   B=0   C=280 Bx=280    sBx=-130791 raw=0x0046000B ; R0, K[24]='set_emitter_emission_rate'
+0594 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0595 [line None] LOADK      A=3   B=0   C=25  Bx=25     sBx=-131046 raw=0x000640C1 ; 175.0
+0596 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0597 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0598 [line None] SELF       A=0   B=0   C=282 Bx=282    sBx=-130789 raw=0x0046800B ; R0, K[26]='set_emitter_emission_angle'
+0599 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0600 [line None] LOADK      A=3   B=0   C=27  Bx=27     sBx=-131044 raw=0x0006C0C1 ; -90.0
+0601 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0602 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0603 [line None] SELF       A=0   B=0   C=284 Bx=284    sBx=-130787 raw=0x0047000B ; R0, K[28]='set_emitter_emission_angle_spread'
+0604 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0605 [line None] LOADK      A=3   B=0   C=29  Bx=29     sBx=-131042 raw=0x000740C1 ; 180.0
+0606 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0607 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0608 [line None] SELF       A=0   B=0   C=286 Bx=286    sBx=-130785 raw=0x0047800B ; R0, K[30]='set_emitter_particle_size_variation'
+0609 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0610 [line None] LOADK      A=3   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C0C1 ; 2.0
+0611 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0612 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0613 [line None] SELF       A=0   B=0   C=288 Bx=288    sBx=-130783 raw=0x0048000B ; R0, K[32]='set_emitter_particle_size_factor'
+0614 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0615 [line None] LOADK      A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100C1 ; 1.0
+0616 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0617 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0618 [line None] SELF       A=0   B=0   C=289 Bx=289    sBx=-130782 raw=0x0048400B ; R0, K[33]='set_emitter_particle_rotation'
+0619 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0620 [line None] LOADK      A=3   B=0   C=20  Bx=20     sBx=-131051 raw=0x000500C1 ; 0.0
+0621 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0622 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0623 [line None] SELF       A=0   B=0   C=290 Bx=290    sBx=-130781 raw=0x0048800B ; R0, K[34]='set_emitter_particle_rotation_spread'
+0624 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0625 [line None] LOADK      A=3   B=0   C=35  Bx=35     sBx=-131036 raw=0x0008C0C1 ; 360.0
+0626 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0627 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0628 [line None] SELF       A=0   B=0   C=292 Bx=292    sBx=-130779 raw=0x0049000B ; R0, K[36]='set_emitter_particle_rotation_speed_spread'
+0629 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0630 [line None] LOADK      A=3   B=0   C=20  Bx=20     sBx=-131051 raw=0x000500C1 ; 0.0
+0631 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0632 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0633 [line None] SELF       A=0   B=0   C=293 Bx=293    sBx=-130778 raw=0x0049400B ; R0, K[37]='set_emitter_particle_rotation_speed_factor'
+0634 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0635 [line None] LOADK      A=3   B=0   C=20  Bx=20     sBx=-131051 raw=0x000500C1 ; 0.0
+0636 [line None] CALL       A=0   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200401C ; func=R0 args=4 rets=1
+0637 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0638 [line None] SELF       A=0   B=0   C=294 Bx=294    sBx=-130777 raw=0x0049800B ; R0, K[38]='set_emitter_stage_name'
+0639 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0640 [line None] LOADK      A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100C1 ; 1.0
+0641 [line None] LOADK      A=4   B=0   C=60  Bx=60     sBx=-131011 raw=0x000F0101 ; 'Stage I'
+0642 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0643 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0644 [line None] SELF       A=0   B=0   C=296 Bx=296    sBx=-130775 raw=0x004A000B ; R0, K[40]='set_emitter_stage_duration'
+0645 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0646 [line None] LOADK      A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100C1 ; 1.0
+0647 [line None] LOADK      A=4   B=0   C=41  Bx=41     sBx=-131030 raw=0x000A4101 ; 0.2
+0648 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0649 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0650 [line None] SELF       A=0   B=0   C=298 Bx=298    sBx=-130773 raw=0x004A800B ; R0, K[42]='set_emitter_stage_acceleration'
+0651 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0652 [line None] LOADK      A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100C1 ; 1.0
+0653 [line None] LOADK      A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050101 ; 0.0
+0654 [line None] LOADK      A=5   B=0   C=17  Bx=17     sBx=-131054 raw=0x00044141 ; -100.0
+0655 [line None] CALL       A=0   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300401C ; func=R0 args=6 rets=1
+0656 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0657 [line None] SELF       A=0   B=0   C=299 Bx=299    sBx=-130772 raw=0x004AC00B ; R0, K[43]='set_emitter_stage_size'
+0658 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0659 [line None] LOADK      A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100C1 ; 1.0
+0660 [line None] LOADK      A=4   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0101 ; 10.0
+0661 [line None] LOADK      A=5   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0141 ; 10.0
+0662 [line None] CALL       A=0   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300401C ; func=R0 args=6 rets=1
+0663 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0664 [line None] SELF       A=0   B=0   C=301 Bx=301    sBx=-130770 raw=0x004B400B ; R0, K[45]='set_emitter_stage_rotation_speed'
+0665 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0666 [line None] LOADK      A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100C1 ; 1.0
+0667 [line None] LOADK      A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050101 ; 0.0
+0668 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0669 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0670 [line None] SELF       A=0   B=0   C=302 Bx=302    sBx=-130769 raw=0x004B800B ; R0, K[46]='set_emitter_stage_colour'
+0671 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0672 [line None] LOADK      A=3   B=0   C=4   Bx=4      sBx=-131067 raw=0x000100C1 ; 1.0
+0673 [line None] LOADK      A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050101 ; 0.0
+0674 [line None] LOADK      A=5   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030141 ; 255.0
+0675 [line None] LOADK      A=6   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030181 ; 255.0
+0676 [line None] LOADK      A=7   B=0   C=12  Bx=12     sBx=-131059 raw=0x000301C1 ; 255.0
+0677 [line None] CALL       A=0   B=8   C=1   Bx=4097   sBx=-126974 raw=0x0400401C ; func=R0 args=8 rets=1
+0678 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0679 [line None] SELF       A=0   B=0   C=294 Bx=294    sBx=-130777 raw=0x0049800B ; R0, K[38]='set_emitter_stage_name'
+0680 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0681 [line None] LOADK      A=3   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C0C1 ; 2.0
+0682 [line None] LOADK      A=4   B=0   C=61  Bx=61     sBx=-131010 raw=0x000F4101 ; 'Stage II'
+0683 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0684 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0685 [line None] SELF       A=0   B=0   C=296 Bx=296    sBx=-130775 raw=0x004A000B ; R0, K[40]='set_emitter_stage_duration'
+0686 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0687 [line None] LOADK      A=3   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C0C1 ; 2.0
+0688 [line None] LOADK      A=4   B=0   C=48  Bx=48     sBx=-131023 raw=0x000C0101 ; 0.4
+0689 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0690 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0691 [line None] SELF       A=0   B=0   C=298 Bx=298    sBx=-130773 raw=0x004A800B ; R0, K[42]='set_emitter_stage_acceleration'
+0692 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0693 [line None] LOADK      A=3   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C0C1 ; 2.0
+0694 [line None] LOADK      A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050101 ; 0.0
+0695 [line None] LOADK      A=5   B=0   C=18  Bx=18     sBx=-131053 raw=0x00048141 ; -50.0
+0696 [line None] CALL       A=0   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300401C ; func=R0 args=6 rets=1
+0697 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0698 [line None] SELF       A=0   B=0   C=299 Bx=299    sBx=-130772 raw=0x004AC00B ; R0, K[43]='set_emitter_stage_size'
+0699 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0700 [line None] LOADK      A=3   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C0C1 ; 2.0
+0701 [line None] LOADK      A=4   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0101 ; 10.0
+0702 [line None] LOADK      A=5   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0141 ; 10.0
+0703 [line None] CALL       A=0   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300401C ; func=R0 args=6 rets=1
+0704 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0705 [line None] SELF       A=0   B=0   C=301 Bx=301    sBx=-130770 raw=0x004B400B ; R0, K[45]='set_emitter_stage_rotation_speed'
+0706 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0707 [line None] LOADK      A=3   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C0C1 ; 2.0
+0708 [line None] LOADK      A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050101 ; 0.0
+0709 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0710 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0711 [line None] SELF       A=0   B=0   C=302 Bx=302    sBx=-130769 raw=0x004B800B ; R0, K[46]='set_emitter_stage_colour'
+0712 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0713 [line None] LOADK      A=3   B=0   C=31  Bx=31     sBx=-131040 raw=0x0007C0C1 ; 2.0
+0714 [line None] LOADK      A=4   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030101 ; 255.0
+0715 [line None] LOADK      A=5   B=0   C=14  Bx=14     sBx=-131057 raw=0x00038141 ; 100.0
+0716 [line None] LOADK      A=6   B=0   C=62  Bx=62     sBx=-131009 raw=0x000F8181 ; 128.0
+0717 [line None] LOADK      A=7   B=0   C=12  Bx=12     sBx=-131059 raw=0x000301C1 ; 255.0
+0718 [line None] CALL       A=0   B=8   C=1   Bx=4097   sBx=-126974 raw=0x0400401C ; func=R0 args=8 rets=1
+0719 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0720 [line None] SELF       A=0   B=0   C=294 Bx=294    sBx=-130777 raw=0x0049800B ; R0, K[38]='set_emitter_stage_name'
+0721 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0722 [line None] LOADK      A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C1 ; 3.0
+0723 [line None] LOADK      A=4   B=0   C=63  Bx=63     sBx=-131008 raw=0x000FC101 ; 'Stage III'
+0724 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0725 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0726 [line None] SELF       A=0   B=0   C=296 Bx=296    sBx=-130775 raw=0x004A000B ; R0, K[40]='set_emitter_stage_duration'
+0727 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0728 [line None] LOADK      A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C1 ; 3.0
+0729 [line None] LOADK      A=4   B=0   C=41  Bx=41     sBx=-131030 raw=0x000A4101 ; 0.2
+0730 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0731 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0732 [line None] SELF       A=0   B=0   C=298 Bx=298    sBx=-130773 raw=0x004A800B ; R0, K[42]='set_emitter_stage_acceleration'
+0733 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0734 [line None] LOADK      A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C1 ; 3.0
+0735 [line None] LOADK      A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050101 ; 0.0
+0736 [line None] LOADK      A=5   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050141 ; 0.0
+0737 [line None] CALL       A=0   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300401C ; func=R0 args=6 rets=1
+0738 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0739 [line None] SELF       A=0   B=0   C=299 Bx=299    sBx=-130772 raw=0x004AC00B ; R0, K[43]='set_emitter_stage_size'
+0740 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0741 [line None] LOADK      A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C1 ; 3.0
+0742 [line None] LOADK      A=4   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0101 ; 10.0
+0743 [line None] LOADK      A=5   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0141 ; 10.0
+0744 [line None] CALL       A=0   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300401C ; func=R0 args=6 rets=1
+0745 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0746 [line None] SELF       A=0   B=0   C=301 Bx=301    sBx=-130770 raw=0x004B400B ; R0, K[45]='set_emitter_stage_rotation_speed'
+0747 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0748 [line None] LOADK      A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C1 ; 3.0
+0749 [line None] LOADK      A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050101 ; 0.0
+0750 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0751 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0752 [line None] SELF       A=0   B=0   C=302 Bx=302    sBx=-130769 raw=0x004B800B ; R0, K[46]='set_emitter_stage_colour'
+0753 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0754 [line None] LOADK      A=3   B=0   C=2   Bx=2      sBx=-131069 raw=0x000080C1 ; 3.0
+0755 [line None] LOADK      A=4   B=0   C=14  Bx=14     sBx=-131057 raw=0x00038101 ; 100.0
+0756 [line None] LOADK      A=5   B=0   C=50  Bx=50     sBx=-131021 raw=0x000C8141 ; 64.0
+0757 [line None] LOADK      A=6   B=0   C=14  Bx=14     sBx=-131057 raw=0x00038181 ; 100.0
+0758 [line None] LOADK      A=7   B=0   C=12  Bx=12     sBx=-131059 raw=0x000301C1 ; 255.0
+0759 [line None] CALL       A=0   B=8   C=1   Bx=4097   sBx=-126974 raw=0x0400401C ; func=R0 args=8 rets=1
+0760 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0761 [line None] SELF       A=0   B=0   C=294 Bx=294    sBx=-130777 raw=0x0049800B ; R0, K[38]='set_emitter_stage_name'
+0762 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0763 [line None] LOADK      A=3   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC0C1 ; 4.0
+0764 [line None] LOADK      A=4   B=0   C=52  Bx=52     sBx=-131019 raw=0x000D0101 ; 'Final Stage'
+0765 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0766 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0767 [line None] SELF       A=0   B=0   C=296 Bx=296    sBx=-130775 raw=0x004A000B ; R0, K[40]='set_emitter_stage_duration'
+0768 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0769 [line None] LOADK      A=3   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC0C1 ; 4.0
+0770 [line None] LOADK      A=4   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010101 ; 1.0
+0771 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0772 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0773 [line None] SELF       A=0   B=0   C=298 Bx=298    sBx=-130773 raw=0x004A800B ; R0, K[42]='set_emitter_stage_acceleration'
+0774 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0775 [line None] LOADK      A=3   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC0C1 ; 4.0
+0776 [line None] LOADK      A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050101 ; 0.0
+0777 [line None] LOADK      A=5   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050141 ; 0.0
+0778 [line None] CALL       A=0   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300401C ; func=R0 args=6 rets=1
+0779 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0780 [line None] SELF       A=0   B=0   C=299 Bx=299    sBx=-130772 raw=0x004AC00B ; R0, K[43]='set_emitter_stage_size'
+0781 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0782 [line None] LOADK      A=3   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC0C1 ; 4.0
+0783 [line None] LOADK      A=4   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0101 ; 10.0
+0784 [line None] LOADK      A=5   B=0   C=44  Bx=44     sBx=-131027 raw=0x000B0141 ; 10.0
+0785 [line None] CALL       A=0   B=6   C=1   Bx=3073   sBx=-127998 raw=0x0300401C ; func=R0 args=6 rets=1
+0786 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0787 [line None] SELF       A=0   B=0   C=301 Bx=301    sBx=-130770 raw=0x004B400B ; R0, K[45]='set_emitter_stage_rotation_speed'
+0788 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0789 [line None] LOADK      A=3   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC0C1 ; 4.0
+0790 [line None] LOADK      A=4   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010101 ; 1.0
+0791 [line None] CALL       A=0   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280401C ; func=R0 args=5 rets=1
+0792 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'pms'
+0793 [line None] SELF       A=0   B=0   C=302 Bx=302    sBx=-130769 raw=0x004B800B ; R0, K[46]='set_emitter_stage_colour'
+0794 [line None] LOADK      A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008081 ; 3.0
+0795 [line None] LOADK      A=3   B=0   C=51  Bx=51     sBx=-131020 raw=0x000CC0C1 ; 4.0
+0796 [line None] LOADK      A=4   B=0   C=20  Bx=20     sBx=-131051 raw=0x00050101 ; 0.0
+0797 [line None] LOADK      A=5   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030141 ; 255.0
+0798 [line None] LOADK      A=6   B=0   C=12  Bx=12     sBx=-131059 raw=0x00030181 ; 255.0
+0799 [line None] LOADK      A=7   B=0   C=12  Bx=12     sBx=-131059 raw=0x000301C1 ; 255.0
+0800 [line None] CALL       A=0   B=8   C=1   Bx=4097   sBx=-126974 raw=0x0400401C ; func=R0 args=8 rets=1
+0801 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0

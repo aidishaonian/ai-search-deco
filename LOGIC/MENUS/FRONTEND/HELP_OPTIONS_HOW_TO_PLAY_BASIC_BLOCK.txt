@@ -1,0 +1,361 @@
+; file=LOGIC/MENUS/FRONTEND/HELP_OPTIONS_HOW_TO_PLAY_BASIC_BLOCK.LOL
+; lua_signature=\x1bLua
+; version=0x51
+; format=0x5F
+; endianness=little
+; int_size=4
+; size_t_size=4
+; instruction_size=4
+; number_size=8
+; integral_flag=0
+
+; ============================================================
+; PROTO LOGIC/MENUS/FRONTEND/HELP_OPTIONS_HOW_TO_PLAY_BASIC_BLOCK.LOL
+; source=None
+; linedefined=0 lastlinedefined=0
+; numparams=0 is_vararg=2 nups=0 maxstack=3
+; code=12 consts=6 protos=2 lineinfo=0 locvars=0 upvalues=0
+; constants:
+;   K[0] = 'module'
+;   K[1] = 'lube'
+;   K[2] = 'menu_logic'
+;   K[3] = 'on_message'
+;   K[4] = -360.0
+;   K[5] = 'on_push'
+; instructions:
+0001 [line None] GETGLOBAL  A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000005 ; 'module'
+0002 [line None] VARARG     A=1   B=2   C=0   Bx=1024   sBx=-130047 raw=0x01000065 ; A=1 B=2 C=0
+0003 [line None] GETGLOBAL  A=2   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004085 ; 'lube'
+0004 [line None] GETTABLE   A=2   B=2   C=258 Bx=1282   sBx=-129789 raw=0x01408086 ; R2, K[2]='menu_logic'
+0005 [line None] CALL       A=0   B=3   C=1   Bx=1537   sBx=-129534 raw=0x0180401C ; func=R0 args=3 rets=1
+0006 [line None] CLOSURE    A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000024 ; proto[0]
+0007 [line None] SETGLOBAL  A=0   B=0   C=3   Bx=3      sBx=-131068 raw=0x0000C007 ; 'on_message'
+0008 [line None] LOADK      A=0   B=0   C=4   Bx=4      sBx=-131067 raw=0x00010001 ; -360.0
+0009 [line None] CLOSURE    A=1   B=0   C=1   Bx=1      sBx=-131070 raw=0x00004064 ; proto[1]
+0010 [line None] MOVE       A=0   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000000 ; A=0 B=0 C=0
+0011 [line None] SETGLOBAL  A=1   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014047 ; 'on_push'
+0012 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/FRONTEND/HELP_OPTIONS_HOW_TO_PLAY_BASIC_BLOCK.LOL.0
+  ; source=None
+  ; linedefined=3 lastlinedefined=13
+  ; numparams=3 is_vararg=0 nups=0 maxstack=5
+  ; code=20 consts=8 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'message'
+  ;   K[1] = 'disable'
+  ;   K[2] = 'hide'
+  ;   K[3] = 'enable'
+  ;   K[4] = 'show'
+  ;   K[5] = 'get_size'
+  ;   K[6] = 1000.0
+  ;   K[7] = 600.0
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'message'
+  0002 [line None] GETTABLE   A=3   B=3   C=257 Bx=1793   sBx=-129278 raw=0x01C040C6 ; R3, K[1]='disable'
+  0003 [line None] EQ         A=0   B=1   C=3   Bx=515    sBx=-130556 raw=0x0080C017 ; R1, R3
+  0004 [line None] JMP        A=0   B=256 C=1   Bx=131073 sBx=2       raw=0x80004016 ; target=7
+  0005 [line None] SELF       A=3   B=0   C=258 Bx=258    sBx=-130813 raw=0x004080CB ; R0, K[2]='hide'
+  0006 [line None] CALL       A=3   B=2   C=1   Bx=1025   sBx=-130046 raw=0x010040DC ; func=R3 args=2 rets=1
+  0007 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'message'
+  0008 [line None] GETTABLE   A=3   B=3   C=259 Bx=1795   sBx=-129276 raw=0x01C0C0C6 ; R3, K[3]='enable'
+  0009 [line None] EQ         A=0   B=1   C=3   Bx=515    sBx=-130556 raw=0x0080C017 ; R1, R3
+  0010 [line None] JMP        A=0   B=256 C=1   Bx=131073 sBx=2       raw=0x80004016 ; target=13
+  0011 [line None] SELF       A=3   B=0   C=260 Bx=260    sBx=-130811 raw=0x004100CB ; R0, K[4]='show'
+  0012 [line None] CALL       A=3   B=2   C=1   Bx=1025   sBx=-130046 raw=0x010040DC ; func=R3 args=2 rets=1
+  0013 [line None] GETGLOBAL  A=3   B=0   C=0   Bx=0      sBx=-131071 raw=0x000000C5 ; 'message'
+  0014 [line None] GETTABLE   A=3   B=3   C=261 Bx=1797   sBx=-129274 raw=0x01C140C6 ; R3, K[5]='get_size'
+  0015 [line None] EQ         A=0   B=1   C=3   Bx=515    sBx=-130556 raw=0x0080C017 ; R1, R3
+  0016 [line None] JMP        A=0   B=256 C=2   Bx=131074 sBx=3       raw=0x80008016 ; target=20
+  0017 [line None] LOADK      A=3   B=0   C=6   Bx=6      sBx=-131065 raw=0x000180C1 ; 1000.0
+  0018 [line None] LOADK      A=4   B=0   C=7   Bx=7      sBx=-131064 raw=0x0001C101 ; 600.0
+  0019 [line None] RETURN     A=3   B=3   C=0   Bx=1536   sBx=-129535 raw=0x018000DE ; A=3 B=3 C=0
+  0020 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
+
+  ; ============================================================
+  ; PROTO LOGIC/MENUS/FRONTEND/HELP_OPTIONS_HOW_TO_PLAY_BASIC_BLOCK.LOL.1
+  ; source=None
+  ; linedefined=17 lastlinedefined=64
+  ; numparams=1 is_vararg=0 nups=1 maxstack=7
+  ; code=246 consts=32 protos=0 lineinfo=0 locvars=0 upvalues=0
+  ; constants:
+  ;   K[0] = 'ui'
+  ;   K[1] = 'get_current_language'
+  ;   K[2] = 'languageDefines'
+  ;   K[3] = 'BZ_LANGUAGE_FR'
+  ;   K[4] = 'send_item_message'
+  ;   K[5] = 306.0
+  ;   K[6] = 'message'
+  ;   K[7] = 'set_values'
+  ;   K[8] = 'w'
+  ;   K[9] = 700.0
+  ;   K[10] = 'h'
+  ;   K[11] = 100.0
+  ;   K[12] = 'get_item_by_id'
+  ;   K[13] = 304.0
+  ;   K[14] = 'set_position'
+  ;   K[15] = 80.0
+  ;   K[16] = 305.0
+  ;   K[17] = 150.0
+  ;   K[18] = 250.0
+  ;   K[19] = 'BZ_LANGUAGE_ES'
+  ;   K[20] = 'BZ_LANGUAGE_DE'
+  ;   K[21] = 50.0
+  ;   K[22] = 135.0
+  ;   K[23] = 'BZ_LANGUAGE_JA'
+  ;   K[24] = 90.0
+  ;   K[25] = 175.0
+  ;   K[26] = 270.0
+  ;   K[27] = 'BZ_LANGUAGE_KO'
+  ;   K[28] = 'BZ_LANGUAGE_RU'
+  ;   K[29] = 'BZ_LANGUAGE_PT_BR'
+  ;   K[30] = 165.0
+  ;   K[31] = 'BZ_LANGUAGE_IT'
+  ; instructions:
+  0001 [line None] GETGLOBAL  A=1   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000045 ; 'ui'
+  0002 [line None] SELF       A=1   B=1   C=257 Bx=769    sBx=-130302 raw=0x00C0404B ; R1, K[1]='get_current_language'
+  0003 [line None] CALL       A=1   B=2   C=2   Bx=1026   sBx=-130045 raw=0x0100805C ; func=R1 args=2 rets=2
+  0004 [line None] GETGLOBAL  A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008085 ; 'languageDefines'
+  0005 [line None] GETTABLE   A=2   B=2   C=259 Bx=1283   sBx=-129788 raw=0x0140C086 ; R2, K[3]='BZ_LANGUAGE_FR'
+  0006 [line None] EQ         A=0   B=1   C=2   Bx=514    sBx=-130557 raw=0x00808017 ; R1, R2
+  0007 [line None] JMP        A=0   B=256 C=29  Bx=131101 sBx=30      raw=0x80074016 ; target=38
+  0008 [line None] SELF       A=2   B=0   C=260 Bx=260    sBx=-130811 raw=0x0041008B ; R0, K[4]='send_item_message'
+  0009 [line None] LOADK      A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014101 ; 306.0
+  0010 [line None] GETGLOBAL  A=5   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018145 ; 'message'
+  0011 [line None] GETTABLE   A=5   B=5   C=263 Bx=2823   sBx=-128248 raw=0x02C1C146 ; R5, K[7]='set_values'
+  0012 [line None] NEWTABLE   A=6   B=0   C=2   Bx=2      sBx=-131069 raw=0x0000818A
+  0013 [line None] SETTABLE   A=6   B=264 C=265 Bx=135433 sBx=4362    raw=0x84424189 ; K[8]='w', K[9]=700.0
+  0014 [line None] SETTABLE   A=6   B=266 C=267 Bx=136459 sBx=5388    raw=0x8542C189 ; K[10]='h', K[11]=100.0
+  0015 [line None] CALL       A=2   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280409C ; func=R2 args=5 rets=1
+  0016 [line None] SELF       A=2   B=0   C=268 Bx=268    sBx=-130803 raw=0x0043008B ; R0, K[12]='get_item_by_id'
+  0017 [line None] LOADK      A=4   B=0   C=13  Bx=13     sBx=-131058 raw=0x00034101 ; 304.0
+  0018 [line None] CALL       A=2   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180809C ; func=R2 args=3 rets=2
+  0019 [line None] SELF       A=2   B=2   C=270 Bx=1294   sBx=-129777 raw=0x0143808B ; R2, K[14]='set_position'
+  0020 [line None] GETUPVAL   A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000104 ; A=4 B=0 C=0
+  0021 [line None] LOADK      A=5   B=0   C=15  Bx=15     sBx=-131056 raw=0x0003C141 ; 80.0
+  0022 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0023 [line None] SELF       A=2   B=0   C=268 Bx=268    sBx=-130803 raw=0x0043008B ; R0, K[12]='get_item_by_id'
+  0024 [line None] LOADK      A=4   B=0   C=16  Bx=16     sBx=-131055 raw=0x00040101 ; 305.0
+  0025 [line None] CALL       A=2   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180809C ; func=R2 args=3 rets=2
+  0026 [line None] SELF       A=2   B=2   C=270 Bx=1294   sBx=-129777 raw=0x0143808B ; R2, K[14]='set_position'
+  0027 [line None] GETUPVAL   A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000104 ; A=4 B=0 C=0
+  0028 [line None] LOADK      A=5   B=0   C=17  Bx=17     sBx=-131054 raw=0x00044141 ; 150.0
+  0029 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0030 [line None] SELF       A=2   B=0   C=268 Bx=268    sBx=-130803 raw=0x0043008B ; R0, K[12]='get_item_by_id'
+  0031 [line None] LOADK      A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014101 ; 306.0
+  0032 [line None] CALL       A=2   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180809C ; func=R2 args=3 rets=2
+  0033 [line None] SELF       A=2   B=2   C=270 Bx=1294   sBx=-129777 raw=0x0143808B ; R2, K[14]='set_position'
+  0034 [line None] GETUPVAL   A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000104 ; A=4 B=0 C=0
+  0035 [line None] LOADK      A=5   B=0   C=18  Bx=18     sBx=-131053 raw=0x00048141 ; 250.0
+  0036 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0037 [line None] JMP        A=0   B=256 C=207 Bx=131279 sBx=208     raw=0x8033C016 ; target=246
+  0038 [line None] GETGLOBAL  A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008085 ; 'languageDefines'
+  0039 [line None] GETTABLE   A=2   B=2   C=275 Bx=1299   sBx=-129772 raw=0x0144C086 ; R2, K[19]='BZ_LANGUAGE_ES'
+  0040 [line None] EQ         A=0   B=1   C=2   Bx=514    sBx=-130557 raw=0x00808017 ; R1, R2
+  0041 [line None] JMP        A=0   B=256 C=29  Bx=131101 sBx=30      raw=0x80074016 ; target=72
+  0042 [line None] SELF       A=2   B=0   C=268 Bx=268    sBx=-130803 raw=0x0043008B ; R0, K[12]='get_item_by_id'
+  0043 [line None] LOADK      A=4   B=0   C=13  Bx=13     sBx=-131058 raw=0x00034101 ; 304.0
+  0044 [line None] CALL       A=2   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180809C ; func=R2 args=3 rets=2
+  0045 [line None] SELF       A=2   B=2   C=270 Bx=1294   sBx=-129777 raw=0x0143808B ; R2, K[14]='set_position'
+  0046 [line None] GETUPVAL   A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000104 ; A=4 B=0 C=0
+  0047 [line None] LOADK      A=5   B=0   C=15  Bx=15     sBx=-131056 raw=0x0003C141 ; 80.0
+  0048 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0049 [line None] SELF       A=2   B=0   C=268 Bx=268    sBx=-130803 raw=0x0043008B ; R0, K[12]='get_item_by_id'
+  0050 [line None] LOADK      A=4   B=0   C=16  Bx=16     sBx=-131055 raw=0x00040101 ; 305.0
+  0051 [line None] CALL       A=2   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180809C ; func=R2 args=3 rets=2
+  0052 [line None] SELF       A=2   B=2   C=270 Bx=1294   sBx=-129777 raw=0x0143808B ; R2, K[14]='set_position'
+  0053 [line None] GETUPVAL   A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000104 ; A=4 B=0 C=0
+  0054 [line None] LOADK      A=5   B=0   C=17  Bx=17     sBx=-131054 raw=0x00044141 ; 150.0
+  0055 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0056 [line None] SELF       A=2   B=0   C=268 Bx=268    sBx=-130803 raw=0x0043008B ; R0, K[12]='get_item_by_id'
+  0057 [line None] LOADK      A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014101 ; 306.0
+  0058 [line None] CALL       A=2   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180809C ; func=R2 args=3 rets=2
+  0059 [line None] SELF       A=2   B=2   C=270 Bx=1294   sBx=-129777 raw=0x0143808B ; R2, K[14]='set_position'
+  0060 [line None] GETUPVAL   A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000104 ; A=4 B=0 C=0
+  0061 [line None] LOADK      A=5   B=0   C=18  Bx=18     sBx=-131053 raw=0x00048141 ; 250.0
+  0062 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0063 [line None] SELF       A=2   B=0   C=260 Bx=260    sBx=-130811 raw=0x0041008B ; R0, K[4]='send_item_message'
+  0064 [line None] LOADK      A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014101 ; 306.0
+  0065 [line None] GETGLOBAL  A=5   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018145 ; 'message'
+  0066 [line None] GETTABLE   A=5   B=5   C=263 Bx=2823   sBx=-128248 raw=0x02C1C146 ; R5, K[7]='set_values'
+  0067 [line None] NEWTABLE   A=6   B=0   C=2   Bx=2      sBx=-131069 raw=0x0000818A
+  0068 [line None] SETTABLE   A=6   B=264 C=265 Bx=135433 sBx=4362    raw=0x84424189 ; K[8]='w', K[9]=700.0
+  0069 [line None] SETTABLE   A=6   B=266 C=267 Bx=136459 sBx=5388    raw=0x8542C189 ; K[10]='h', K[11]=100.0
+  0070 [line None] CALL       A=2   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280409C ; func=R2 args=5 rets=1
+  0071 [line None] JMP        A=0   B=256 C=173 Bx=131245 sBx=174     raw=0x802B4016 ; target=246
+  0072 [line None] GETGLOBAL  A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008085 ; 'languageDefines'
+  0073 [line None] GETTABLE   A=2   B=2   C=276 Bx=1300   sBx=-129771 raw=0x01450086 ; R2, K[20]='BZ_LANGUAGE_DE'
+  0074 [line None] EQ         A=0   B=1   C=2   Bx=514    sBx=-130557 raw=0x00808017 ; R1, R2
+  0075 [line None] JMP        A=0   B=256 C=29  Bx=131101 sBx=30      raw=0x80074016 ; target=106
+  0076 [line None] SELF       A=2   B=0   C=268 Bx=268    sBx=-130803 raw=0x0043008B ; R0, K[12]='get_item_by_id'
+  0077 [line None] LOADK      A=4   B=0   C=13  Bx=13     sBx=-131058 raw=0x00034101 ; 304.0
+  0078 [line None] CALL       A=2   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180809C ; func=R2 args=3 rets=2
+  0079 [line None] SELF       A=2   B=2   C=270 Bx=1294   sBx=-129777 raw=0x0143808B ; R2, K[14]='set_position'
+  0080 [line None] GETUPVAL   A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000104 ; A=4 B=0 C=0
+  0081 [line None] LOADK      A=5   B=0   C=21  Bx=21     sBx=-131050 raw=0x00054141 ; 50.0
+  0082 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0083 [line None] SELF       A=2   B=0   C=268 Bx=268    sBx=-130803 raw=0x0043008B ; R0, K[12]='get_item_by_id'
+  0084 [line None] LOADK      A=4   B=0   C=16  Bx=16     sBx=-131055 raw=0x00040101 ; 305.0
+  0085 [line None] CALL       A=2   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180809C ; func=R2 args=3 rets=2
+  0086 [line None] SELF       A=2   B=2   C=270 Bx=1294   sBx=-129777 raw=0x0143808B ; R2, K[14]='set_position'
+  0087 [line None] GETUPVAL   A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000104 ; A=4 B=0 C=0
+  0088 [line None] LOADK      A=5   B=0   C=22  Bx=22     sBx=-131049 raw=0x00058141 ; 135.0
+  0089 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0090 [line None] SELF       A=2   B=0   C=268 Bx=268    sBx=-130803 raw=0x0043008B ; R0, K[12]='get_item_by_id'
+  0091 [line None] LOADK      A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014101 ; 306.0
+  0092 [line None] CALL       A=2   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180809C ; func=R2 args=3 rets=2
+  0093 [line None] SELF       A=2   B=2   C=270 Bx=1294   sBx=-129777 raw=0x0143808B ; R2, K[14]='set_position'
+  0094 [line None] GETUPVAL   A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000104 ; A=4 B=0 C=0
+  0095 [line None] LOADK      A=5   B=0   C=18  Bx=18     sBx=-131053 raw=0x00048141 ; 250.0
+  0096 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0097 [line None] SELF       A=2   B=0   C=260 Bx=260    sBx=-130811 raw=0x0041008B ; R0, K[4]='send_item_message'
+  0098 [line None] LOADK      A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014101 ; 306.0
+  0099 [line None] GETGLOBAL  A=5   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018145 ; 'message'
+  0100 [line None] GETTABLE   A=5   B=5   C=263 Bx=2823   sBx=-128248 raw=0x02C1C146 ; R5, K[7]='set_values'
+  0101 [line None] NEWTABLE   A=6   B=0   C=2   Bx=2      sBx=-131069 raw=0x0000818A
+  0102 [line None] SETTABLE   A=6   B=264 C=265 Bx=135433 sBx=4362    raw=0x84424189 ; K[8]='w', K[9]=700.0
+  0103 [line None] SETTABLE   A=6   B=266 C=267 Bx=136459 sBx=5388    raw=0x8542C189 ; K[10]='h', K[11]=100.0
+  0104 [line None] CALL       A=2   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280409C ; func=R2 args=5 rets=1
+  0105 [line None] JMP        A=0   B=256 C=139 Bx=131211 sBx=140     raw=0x8022C016 ; target=246
+  0106 [line None] GETGLOBAL  A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008085 ; 'languageDefines'
+  0107 [line None] GETTABLE   A=2   B=2   C=279 Bx=1303   sBx=-129768 raw=0x0145C086 ; R2, K[23]='BZ_LANGUAGE_JA'
+  0108 [line None] EQ         A=0   B=1   C=2   Bx=514    sBx=-130557 raw=0x00808017 ; R1, R2
+  0109 [line None] JMP        A=0   B=256 C=29  Bx=131101 sBx=30      raw=0x80074016 ; target=140
+  0110 [line None] SELF       A=2   B=0   C=268 Bx=268    sBx=-130803 raw=0x0043008B ; R0, K[12]='get_item_by_id'
+  0111 [line None] LOADK      A=4   B=0   C=13  Bx=13     sBx=-131058 raw=0x00034101 ; 304.0
+  0112 [line None] CALL       A=2   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180809C ; func=R2 args=3 rets=2
+  0113 [line None] SELF       A=2   B=2   C=270 Bx=1294   sBx=-129777 raw=0x0143808B ; R2, K[14]='set_position'
+  0114 [line None] GETUPVAL   A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000104 ; A=4 B=0 C=0
+  0115 [line None] LOADK      A=5   B=0   C=24  Bx=24     sBx=-131047 raw=0x00060141 ; 90.0
+  0116 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0117 [line None] SELF       A=2   B=0   C=268 Bx=268    sBx=-130803 raw=0x0043008B ; R0, K[12]='get_item_by_id'
+  0118 [line None] LOADK      A=4   B=0   C=16  Bx=16     sBx=-131055 raw=0x00040101 ; 305.0
+  0119 [line None] CALL       A=2   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180809C ; func=R2 args=3 rets=2
+  0120 [line None] SELF       A=2   B=2   C=270 Bx=1294   sBx=-129777 raw=0x0143808B ; R2, K[14]='set_position'
+  0121 [line None] GETUPVAL   A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000104 ; A=4 B=0 C=0
+  0122 [line None] LOADK      A=5   B=0   C=25  Bx=25     sBx=-131046 raw=0x00064141 ; 175.0
+  0123 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0124 [line None] SELF       A=2   B=0   C=268 Bx=268    sBx=-130803 raw=0x0043008B ; R0, K[12]='get_item_by_id'
+  0125 [line None] LOADK      A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014101 ; 306.0
+  0126 [line None] CALL       A=2   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180809C ; func=R2 args=3 rets=2
+  0127 [line None] SELF       A=2   B=2   C=270 Bx=1294   sBx=-129777 raw=0x0143808B ; R2, K[14]='set_position'
+  0128 [line None] GETUPVAL   A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000104 ; A=4 B=0 C=0
+  0129 [line None] LOADK      A=5   B=0   C=26  Bx=26     sBx=-131045 raw=0x00068141 ; 270.0
+  0130 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0131 [line None] SELF       A=2   B=0   C=260 Bx=260    sBx=-130811 raw=0x0041008B ; R0, K[4]='send_item_message'
+  0132 [line None] LOADK      A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014101 ; 306.0
+  0133 [line None] GETGLOBAL  A=5   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018145 ; 'message'
+  0134 [line None] GETTABLE   A=5   B=5   C=263 Bx=2823   sBx=-128248 raw=0x02C1C146 ; R5, K[7]='set_values'
+  0135 [line None] NEWTABLE   A=6   B=0   C=2   Bx=2      sBx=-131069 raw=0x0000818A
+  0136 [line None] SETTABLE   A=6   B=264 C=265 Bx=135433 sBx=4362    raw=0x84424189 ; K[8]='w', K[9]=700.0
+  0137 [line None] SETTABLE   A=6   B=266 C=267 Bx=136459 sBx=5388    raw=0x8542C189 ; K[10]='h', K[11]=100.0
+  0138 [line None] CALL       A=2   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280409C ; func=R2 args=5 rets=1
+  0139 [line None] JMP        A=0   B=256 C=105 Bx=131177 sBx=106     raw=0x801A4016 ; target=246
+  0140 [line None] GETGLOBAL  A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008085 ; 'languageDefines'
+  0141 [line None] GETTABLE   A=2   B=2   C=283 Bx=1307   sBx=-129764 raw=0x0146C086 ; R2, K[27]='BZ_LANGUAGE_KO'
+  0142 [line None] EQ         A=0   B=1   C=2   Bx=514    sBx=-130557 raw=0x00808017 ; R1, R2
+  0143 [line None] JMP        A=0   B=256 C=0   Bx=131072 sBx=1       raw=0x80000016 ; target=145
+  0144 [line None] JMP        A=0   B=256 C=100 Bx=131172 sBx=101     raw=0x80190016 ; target=246
+  0145 [line None] GETGLOBAL  A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008085 ; 'languageDefines'
+  0146 [line None] GETTABLE   A=2   B=2   C=284 Bx=1308   sBx=-129763 raw=0x01470086 ; R2, K[28]='BZ_LANGUAGE_RU'
+  0147 [line None] EQ         A=0   B=1   C=2   Bx=514    sBx=-130557 raw=0x00808017 ; R1, R2
+  0148 [line None] JMP        A=0   B=256 C=29  Bx=131101 sBx=30      raw=0x80074016 ; target=179
+  0149 [line None] SELF       A=2   B=0   C=268 Bx=268    sBx=-130803 raw=0x0043008B ; R0, K[12]='get_item_by_id'
+  0150 [line None] LOADK      A=4   B=0   C=13  Bx=13     sBx=-131058 raw=0x00034101 ; 304.0
+  0151 [line None] CALL       A=2   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180809C ; func=R2 args=3 rets=2
+  0152 [line None] SELF       A=2   B=2   C=270 Bx=1294   sBx=-129777 raw=0x0143808B ; R2, K[14]='set_position'
+  0153 [line None] GETUPVAL   A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000104 ; A=4 B=0 C=0
+  0154 [line None] LOADK      A=5   B=0   C=24  Bx=24     sBx=-131047 raw=0x00060141 ; 90.0
+  0155 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0156 [line None] SELF       A=2   B=0   C=268 Bx=268    sBx=-130803 raw=0x0043008B ; R0, K[12]='get_item_by_id'
+  0157 [line None] LOADK      A=4   B=0   C=16  Bx=16     sBx=-131055 raw=0x00040101 ; 305.0
+  0158 [line None] CALL       A=2   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180809C ; func=R2 args=3 rets=2
+  0159 [line None] SELF       A=2   B=2   C=270 Bx=1294   sBx=-129777 raw=0x0143808B ; R2, K[14]='set_position'
+  0160 [line None] GETUPVAL   A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000104 ; A=4 B=0 C=0
+  0161 [line None] LOADK      A=5   B=0   C=25  Bx=25     sBx=-131046 raw=0x00064141 ; 175.0
+  0162 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0163 [line None] SELF       A=2   B=0   C=268 Bx=268    sBx=-130803 raw=0x0043008B ; R0, K[12]='get_item_by_id'
+  0164 [line None] LOADK      A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014101 ; 306.0
+  0165 [line None] CALL       A=2   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180809C ; func=R2 args=3 rets=2
+  0166 [line None] SELF       A=2   B=2   C=270 Bx=1294   sBx=-129777 raw=0x0143808B ; R2, K[14]='set_position'
+  0167 [line None] GETUPVAL   A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000104 ; A=4 B=0 C=0
+  0168 [line None] LOADK      A=5   B=0   C=26  Bx=26     sBx=-131045 raw=0x00068141 ; 270.0
+  0169 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0170 [line None] SELF       A=2   B=0   C=260 Bx=260    sBx=-130811 raw=0x0041008B ; R0, K[4]='send_item_message'
+  0171 [line None] LOADK      A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014101 ; 306.0
+  0172 [line None] GETGLOBAL  A=5   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018145 ; 'message'
+  0173 [line None] GETTABLE   A=5   B=5   C=263 Bx=2823   sBx=-128248 raw=0x02C1C146 ; R5, K[7]='set_values'
+  0174 [line None] NEWTABLE   A=6   B=0   C=2   Bx=2      sBx=-131069 raw=0x0000818A
+  0175 [line None] SETTABLE   A=6   B=264 C=265 Bx=135433 sBx=4362    raw=0x84424189 ; K[8]='w', K[9]=700.0
+  0176 [line None] SETTABLE   A=6   B=266 C=267 Bx=136459 sBx=5388    raw=0x8542C189 ; K[10]='h', K[11]=100.0
+  0177 [line None] CALL       A=2   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280409C ; func=R2 args=5 rets=1
+  0178 [line None] JMP        A=0   B=256 C=66  Bx=131138 sBx=67      raw=0x80108016 ; target=246
+  0179 [line None] GETGLOBAL  A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008085 ; 'languageDefines'
+  0180 [line None] GETTABLE   A=2   B=2   C=285 Bx=1309   sBx=-129762 raw=0x01474086 ; R2, K[29]='BZ_LANGUAGE_PT_BR'
+  0181 [line None] EQ         A=0   B=1   C=2   Bx=514    sBx=-130557 raw=0x00808017 ; R1, R2
+  0182 [line None] JMP        A=0   B=256 C=29  Bx=131101 sBx=30      raw=0x80074016 ; target=213
+  0183 [line None] SELF       A=2   B=0   C=260 Bx=260    sBx=-130811 raw=0x0041008B ; R0, K[4]='send_item_message'
+  0184 [line None] LOADK      A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014101 ; 306.0
+  0185 [line None] GETGLOBAL  A=5   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018145 ; 'message'
+  0186 [line None] GETTABLE   A=5   B=5   C=263 Bx=2823   sBx=-128248 raw=0x02C1C146 ; R5, K[7]='set_values'
+  0187 [line None] NEWTABLE   A=6   B=0   C=2   Bx=2      sBx=-131069 raw=0x0000818A
+  0188 [line None] SETTABLE   A=6   B=264 C=265 Bx=135433 sBx=4362    raw=0x84424189 ; K[8]='w', K[9]=700.0
+  0189 [line None] SETTABLE   A=6   B=266 C=267 Bx=136459 sBx=5388    raw=0x8542C189 ; K[10]='h', K[11]=100.0
+  0190 [line None] CALL       A=2   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280409C ; func=R2 args=5 rets=1
+  0191 [line None] SELF       A=2   B=0   C=268 Bx=268    sBx=-130803 raw=0x0043008B ; R0, K[12]='get_item_by_id'
+  0192 [line None] LOADK      A=4   B=0   C=13  Bx=13     sBx=-131058 raw=0x00034101 ; 304.0
+  0193 [line None] CALL       A=2   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180809C ; func=R2 args=3 rets=2
+  0194 [line None] SELF       A=2   B=2   C=270 Bx=1294   sBx=-129777 raw=0x0143808B ; R2, K[14]='set_position'
+  0195 [line None] GETUPVAL   A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000104 ; A=4 B=0 C=0
+  0196 [line None] LOADK      A=5   B=0   C=15  Bx=15     sBx=-131056 raw=0x0003C141 ; 80.0
+  0197 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0198 [line None] SELF       A=2   B=0   C=268 Bx=268    sBx=-130803 raw=0x0043008B ; R0, K[12]='get_item_by_id'
+  0199 [line None] LOADK      A=4   B=0   C=16  Bx=16     sBx=-131055 raw=0x00040101 ; 305.0
+  0200 [line None] CALL       A=2   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180809C ; func=R2 args=3 rets=2
+  0201 [line None] SELF       A=2   B=2   C=270 Bx=1294   sBx=-129777 raw=0x0143808B ; R2, K[14]='set_position'
+  0202 [line None] GETUPVAL   A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000104 ; A=4 B=0 C=0
+  0203 [line None] LOADK      A=5   B=0   C=30  Bx=30     sBx=-131041 raw=0x00078141 ; 165.0
+  0204 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0205 [line None] SELF       A=2   B=0   C=268 Bx=268    sBx=-130803 raw=0x0043008B ; R0, K[12]='get_item_by_id'
+  0206 [line None] LOADK      A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014101 ; 306.0
+  0207 [line None] CALL       A=2   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180809C ; func=R2 args=3 rets=2
+  0208 [line None] SELF       A=2   B=2   C=270 Bx=1294   sBx=-129777 raw=0x0143808B ; R2, K[14]='set_position'
+  0209 [line None] GETUPVAL   A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000104 ; A=4 B=0 C=0
+  0210 [line None] LOADK      A=5   B=0   C=18  Bx=18     sBx=-131053 raw=0x00048141 ; 250.0
+  0211 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0212 [line None] JMP        A=0   B=256 C=32  Bx=131104 sBx=33      raw=0x80080016 ; target=246
+  0213 [line None] GETGLOBAL  A=2   B=0   C=2   Bx=2      sBx=-131069 raw=0x00008085 ; 'languageDefines'
+  0214 [line None] GETTABLE   A=2   B=2   C=287 Bx=1311   sBx=-129760 raw=0x0147C086 ; R2, K[31]='BZ_LANGUAGE_IT'
+  0215 [line None] EQ         A=0   B=1   C=2   Bx=514    sBx=-130557 raw=0x00808017 ; R1, R2
+  0216 [line None] JMP        A=0   B=256 C=28  Bx=131100 sBx=29      raw=0x80070016 ; target=246
+  0217 [line None] SELF       A=2   B=0   C=260 Bx=260    sBx=-130811 raw=0x0041008B ; R0, K[4]='send_item_message'
+  0218 [line None] LOADK      A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014101 ; 306.0
+  0219 [line None] GETGLOBAL  A=5   B=0   C=6   Bx=6      sBx=-131065 raw=0x00018145 ; 'message'
+  0220 [line None] GETTABLE   A=5   B=5   C=263 Bx=2823   sBx=-128248 raw=0x02C1C146 ; R5, K[7]='set_values'
+  0221 [line None] NEWTABLE   A=6   B=0   C=2   Bx=2      sBx=-131069 raw=0x0000818A
+  0222 [line None] SETTABLE   A=6   B=264 C=265 Bx=135433 sBx=4362    raw=0x84424189 ; K[8]='w', K[9]=700.0
+  0223 [line None] SETTABLE   A=6   B=266 C=267 Bx=136459 sBx=5388    raw=0x8542C189 ; K[10]='h', K[11]=100.0
+  0224 [line None] CALL       A=2   B=5   C=1   Bx=2561   sBx=-128510 raw=0x0280409C ; func=R2 args=5 rets=1
+  0225 [line None] SELF       A=2   B=0   C=268 Bx=268    sBx=-130803 raw=0x0043008B ; R0, K[12]='get_item_by_id'
+  0226 [line None] LOADK      A=4   B=0   C=13  Bx=13     sBx=-131058 raw=0x00034101 ; 304.0
+  0227 [line None] CALL       A=2   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180809C ; func=R2 args=3 rets=2
+  0228 [line None] SELF       A=2   B=2   C=270 Bx=1294   sBx=-129777 raw=0x0143808B ; R2, K[14]='set_position'
+  0229 [line None] GETUPVAL   A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000104 ; A=4 B=0 C=0
+  0230 [line None] LOADK      A=5   B=0   C=15  Bx=15     sBx=-131056 raw=0x0003C141 ; 80.0
+  0231 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0232 [line None] SELF       A=2   B=0   C=268 Bx=268    sBx=-130803 raw=0x0043008B ; R0, K[12]='get_item_by_id'
+  0233 [line None] LOADK      A=4   B=0   C=16  Bx=16     sBx=-131055 raw=0x00040101 ; 305.0
+  0234 [line None] CALL       A=2   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180809C ; func=R2 args=3 rets=2
+  0235 [line None] SELF       A=2   B=2   C=270 Bx=1294   sBx=-129777 raw=0x0143808B ; R2, K[14]='set_position'
+  0236 [line None] GETUPVAL   A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000104 ; A=4 B=0 C=0
+  0237 [line None] LOADK      A=5   B=0   C=17  Bx=17     sBx=-131054 raw=0x00044141 ; 150.0
+  0238 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0239 [line None] SELF       A=2   B=0   C=268 Bx=268    sBx=-130803 raw=0x0043008B ; R0, K[12]='get_item_by_id'
+  0240 [line None] LOADK      A=4   B=0   C=5   Bx=5      sBx=-131066 raw=0x00014101 ; 306.0
+  0241 [line None] CALL       A=2   B=3   C=2   Bx=1538   sBx=-129533 raw=0x0180809C ; func=R2 args=3 rets=2
+  0242 [line None] SELF       A=2   B=2   C=270 Bx=1294   sBx=-129777 raw=0x0143808B ; R2, K[14]='set_position'
+  0243 [line None] GETUPVAL   A=4   B=0   C=0   Bx=0      sBx=-131071 raw=0x00000104 ; A=4 B=0 C=0
+  0244 [line None] LOADK      A=5   B=0   C=18  Bx=18     sBx=-131053 raw=0x00048141 ; 250.0
+  0245 [line None] CALL       A=2   B=4   C=1   Bx=2049   sBx=-129022 raw=0x0200409C ; func=R2 args=4 rets=1
+  0246 [line None] RETURN     A=0   B=1   C=0   Bx=512    sBx=-130559 raw=0x0080001E ; A=0 B=1 C=0
