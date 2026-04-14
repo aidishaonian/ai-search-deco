@@ -1,0 +1,40 @@
+<?xml version="1.0"?>
+
+<!-- There is a #define in code for the ID of this campaign, TUTORIAL_CAMPAIGN_ID. if you change the campaign id please update the define -->
+<campaign name="CORE_CAMPAIGN_TUTORIAL" id="6" content_pack="0" locked="false">
+
+	<node id="1" trial="true" type="tutorial" data="1" name_tag="D14_TUTORIAL_ONE" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_LESSON" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_LESSON" always_available = "true" x = "-511" y = "134" size = "2">
+		<prereq id="0" unlock="true" />
+		<opponent name="PLAYER_NAME_CHANDRA_NALAAR" deck="D14_LESSON_ONE_AI" planeswalker_desc = "D14_GARRUK" />
+	</node>
+	
+	<node id="2" trial="true" type="tutorial" data="2" name_tag="D14_TUTORIAL_TWO" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_LESSON" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_LESSON" x = "-254" y = "66" size = "2">
+		<prereq id="1" />
+		<opponent name="PLAYER_NAME_CHANDRA_NALAAR" deck="D14_LESSON_TWO_AI" planeswalker_desc = "D14_GARRUK" />
+	</node>
+	
+	<node id="3" trial="true" type="tutorial" data="3" name_tag="D14_TUTORIAL_THREE" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_LESSON" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_LESSON" x = "0" y = "-12" size = "2">
+		<prereq id="2" />
+		<opponent name="PLAYER_NAME_CHANDRA_NALAAR" deck="D14_LESSON_THREE_AI" planeswalker_desc = "D14_GARRUK" />
+	</node>
+	
+	<node id="4" trial="true" type="tutorial" data="4" name_tag="D14_TUTORIAL_FOUR" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_LESSON" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_LESSON" x = "250" y = "-116" size = "2">
+		<prereq id="3" />
+		<opponent name="PLAYER_NAME_CHANDRA_NALAAR" deck="D14_LESSON_FOUR_AI" planeswalker_desc = "D14_GARRUK" />
+	</node>
+	
+	<node id="5" trial="true" type="tutorial" data="5" name_tag="D14_TUTORIAL_FIVE" locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_LESSON" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_LESSON" x = "495" y = "-230" size = "2">
+		<prereq id="4" />
+		<opponent name="PLAYER_NAME_CHANDRA_NALAAR" deck="D14_LESSON_FIVE_AI" planeswalker_desc = "D14_GARRUK" />
+	</node>
+	
+	<!-- There is a #define in code for the ID of this node, TUTORIAL_CHANDRA_MATCH_ID. if you change the campaign id please update the define -->
+	<node id="6" trial="true" type="two player duel" name_tag="PLAYER_NAME_CHANDRA_NALAAR"  locked_description_tag="CAMPAIGN_NODE_DESCRIPTION_LOCKED_GENERIC" available_description_tag="CAMPAIGN_NODE_DESCRIPTION_AVAILABLE_PLANESWALKER_DECK_UNLOCK" complete_description_tag="CAMPAIGN_NODE_DESCRIPTION_COMPLETE_GENERIC" x="490" y="150" small_x = "-604"  size = "3" video_name="CHANDRA_OUTRO" video_title="D14_VIDEO_2_TITLE" carousel_image="Art_Assets\\Textures\\animationTextures\\PLW_SEG02_25">
+		<prereq id="5" image="type_0" />
+		<opponent name="PLAYER_NAME_CHANDRA_NALAAR" deck="D14_CHANDRA" planeswalker_desc="D14_CHANDRA" />
+		<unlock deck="D14_CHANDRA" />
+		<unlock promo="intro_pack_promo"/>
+	</node>
+	
+</campaign>
+

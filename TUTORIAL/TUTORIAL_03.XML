@@ -1,0 +1,80 @@
+<?xml version="1.0"?>
+
+<tutorial id="3" name="TUTORIAL_1_NAME" description="TUTORIAL_1_DESCRIPTION">
+	
+	<players>
+		<ai 	deck="D14_LESSON_THREE_AI" personality="TUT_ENCHANTMENTS_DECKNAME" />
+		<human 	deck="D14_LESSON_THREE_PLAYER" />
+		<human_plays_first />
+	</players>
+	
+	<actions>	
+		
+		<draw_opening_hands />
+		<!-- Turn 1: Player 1 -->
+		<waitfor step="STEP_MAIN_1" />
+		<allow_free_action free_action="TRUE" />
+		
+	</actions>
+	
+	<optional_actions>
+	
+		<!-- As the player first draws Oakenform -->
+		<optional_action>
+			<condition>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_HAND"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" player_value="TTO_PLAYER"/>
+				<filter type="FE_CARD_NAME" operator="OP_EQUALS" string_value="OAKENFORM"/>
+				<test result_count="1" />
+			</condition>
+			<then>
+				<voiceover source="TUTORIAL073" />
+				<message title="TUT3_OPTIONAL_1_TITLE" tag="TUT3_OPTIONAL_1_BODY" />
+			</then>
+		</optional_action>
+		
+		<!-- As the opponent casts Youthful Knight  -->
+		<optional_action>
+			<condition>
+				<filter type="FE_TYPE" operator="OP_EQUALS" int_value="CARD_TYPE_CREATURE"/>
+				<filter type="FE_CONTROLLER" operator="OP_EQUALS" player_value="TTO_OPPONENT"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_STACK"/>
+				<filter type="FE_CARD_NAME" operator="OP_EQUALS" string_value="YOUTHFUL_KNIGHT"/>
+				<test result_count="1" />
+			</condition>
+			<then>
+				<force_card_hint hint="HINT_FIRSTSTRIKE"/>
+			</then>
+		</optional_action>
+		
+		<!-- As the opponent casts Giant Spider (TIM: removed due to missing text)  -->
+		<!--<optional_action>
+			<condition>
+				<filter type="FE_TYPE" operator="OP_EQUALS" int_value="CARD_TYPE_CREATURE"/>
+				<filter type="FE_CONTROLLER" operator="OP_EQUALS" player_value="TTO_PLAYER"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_STACK"/>
+				<filter type="FE_CARD_NAME" operator="OP_EQUALS" string_value="GIANT_SPIDER"/>
+				<test result_count="1" />
+			</condition>
+			<then>
+				<force_card_hint hint="HINT_REACH"/>
+			</then>
+		</optional_action>-->
+		
+		<!-- As the opponent casts Glorious Anthem  -->
+		<optional_action>
+			<condition>
+				<filter type="FE_CONTROLLER" operator="OP_EQUALS" player_value="TTO_OPPONENT"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_STACK"/>
+				<filter type="FE_CARD_NAME" operator="OP_EQUALS" string_value="GLORIOUS_ANTHEM"/>
+				<test result_count="1" />
+			</condition>
+			<then>
+				<voiceover source="TUTORIAL074" />
+				<message title="TUT3_OPTIONAL_2_TITLE" tag="TUT3_OPTIONAL_2_BODY" />
+			</then>
+		</optional_action>
+		
+	</optional_actions>
+	
+</tutorial>

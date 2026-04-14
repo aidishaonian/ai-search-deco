@@ -1,0 +1,109 @@
+<?xml version="1.0"?>
+<!-- 
+NOTE:	Paths should use forward-slashs ( / ) not back-slashs ( \ ), they should also not contain any ../ or ./ these will just be removed and the path will probably be different to what you intended
+		Also, all paths should be relative to the data directory to that the tracks dir would be simply "\Tracks" rather than "\Data\Tracks"
+
+There are a number of tokens that can be used in the strings contained in this file they are as follows
+	
+	[CURRENT_CNT_FOLDER]		- The folder the current cnt was loaded from is contained in
+	[CURRENT_MDL_FOLDER]		- The folder the current cnt was loaded from is contained in
+	[DATA_PATH_CNT_FOLDER]
+	[COMMON_MATERIAL_DIRECTORY]
+	[COMMON_TEXTURE_DIRECTORY]
+	
+The following content paths names names are defined internally
+	#DATA		-	default content path, GET_ABSOLUTE_FILE_NAME will search ContentPaths with htis name.
+	#LUMP		-	ContentPath used by BZ::LumpSmall::Load
+	#LUASCRIPT	-	ContentPath used by all lua loading modules 
+	#TEXTURE	-	ContentPath used by bz_Image_LoadAsTexture
+	#MATERIAL	-	ContentPath used by all material loaders
+	#MODEL		- 	ContentPath used by bz_Model_Load
+	
+-->
+<ApplicationInfo Revision="1.0">
+
+	<ContentPath Name="DATA_PATHS">
+		<Path Priority="1">Content</Path>
+	</ContentPath>
+	
+	<ContentPath Name="#LUMP">
+		<Path Priority="1">[DATA_PATHS]</Path>
+	</ContentPath>
+
+	<ContentPath Name="#LUASCRIPT">
+		<Path Priority="1">[DATA_PATHS]</Path>
+	</ContentPath>
+	
+	<ContentPath Name="#LUBE">
+		<Path Priority="1" >CONTENT\LUBE</Path>
+		<Path Priority="2" >CONTENT\LUBE\LOGIC</Path>
+		<Path Priority="3" >[CURRENT_LUBE_LAYOUT_FOLDERS]</Path>
+		<Path Priority="4" >CONTENT\LUBE\SKIND12</Path>
+		<Path Priority="4" >CONTENT\LUBE\DEFINITIONS</Path>
+		<Path Priority="5" >CONTENT\LUBE\SYSTEM</Path>
+	</ContentPath>
+	
+<!--	
+	<ContentPath Name="#LUBE_LAYOUT_SOURCE">
+		<Path Priority="1" 	Tag="resolution">content\lube\layout\h480</Path>
+		<Path Priority="1" 	Tag="resolution">content\lube\layout\h600</Path>
+		<Path Priority="1" 	Tag="resolution">content\lube\layout\h720</Path>
+		<Path Priority="1" 	Tag="resolution">content\lube\layout\h1440</Path>
+		<Path Priority="3" 	Tag="default">content\lube\layout\h1080_default</Path>
+	</ContentPath>
+-->
+
+	<ContentPath Name="#LUBE_LAYOUT_SOURCE">
+		<Path Priority="3" 	Tag="default">CONTENT\LUBE\LAYOUT\H1080_DEFAULT</Path>
+	</ContentPath>
+	
+<!--
+	<ContentPath Name="#LUBE_ASSET_SOURCE">
+		<Path Priority="1" 	Tag="resolution">content\lube\assets\h480</Path>
+		<Path Priority="1" 	Tag="resolution">content\lube\assets\h600</Path>
+		<Path Priority="1" 	Tag="resolution">content\lube\assets\h720</Path>
+		<Path Priority="1" 	Tag="resolution">content\lube\assets\h1440</Path>
+		<Path Priority="2" 	Tag="ppi">content\lube\assets\ppi_high</Path>
+		<Path Priority="2" 	Tag="ppi">content\lube\assets\ppi_low</Path>
+	</ContentPath>	
+-->
+	<ContentPath Name="#TEXTURE">
+		<Path Priority="1">[CURRENT_MDL_FOLDER]</Path>
+		<Path Priority="2">[CURRENT_CNT_FOLDER]</Path>
+		<Path Priority="3">[DATA_PATHS]/ART_ASSETS/TEXTURES</Path>
+		<Path Priority="3">[CURRENT_LUBE_ASSET_FOLDERS]</Path>
+		<Path Priority="4">[COMMON_TEXTURE_DIRECTORY]</Path>
+		<Path Priority="5">[DATA_PATHS]/[LOCALE]</Path>
+		<Path Priority="6">[DATA_PATHS]</Path>
+		<Path priority="7">[DATA_PATHS]/ART_ASSETS/TEXTURES/ANIMATIONTEXTURES</Path>
+	</ContentPath>
+	
+	<ContentPath Name="#LUBE_ANIMATION">
+		<Path Priority="1">[DATA_PATHS]/ART_ASSETS/animationBinaries</Path>     
+	</ContentPath>
+
+
+	<ContentPath Name="#MATERIAL">
+		<Path Priority="1">[#TEXTURE]</Path>
+		<Path Priority="2">[COMMON_MATERIAL_DIRECTORY]</Path>
+	</ContentPath>
+
+	<ContentPath Name="#MODEL">
+		<Path Priority="1">[CURRENT_CNT_FOLDER]</Path>
+	</ContentPath>
+
+	<ContentPath Name="#DATA">
+		<Path Priority="1">[DATA_PATHS]</Path>
+	</ContentPath>
+	
+	<ContentPath Name="#LUBE_PARTICLE_EFFECTS">
+		<Path Priority="1">[DATA_PATHS]/LUBE/EFFECTS</Path>
+	</ContentPath>
+	
+	<ContentPath Name="#AUDIO">
+		<Path Priority="1">[DATA_PATHS]/SOUNDS</Path>
+		<Path Priority="2">[DATA_PATHS]/AUDIO</Path>
+	</ContentPath>
+	
+</ApplicationInfo>
+

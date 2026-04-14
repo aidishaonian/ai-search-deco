@@ -1,0 +1,55 @@
+<?xml version="1.0"?>
+
+<!-- save file name (.xyl) -->
+<challenge_build output_filename="challenge_9">
+  <!-- EASY CHALLENGE: Trample and Multiple Blockers -->
+  <!-- Player ID = 0 for Actual Player -->
+  <!-- Personality is from \AI_Opponents -->
+  <player id="0" team_id="0" personality="D14_DEFAULT_PERSONALITY" deck="CHALLENGE_HARD_PROTECTION_PLAYER" primary_player="1" />
+  <player id="0" team_id="1" personality="D14_GET_A_GRIP_DECKNAME" deck="CHALLENGE_HARD_PROTECTION_AI" />
+
+  <actions>
+    <!-- PLAYER 0 -->
+    <!-- LANDS -->
+    <!-- Draw the whole deck (count - 1)-->
+    <DRAW_CARDS team_id="0" player_id="0" count="-1"/>
+    <GO_TO_TURN_STEP team_id="0" player_id="0" step="STEP_MAIN_1"/>
+
+    <!-- CARDS -->
+    <MOVE_LAND team_id="0" player_id="0" type="MOUNTAIN" zone="ZONE_IN_PLAY" repeat="1" />
+    <MOVE_LAND team_id="0" player_id="0" type="PLAINS" zone="ZONE_IN_PLAY" repeat="1" />
+	<MOVE_LAND team_id="0" player_id="0" type="SWAMP" zone="ZONE_IN_PLAY" repeat="1" />
+
+    <MOVE_CARD team_id="0" player_id="0" card="BLACK_KNIGHT_369530" zone="ZONE_IN_PLAY"/>
+    <MOVE_CARD team_id="0" player_id="0" card="VULSHOK_REFUGEE_348531" zone="ZONE_IN_PLAY"/>
+ 
+    <!-- PLAYER 1 -->
+    <!-- LANDS -->
+    <DRAW_CARDS team_id="1" player_id="0" count="-1"/>
+    <GO_TO_TURN_STEP team_id="1" player_id="0" step="STEP_MAIN_1"/>
+    <MOVE_LAND team_id="1" player_id="0" type="PLAINS" zone="ZONE_IN_PLAY" repeat="2" />
+    <MOVE_LAND team_id="1" player_id="0" type="MOUNTAIN" zone="ZONE_IN_PLAY" repeat="2" />
+
+    <!-- CARDS -->
+	<PLAY_QUERY_CARD team_id="1" player_id="0" card="PACIFISM_348473" target_team_id="0" target_player_id="0" target_card="VULSHOK_REFUGEE_348531"  />
+    <MOVE_CARD team_id="1" player_id="0" card="BONEBREAKER_GIANT_350215" zone="ZONE_IN_PLAY" repeat="3"/>
+	<MOVE_CARD team_id="1" player_id="0" card="MEMNITE_348470" zone="ZONE_IN_PLAY" repeat="1" />
+	<MOVE_CARD team_id="1" player_id="0" card="ROD_OF_RUIN_348422" zone="ZONE_IN_PLAY" />
+	
+	<GO_TO_TURN_STEP team_id="0" player_id="0" step="STEP_MAIN_1"/>
+	
+	<MOVE_LAND team_id="0" player_id="0" type="MOUNTAIN" zone="ZONE_LIBRARY" repeat="48"/>
+
+	<TAP_CARD team_id="1" player_id="0" card="ROD_OF_RUIN_348422" />
+	<TAP_LAND team_id="1" player_id="0" type="MOUNTAIN" repeat="1" />
+	<TAP_LAND team_id="1" player_id="0" type="PLAINS" repeat="1" />
+    <MOVE_LAND team_id="1" player_id="0" type="MOUNTAIN" zone="ZONE_LIBRARY" repeat="44"/>
+	<MOVE_CARD team_id="1" player_id="0" card="FIREBALL_348512" zone="ZONE_LIBRARY"/>
+
+    <!-- LIFE -->
+    <SET_LIFE team_id="0" player_id="0" life="1"/>
+    <SET_LIFE team_id="1" player_id="0" life="3"/>
+
+    <SAVE_AND_QUIT/>
+  </actions>
+</challenge_build>

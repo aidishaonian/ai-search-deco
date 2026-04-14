@@ -1,0 +1,168 @@
+<?xml version="1.0"?>
+
+<tutorial id="4" name="TUTORIAL_1_NAME" description="TUTORIAL_1_DESCRIPTION">
+	
+	<players>
+		<ai 	deck="D14_LESSON_FOUR_AI" personality="TUT_INSTANTS_AND_THE_TIMER_DECKNAME" />
+		<human 	deck="D14_LESSON_FOUR_PLAYER" />
+		<human_plays_first />
+	</players>
+	
+	<actions>	
+		
+		<draw_opening_hands />
+		
+		<!-- Turn 1: Player 1 -->
+		<waitfor step="STEP_MAIN_1" />
+		<allow_free_action free_action="TRUE" />
+		<waitfor step="STEP_CLEANUP"/>
+		<allow_free_action free_action="FALSE" />
+		
+		<!-- Turn 2: Opponent 1 -->
+		<waitfor step="STEP_MAIN_1" />
+		<allow_free_action free_action="TRUE" />
+		<waitfor step="STEP_CLEANUP"/>
+		<allow_free_action free_action="FALSE" />
+		
+		<!-- Turn 3: Player 2 -->
+		<waitfor step="STEP_MAIN_1" />
+		<allow_free_action free_action="TRUE" />
+		<waitfor step="STEP_CLEANUP"/>
+		<allow_free_action free_action="FALSE" />
+		
+		<!-- Turn 4: Opponent 2 -->
+		<waitfor step="STEP_MAIN_1" />
+		<allow_free_action free_action="TRUE" />
+		<waitfor step="STEP_CLEANUP"/>
+		<allow_free_action free_action="FALSE" />
+		
+		<!-- Turn 5: Player 3 -->
+		<waitfor step="STEP_MAIN_1" />
+		<allow_free_action free_action="TRUE" />
+		<waitfor step="STEP_MAIN_2" />
+		<finish_main linked_optional_condition="1" error_title="TUT4_ERROR1_TITLE" error="TUT4_ERROR1_BODY"/>
+		<waitfor step="STEP_CLEANUP"/>
+		<allow_free_action free_action="FALSE" />
+		
+		<!-- Turn 6: Opponent 3 -->
+		<waitfor step="STEP_MAIN_1" />
+		<ai_play card="MOUNTAIN_357963" />
+		<ai_play2 card="LIGHTNING_TALONS_350191" target="GOBLIN_PIKER_350204" />
+		<ai_do_nothing />
+		<waitfor step="STEP_DECLARE_ATTACKERS" />
+		<ai_begincombat />
+		<ai_attack card="GOBLIN_PIKER_350204" />
+		<ai_declareattacks />
+		<voiceover source="TUTORIAL080" />
+		<message title="TUT4_TURN_7_O1_TITLE" tag="TUT4_TURN_7_O1_BODY" />
+		<ai_do_nothing />
+		<waitfor step="STEP_DECLARE_BLOCKERS" />
+		<voiceover source="TUTORIAL081" />
+		<block title="TUT4_TURN_7_O2_TITLE" tag="TUT4_TURN_7_O2_BODY" num_blockers="1" />
+		<voiceover source="TUTORIAL082" />
+		<interrupt title="TUT4_TURN_7_O3_TITLE" tag="TUT4_TURN_7_O3_BODY" />
+		<voiceover source="TUTORIAL087" />
+		<play title="TUT4_TURN_7_O4_TITLE" tag="TUT4_TURN_7_O4_BODY" card="GIANT_GROWTH_350199" target="KALONIAN_TUSKER_337965" />
+		<pause_combat state="CLASH_STATE_ZOOM"/>
+		<wait_for_clash_state state="CLASH_STATE_ZOOM"/>
+		<highlight_right_card_power card="GOBLIN_PIKER_350204" />  <!-- Highlight Right Card Power -->
+		<message title="TUT4_TURN_7_O5_TITLE" tag="TUT4_TURN_7_PIKER_POWER_BODY" posX="720.0" posY="900.0"/>
+		<clear_card_highlights/> <!-- Clear card highlights -->
+		<pause_combat state="CLASH_STATE_TICKDOWN"/>
+		<wait_for_clash_state state="CLASH_STATE_TICKDOWN"/>
+		<highlight_left_card_toughness card="KALONIAN_TUSKER_337965" /> <!-- Highlight Left Card Toughness -->
+		<message title="TUT4_TURN_7_O5_TITLE" tag="TUT4_TURN_7_TUSKER_TOUGHNESS_BODY" posX="720.0" posY="900.0"/>
+		<clear_card_highlights/> <!-- Clear card highlights -->
+		<unpause_combat/>
+		<pause_combat state="CLASH_STATE_ZOOM"/>
+		<wait_for_clash_state state="CLASH_STATE_ZOOM"/>
+		<highlight_left_card_power card="KALONIAN_TUSKER_337965" /> <!-- Highlight Left Card Power -->
+		<message title="TUT4_TURN_7_O5_TITLE" tag="TUT4_TURN_7_TUSKER_POWER_BODY" posX="720.0" posY="900.0"/>
+		<clear_card_highlights/> <!-- Clear card highlights -->
+		<highlight_right_card_toughness card="GOBLIN_PIKER_350204" /> <!-- Highlight Right Card Toughness -->
+		<pause_combat state="CLASH_STATE_TICKDOWN"/>
+		<wait_for_clash_state state="CLASH_STATE_TICKDOWN"/>
+		<message title="TUT4_TURN_7_O5_TITLE" tag="TUT4_TURN_7_PIKER_TOUGHNESS_BODY" posX="720.0" posY="900.0"/>
+		<clear_card_highlights/> <!-- Clear card highlights -->
+		<unpause_combat/>
+		<message title="TUT4_TURN_7_O5_TITLE" tag="TUT4_TURN_7_EOT_BODY"/>
+		<voiceover source="TUTORIAL088" />
+		<message title="TUT4_TURN_7_O5_TITLE" tag="TUT4_TURN_7_O5_BODY" />
+		<allow_free_action free_action="TRUE" />
+		
+	</actions>
+	
+	<optional_actions>
+	
+		<!-- As the player first draws Giant Growth -->
+		<optional_action>
+			<condition>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_HAND"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" player_value="TTO_PLAYER"/>
+				<filter type="FE_CARD_NAME" operator="OP_EQUALS" string_value="GIANT_GROWTH"/>
+				<test result_count="1" />
+			</condition>
+			<then>
+				<voiceover source="TUTORIAL075" />
+				<message title="TUT4_OPTIONAL_1_TITLE" tag="TUT4_OPTIONAL_1_BODY" />
+				<voiceover source="TUTORIAL076" source_touch="TUTORIAL079" source_x360="TUTORIAL077" source_controller="TUTORIAL077" source_ps3="TUTORIAL078"/>
+				<message title="TUT4_OPTIONAL_2_TITLE" tag="TUT4_OPTIONAL_2_BODY" />
+			</then>
+		</optional_action>
+		
+		<!-- As the player first draws Withstand Death -->
+		<!-- 27441: HINT_INDESTRUCTIBLE doesn't exist, so this was displaying the "activated abilities" hint.  Best to cut it.
+		<optional_action>
+			<condition>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_HAND"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" player_value="TTO_PLAYER"/>
+				<filter type="FE_CARD_NAME" operator="OP_EQUALS" string_value="WITHSTAND_DEATH"/>
+				<test result_count="1" />
+			</condition>
+			<then>
+				<force_card_hint hint="HINT_INDESTRUCTIBLE"/>
+			</then>
+		</optional_action>
+		-->
+		
+		<!-- As the player first draws Untamed Might -->
+		<optional_action>
+			<condition>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_HAND"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" player_value="TTO_PLAYER"/>
+				<filter type="FE_CARD_NAME" operator="OP_EQUALS" string_value="UNTAMED_MIGHT"/>
+				<test result_count="1" />
+			</condition>
+			<then>
+				<voiceover source="TUTORIAL089" />
+				<message title="TUT4_OPTIONAL_3_TITLE" tag="TUT4_OPTIONAL_3_BODY" />
+			</then>
+		</optional_action>
+		
+		<!-- If the user tries to play Giant Growth at the wrong time, error -->
+		<optional_action>
+			<event event_type="ATTEMPT_TO_PLAY_CARD" card_name="GIANT_GROWTH"/>
+			<condition step="STEP_DECLARE_ATTACKERS">
+				<filter type="FE_TYPE" operator="OP_EQUALS" int_value="CARD_TYPE_CREATURE"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_BATTLEFIELD"/>
+				<filter type="FE_CONTROLLER" operator="OP_EQUALS" player_value="TTO_OPPONENT"/>
+				<filter type="FE_IS_ATTACKING" operator="OP_EQUALS" bool_value="TRUE"/>
+				<test result_count="1" operator="OP_GREATER_THAN_OR_EQUAL_TO"/>
+			</condition>
+			<then>
+				<message title="TUT4_GIANT_GROWTH_ERROR_TITLE" tag="TUT4_GIANT_GROWTH_ERROR_BODY" />
+			</then>
+		</optional_action>
+		
+		<!-- Is Simple Beast on the battlefield? -->
+		<optional_action linking_id="1">
+			<condition>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_BATTLEFIELD"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" player_value="TTO_PLAYER"/>
+				<filter type="FE_CARD_NAME" operator="OP_EQUALS" string_value="KALONIAN_TUSKER"/>
+				<test result_count="1" operator="OP_GREATER_THAN_OR_EQUAL_TO"/>
+			</condition>
+		</optional_action>
+
+	</optional_actions>
+</tutorial>

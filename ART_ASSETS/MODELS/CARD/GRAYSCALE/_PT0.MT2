@@ -1,0 +1,61 @@
+<?xml version="1.0"?>
+<Material>
+	<Version>1.0</Version>
+	<Pass>
+		<PassDescription>A Simple Pass</PassDescription>
+		
+		<Texture Alias="diffuse" FileName="ptbox_r"/>
+		
+		<Translucent Value="FALSE"/>
+		
+		<BlendState>
+			<BlendMode RenderTarget="0" ColSrcOption="SRC_ALPHA" ColDestOption="INV_SRC_ALPHA" ColOperation="ADD" AlphaSrcOption="SRC_ALPHA" AlphaDestOption="INV_SRC_ALPHA" AlphaOperation="ADD" SeperateAlpha="FALSE"/>
+			<AlphaTestInfo Enabled="0" ComparisonMode="LESS"/>
+			<AlphaToCoverage Enabled="FALSE"/>
+			<BlendEnable RenderTarget="0" Enabled="TRUE"/>
+			<WriteMask RenderTarget="0" Mask="RGBA"/>
+		</BlendState>
+		
+		
+		<DepthStencilState>
+			<Depth WriteMask="ZERO" TestEnable="TRUE"/>
+		</DepthStencilState>
+		
+		<LightingRequirements>
+			<NeedsAdvancedLighting Value="FALSE" />
+			<NeedsPerPixelDiffuseColour Value="TRUE"/>
+			<NeedsPerPixelDiffuseLighting Value="TRUE"/>
+			<NeedsPerPixelSpecularLighting Value="TRUE"/>
+			<NeedsSpecularMask Value="TRUE"/>
+			<NeedsPerPixelAmbientLighting Value="TRUE"/>
+			<ReceivesShadows Value="TRUE" />
+			<CastsShadows Value="FALSE" />
+			<NeedsAmbientLight Value="TRUE" />
+		</LightingRequirements>
+		
+		<NeedsWorldVertexPos Value="TRUE"/>
+		<NeedsWorldEyePos Value="TRUE"/>
+		<NeedsWorldLightDir Value="TRUE"/>
+		<NeedsSeperateObjectColour Value="TRUE"/>
+		<NeedsTimeInfo Value="TRUE" />
+		
+		<TextureCoordSource Alias="Tex0" UVStream="0" Scrolling="FALSE" ScrollX="0.0" ScrollY="0.0" ScrollZ="0.0" FlipBook="FALSE" FramesX="1" FramesY="1" FlipBookSelect="FALSE" FlipBookSelectFrame="0"/>
+		
+		<Sampler Alias="SAMPLER_Diffuse" Type="2D" MinFilter="LINEAR" MipFilter="LINEAR" MagFilter="LINEAR" AddressU="CLAMP" AddressV="CLAMP" AddressW="CLAMP"/>
+				
+		<!-- There will probably be vertex\geometry shader sections in the future, so i have stuck the pixel shader stuff in its own section -->
+		<PixelShader>
+			<ManualShader>
+				<MainFunction Name="ps_main"/>
+				<ManualCode>
+					float4 ps_main(PS_IN In) : COLOR
+					{
+						float4 Out = 0;
+						Out = tex2D( SAMPLER_Diffuse, Get2DTexCoord( 0, In ));
+						return float4(dot(Out, float3(0.3f, 0.59f, 0.11f)).xxx, Out.a);
+					}
+				</ManualCode>
+			</ManualShader>
+		</PixelShader>
+	</Pass>
+</Material>

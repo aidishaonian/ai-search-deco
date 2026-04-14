@@ -1,0 +1,259 @@
+<?xml version="1.0"?>
+
+<tutorial id="1" name="TUTORIAL_1_NAME" description="TUTORIAL_1_DESCRIPTION">
+	
+	<players>
+		<ai deck="D14_LESSON_ONE_AI" personality="TUT_CASTING_SPELL_AND_COMBAT_DECK_NAME" />
+		<human deck="D14_LESSON_ONE_PLAYER" />
+	</players>
+	
+	<actions>
+		<show_player_arrow />
+		<voiceover source="TUTORIAL019" />
+		<message title="TUT1_INTRO_1_TITLE" tag="TUT1_INTRO_1_BODY" lube_arrow="true" />
+
+		<show_AI_arrow />
+		<voiceover source="TUTORIAL020" />
+		<message title="TUT1_INTRO_2_TITLE" tag="TUT1_INTRO_2_BODY" lube_arrow="true" />
+		
+		<show_hp_arrows />
+		<voiceover source="TUTORIAL021" />
+		<message title="TUT1_INTRO_3_TITLE" tag="TUT1_INTRO_3_BODY" lube_arrow="true" />
+		<hide_arrows />
+
+		<voiceover source="TUTORIAL022" />
+		<display_infographic tag="TUT1_INTRO_4_BODY"
+						title="TUT1_INTRO_4_TITLE"
+						posX="0"
+						posY="0"
+						fadetime="0.3"
+						arrow_start_x="1"
+						arrow_start_y="1"
+						arrow_end_x="475"
+						arrow_end_y="500"
+						arrow_rotation="0"
+						arrow_large="0" />
+						
+		<draw_opening_hands />
+		<!-- control variant -->
+		<voiceover source="TUTORIAL023" source_touch="TUTORIAL024" source_x360="TUTORIAL025" source_controller="TUTORIAL025" source_ps3="TUTORIAL026"/>
+		<zoomout title="TUT1_INTRO_5_TITLE" tag="TUT1_INTRO_5_BODY" dont_interrupt="true" posX = "1100" posY="260"/>
+		
+		<!-- Turn 1: Opponent 1-->
+		<waitfor step="STEP_MAIN_1" />
+		<ai_play card="MOUNTAIN_357963" />
+		<voiceover source="TUTORIAL027" />
+		<message title="TUT1_TURN_1_O1_TITLE" tag="TUT1_TURN_1_O1_BODY" />
+		<ai_play card="CRAZED_GOBLIN_350192" />
+		<pause_stack_timer />
+		<voiceover source="TUTORIAL028" />
+		<message title="TUT1_TURN_1_O2_TITLE" tag="TUT1_TURN_1_O2_BODY" />
+		<voiceover source="TUTORIAL029" />
+		<message title="TUT1_TURN_1_O3_TITLE" tag="TUT1_TURN_1_O3_BODY" />
+		<resume_stack_timer />
+		<ai_do_nothing />
+		<waitfor step="STEP_MAIN_2" />
+		<ai_do_nothing />
+
+		<!-- Turn 2: Player 1-->
+		<waitfor step="STEP_MAIN_1" />
+		<voiceover source="TUTORIAL030" />
+		<play title="TUT1_TURN_1_P1_TITLE" tag="TUT1_TURN_1_P1_BODY" card="FOREST_357979" />
+		<waitfor step="STEP_MAIN_2" />
+		
+		<!-- Turn 3: Opponent 2-->
+		<waitfor step="STEP_MAIN_1" />
+		<ai_play card="MOUNTAIN_357963" />
+		<ai_do_nothing />
+		<waitfor step="STEP_DECLARE_ATTACKERS" />
+		<ai_begincombat />
+		<ai_attack card="CRAZED_GOBLIN_350192" />
+		<voiceover source="TUTORIAL031" />
+		<message title="TUT1_TURN_2_O1_TITLE" tag="TUT1_TURN_2_O1_BODY" />
+		<ai_declareattacks />
+		<ai_do_nothing />
+		<voiceover source="TUTORIAL032" />
+		<message title="TUT1_TURN_2_O2_TITLE" tag="TUT1_TURN_2_O2_BODY" />
+		<waitfor step="STEP_MAIN_2" />
+		<ai_do_nothing />
+		
+		<!-- Turn 4: Player 2-->
+		<waitfor step="STEP_MAIN_1" />
+		<voiceover source="TUTORIAL033" />
+		<play title="TUT1_TURN_2_P1_TITLE" tag="TUT1_TURN_2_P1_BODY" card="FOREST_357979" />
+		<!-- control variant -->
+		<voiceover source="TUTORIAL034" source_ps3="TUTORIAL036" source_x360="TUTORIAL035" source_controller="TUTORIAL035" source_touch="TUTORIAL037" />
+		<zoomin title="TUT1_TURN_2_P2_TITLE" tag="TUT1_TURN_2_P2_BODY" card="RUNECLAW_BEAR_350603" />
+		<toggle_zoom />
+		<!-- control variant -->
+		<voiceover_uninterruptible source="TUTORIAL038" source_controller="TUTORIAL039" source_touch="TUTORIAL040" />
+		<play_zoomed_land title="TUT1_TURN_2_P3_TITLE" tag="TUT1_TURN_2_P3_BODY" card="RUNECLAW_BEAR_350603" posX = "100" posY="265"/>
+		<toggle_zoom />
+		<voiceover source="TUTORIAL041" />
+		<message title="TUT1_TURN_2_P4_TITLE" tag="TUT1_TURN_2_P4_BODY" />
+		<voiceover source="TUTORIAL042" />
+		<message title="TUT1_TURN_2_P5_TITLE" tag="TUT1_TURN_2_P5_BODY" />
+		<waitfor step="STEP_MAIN_2" />
+		
+		<!-- Turn 5: Opponent 3-->
+		<waitfor step="STEP_MAIN_1" />
+		<ai_play card="MOUNTAIN_357963" />
+		<ai_do_nothing />
+		<waitfor step="STEP_DECLARE_ATTACKERS" />
+		<ai_begincombat />
+		<ai_attack card="CRAZED_GOBLIN_350192" />
+		<ai_declareattacks />
+		<ai_do_nothing />
+		<supress_finish_blocking />
+		<waitfor step="STEP_DECLARE_BLOCKERS" />
+		<voiceover source="TUTORIAL043" />
+		<message title="TUT1_TURN_3_O1_TITLE" tag="TUT1_TURN_3_O1_BODY" />
+		<!-- control variant -->
+		<voiceover source="TUTORIAL044" source_controller="TUTORIAL045" source_touch="TUTORIAL046" />
+		<block title="TUT1_TURN_3_O2_TITLE" tag="TUT1_TURN_3_O2_BODY" num_blockers="1" />
+		<ai_do_nothing />
+		<waitfor step="STEP_COMBAT_DAMAGE" />
+		<voiceover source="TUTORIAL047" />
+		<message title="TUT1_TURN_3_O3_TITLE" tag="TUT1_TURN_3_O3_BODY" />
+		<voiceover source="TUTORIAL048" />
+		<message title="TUT1_TURN_3_O4_TITLE" tag="TUT1_TURN_3_O4_BODY" />
+		<voiceover source="TUTORIAL049" />
+		<message title="TUT1_TURN_3_O5_TITLE" tag="TUT1_TURN_3_O5_BODY" />
+		<voiceover source="TUTORIAL050" />
+		<message title="TUT1_TURN_3_O6_TITLE" tag="TUT1_TURN_3_O6_BODY" />
+		<waitfor step="STEP_MAIN_2" />
+		<ai_do_nothing />
+		<waitfor step="STEP_CLEANUP"/>
+		<voiceover source="TUTORIAL051" />
+		<message title="TUT1_TURN_3_O7_TITLE" tag="TUT1_TURN_3_O7_BODY" />
+		
+		<!-- Turn 6: Player 3-->
+		<waitfor step="STEP_MAIN_1" />
+		<!-- control variant -->
+		<voiceover source="TUTORIAL052" source_ps3="TUTORIAL053" source_x360="TUTORIAL054" source_controller="TUTORIAL052" source_touch="TUTORIAL055"/>
+		<hint_message title="TUT1_OPTIONAL_1_TITLE" tag="TUT1_T3_HUMAN_MSG5" />
+		<allow_free_action free_action="TRUE" />
+		<waitfor step="STEP_DECLARE_ATTACKERS" />
+		<allow_free_action free_action="FALSE" />
+		<!-- control variant -->
+		<voiceover source="TUTORIAL056" source_controller="TUTORIAL057" source_touch="TUTORIAL058" />
+		<attack title="TUT1_TURN_3_P1_TITLE" tag="TUT1_TURN_3_P1_BODY" num_attackers="1" />
+		<allow_free_action free_action="TRUE" />
+		<waitfor step="STEP_CLEANUP"/>
+		<allow_free_action free_action="FALSE" />
+		
+		<!-- Turn 7: Opponent 4-->
+		<waitfor step="STEP_MAIN_1" />
+		<allow_free_action free_action="TRUE" />
+		<waitfor step="STEP_CLEANUP"/>
+		<allow_free_action free_action="FALSE" />
+		
+		<!-- Turn 8: Player 4-->
+		<waitfor step="STEP_MAIN_1" />
+		<voiceover source="TUTORIAL059" />
+		<message title="TUT1_TURN_4_P1_TITLE" tag="TUT1_TURN_4_P1_BODY" />
+		<allow_free_action free_action="TRUE" />
+		
+	</actions>
+	
+	<optional_actions>
+	
+		<!-- As the player plays his third land, display a box telling him about hints -->
+		<!--<optional_action>
+			<condition>
+				<filter type="FE_TYPE" operator="OP_EQUALS" int_value="CARD_TYPE_LAND"/>
+				<filter type="FE_CONTROLLER" operator="OP_EQUALS" player_value="TTO_PLAYER"/>
+				<test result_count="3" />
+			</condition>
+			<then>
+				<hint_message title="TUT1_OPTIONAL_1_TITLE" tag="TUT1_OPTIONAL_1_BODY" />
+			</then>
+		</optional_action>-->
+				
+		<!-- The first time the player begins combat and has at least two creatures that can attack -->
+		<optional_action>
+			<condition step="STEP_DECLARE_ATTACKERS">
+				<filter type="FE_TYPE" operator="OP_EQUALS" int_value="CARD_TYPE_CREATURE"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_BATTLEFIELD"/>
+				<filter type="FE_CONTROLLER" operator="OP_EQUALS" player_value="TTO_PLAYER"/>
+				<test result_count="2" count_condition="ABLE_TO_ATTACK"/>
+			</condition>
+			<then>
+				<voiceover source="TUTORIAL060" />
+				<message title="TUT1_OPTIONAL_2_TITLE" tag="TUT1_OPTIONAL_2_BODY" />
+			</then>
+		</optional_action>
+		
+		<!-- The first time the player begins combat and the opponent has a tapped creature -->
+		<optional_action linking_id="1">
+			<condition step="STEP_DECLARE_ATTACKERS">
+				<filter type="FE_TYPE" operator="OP_EQUALS" int_value="CARD_TYPE_CREATURE"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_BATTLEFIELD"/>
+				<filter type="FE_CONTROLLER" operator="OP_EQUALS" player_value="TTO_PLAYER"/>
+				<test result_count="1" count_condition="ABLE_TO_ATTACK" operator="OP_GREATER_THAN_OR_EQUAL_TO"/>
+			</condition>
+			
+			<condition step="STEP_DECLARE_ATTACKERS">
+				<filter type="FE_TYPE" operator="OP_EQUALS" int_value="CARD_TYPE_CREATURE"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_BATTLEFIELD"/>
+				<filter type="FE_CONTROLLER" operator="OP_EQUALS" player_value="TTO_OPPONENT"/>
+				<filter type="FE_IS_TAPPED" operator="OP_EQUALS" bool_value="TRUE"/>
+				<test result_count="1" operator="OP_GREATER_THAN_OR_EQUAL_TO"/>
+			</condition>
+			
+			<then>
+				<voiceover source="TUTORIAL061" />
+				<message title="TUT1_OPTIONAL_3_TITLE" tag="TUT1_OPTIONAL_3_BODY" />
+			</then>
+		</optional_action>
+		
+		<!-- the opponent attacks and the player has a tapped creature -->
+		<optional_action linking_id="1">
+			<condition step="STEP_DECLARE_ATTACKERS">
+				<filter type="FE_TYPE" operator="OP_EQUALS" int_value="CARD_TYPE_CREATURE"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_BATTLEFIELD"/>
+				<filter type="FE_CONTROLLER" operator="OP_EQUALS" player_value="TTO_OPPONENT"/>
+				<filter type="FE_IS_ATTACKING" operator="OP_EQUALS" bool_value="TRUE"/>
+				<test result_count="1" operator="OP_GREATER_THAN_OR_EQUAL_TO"/>
+			</condition>
+			
+			<condition step="STEP_DECLARE_ATTACKERS">
+				<filter type="FE_TYPE" operator="OP_EQUALS" int_value="CARD_TYPE_CREATURE"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_BATTLEFIELD"/>
+				<filter type="FE_CONTROLLER" operator="OP_EQUALS" player_value="TTO_PLAYER"/>
+				<filter type="FE_IS_TAPPED" operator="OP_EQUALS" bool_value="TRUE"/>
+				<test result_count="1" operator="OP_GREATER_THAN_OR_EQUAL_TO"/>
+			</condition>
+			
+			<then>
+				<voiceover source="TUTORIAL062" />
+				<message title="TUT1_OPTIONAL_3_TITLE" tag="TUT1_OPTIONAL_3_BODY" />
+			</then>
+		</optional_action>
+		
+		<!-- As the player is first attacked and has at least two untapped creatures -->
+		<optional_action>
+			<condition>
+				<filter type="FE_TYPE" operator="OP_EQUALS" int_value="CARD_TYPE_CREATURE"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_BATTLEFIELD"/>
+				<filter type="FE_CONTROLLER" operator="OP_EQUALS" player_value="TTO_PLAYER"/>
+				<filter type="FE_IS_TAPPED" operator="OP_EQUALS" bool_value="FALSE"/>
+				<test result_count="2" operator="OP_GREATER_THAN_OR_EQUAL_TO"/>
+			</condition>
+			
+			<condition>
+				<filter type="FE_TYPE" operator="OP_EQUALS" int_value="CARD_TYPE_CREATURE"/>
+				<filter type="FE_ZONE" operator="OP_EQUALS" int_value="ZONE_BATTLEFIELD"/>
+				<filter type="FE_CONTROLLER" operator="OP_EQUALS" player_value="TTO_OPPONENT"/>
+				<filter type="FE_IS_ATTACKING" operator="OP_EQUALS" bool_value="TRUE"/>
+				<test result_count="1" operator="OP_GREATER_THAN_OR_EQUAL_TO"/>
+			</condition>
+			
+			<then>
+				<message title="TUT1_OPTIONAL_4_TITLE" tag="TUT1_OPTIONAL_4_BODY" />
+			</then>
+		</optional_action>
+		
+	</optional_actions>
+	
+</tutorial>
